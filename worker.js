@@ -107,7 +107,7 @@ async function handleInstagramFeed(request, env, ctx){
     ctx.waitUntil(cache.put(cacheKey, response.clone()));
     return response;
   } catch(error) {
-    console.error('Unable to load Instagram posts:', error);
+    console.error(`Unable to load Instagram posts: ${error?.message || error}`);
     return jsonResponse(502, {error: 'Impossible de récupérer les publications Instagram.'});
   }
 }
@@ -197,8 +197,12 @@ async function handleContact(request, env){
     }
     throw new Error(`Google Apps Script did not deliver the message: ${result.error || 'unknown error'}`);
   } catch(error) {
-    console.error('Unable to deliver contact message:', error);
-    return jsonResponse(502, {error: 'Votre message n’a pas pu être transmis. Réessayez dans quelques instants.'});
+    // On écrit le texte de l'erreur (et pas l'objet) pour qu'il soit lisible dans les journaux Cloudflare
+    console.error(`Unable to deliver contact message: ${error?.message || error}`);
+    // Secret DEBUG_CONTACT = 1 : affiche la cause dans le formulaire (à retirer une fois le problème réglé)
+    return jsonResponse(502, {error: env.DEBUG_CONTACT
+      ? `Détail technique : ${error?.message || error}`
+      : 'Votre message n’a pas pu être transmis. Réessayez dans quelques instants.'});
   }
 }
 
