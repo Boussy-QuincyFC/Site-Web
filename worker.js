@@ -2,6 +2,7 @@
    BQFC – Worker Cloudflare
    - /api/instagram-feed : flux Instagram (remplace la fonction Netlify)
    - /api/contact        : formulaire de contact (remplace Netlify Forms)
+   - /api/fff/…          : relais vers les données de la FFF (classements, calendriers, résultats)
    - tout le reste : fichiers statiques du site (index.html, images, data…)
    ========================================================= */
 
@@ -206,6 +207,76 @@ async function handleContact(request, env){
   }
 }
 
+/* ---------- Données de la FFF (API « DOFA », non officielle) ---------- */
+const FFF_API = 'https://api-dofa.fff.fr/api/';
+const FFF_CACHE_SECONDS = 3600; // la FFF n'est interrogée qu'une fois par heure et par adresse
+// Seules ces adresses de l'API peuvent être relayées
+const FFF_ALLOWED_PATHS = [
+  /^clubs\/\d+(\.json)?$/,
+  /^clubs\/\d+\/(equipes|calendrier|resultat|matchs)(\.json)?$/,
+  /^clubs\/\d+\/equipes\/[\w-]+\/(calendrier|resultat|matchs|engagements)(\.json)?$/,
+  /^compets\/\d+(\.json)?$/,
+  /^compets\/\d+\/phases\/\d+\/poules\/\d+\/(classement_journees|resultat|calendrier|matchs)(\.json)?$/,
+];
+const FFF_ALLOWED_QUERY = ['filter', 'page', 'limit', 'itemsPerPage'];
+
+async function handleFff(request, ctx, pathname){
+  if(request.method !== 'GET'){
+    return jsonResponse(405, {error: 'Méthode non autorisée.'});
+  }
+  const path = pathname.replace(/^\/api\/fff\//, '');
+  if(!FFF_ALLOWED_PATHS.some(pattern => pattern.test(path))){
+    return jsonResponse(404, {error: 'Adresse FFF non autorisée.'});
+  }
+
+  const upstream = new URL(path, FFF_API);
+  const incoming = new URL(request.url).searchParams;
+  FFF_ALLOWED_QUERY.forEach(key => {
+    if(incoming.has(key)) upstream.searchParams.set(key, incoming.get(key));
+  });
+
+  const cache = caches.default;
+  const cacheKey = new Request(upstream.toString());
+  const cached = await cache.match(cacheKey);
+  if(cached) return cached;
+
+  try {
+    // L'API refuse les requêtes qui ne ressemblent pas à celles du site fff.fr
+    const response = await fetch(upstream, {
+      headers: {
+        Accept: 'application/json, application/ld+json',
+        Origin: 'https://www.fff.fr',
+        Referer: 'https://www.fff.fr/',
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0 Safari/537.36',
+      },
+      signal: AbortSignal.timeout(10000),
+    });
+    const body = await response.text();
+    if(!response.ok){
+      console.error(`FFF API ${response.status} for ${upstream.pathname}: ${body.slice(0, 200)}`);
+      return jsonResponse(502, {error: `La FFF a répondu avec le statut ${response.status}.`});
+    }
+    try {
+      JSON.parse(body);
+    } catch {
+      console.error(`FFF API returned non-JSON content for ${upstream.pathname}: ${body.slice(0, 200)}`);
+      return jsonResponse(502, {error: 'La FFF n’a pas renvoyé de données exploitables.'});
+    }
+    const result = new Response(body, {
+      status: 200,
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': `public, max-age=300, s-maxage=${FFF_CACHE_SECONDS}`,
+      },
+    });
+    ctx.waitUntil(cache.put(cacheKey, result.clone()));
+    return result;
+  } catch(error) {
+    console.error(`Unable to reach the FFF API: ${error?.message || error}`);
+    return jsonResponse(502, {error: 'Les données de la FFF sont momentanément indisponibles.'});
+  }
+}
+
 export default {
   async fetch(request, env, ctx){
     const {pathname} = new URL(request.url);
@@ -213,6 +284,10 @@ export default {
     // Nouvelle adresse, et ancienne adresse Netlify gardée pour que script.js fonctionne sans modification
     if(pathname === '/api/instagram-feed' || pathname === '/.netlify/functions/instagram-feed'){
       return handleInstagramFeed(request, env, ctx);
+    }
+
+    if(pathname.startsWith('/api/fff/')){
+      return handleFff(request, ctx, pathname);
     }
 
     if(pathname === '/api/contact'){

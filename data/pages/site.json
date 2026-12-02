@@ -1,0 +1,14 @@
+{
+  "name": "Boussy-Quincy FC",
+  "tagline": "Club de football amateur",
+  "logo": "/images/logo.png",
+  "logoAlt": "Logo Boussy-Quincy FC",
+  "footer": {
+    "description": "Club de football amateur - de l'école de Foot aux Vétérans. Formation, convivialité et esprit d'équipe depuis toujours.",
+    "facebook": "https://www.facebook.com/boussyquincyfc",
+    "instagram": "https://www.instagram.com/boussyquincyfc",
+    "tiktok": "https://www.tiktok.com/@boussyquincyfc",
+    "copyright": "Boussy-Quincy FC - Tous droits réservés - v 1.1.0",
+    "signature": "Site réalisé pour les licenciés et supporters du club"
+  }
+}

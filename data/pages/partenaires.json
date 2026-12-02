@@ -1,0 +1,34 @@
+{
+  "title": "Ils soutiennent le Boussy-Quincy FC",
+  "partners": [
+    {
+      "name": "Skita",
+      "logo": "/images/partenaire1.png"
+    },
+    {
+      "name": "Générale d'Optique",
+      "logo": "/images/partenaire2.png"
+    },
+    {
+      "name": "Vrai Bonhomme",
+      "logo": "/images/partenaire3.PNG"
+    },
+    {
+      "name": "Ville de Boussy-Saint-Antoine",
+      "logo": "/images/logo_boussy.webp"
+    },
+    {
+      "name": "Ville de Quincy-sous-Sénart",
+      "logo": "/images/logo_quincy.png"
+    },
+    {
+      "name": "District de l'Essonne de Football",
+      "logo": "/images/district.png"
+    }
+  ],
+  "cta": {
+    "title": "Devenez partenaire du club",
+    "text": "Associez votre entreprise aux valeurs du Boussy-Quincy FC et soutenez le football amateur local.",
+    "button": "Devenir partenaire"
+  }
+}
