@@ -84,12 +84,15 @@ const toInt = value => {
   return Number.isInteger(number) ? number : null;
 };
 
+// Mis à true pour les équipes réglées avec "hideTeamNumbers" dans config.json
+let hideTeamNumbers = false;
+
 function teamName(side, us = false){
   const name = titleCase(side.short_name || side.short_name_federation || '');
   // « code » = rang de l'équipe dans sa catégorie (1 = équipe première, 2 = réserve…),
   // comme sur le site du District. « number » est un numéro interne de la FFF, à ne pas afficher.
   // Pour nos propres équipes, pas de numéro : l'onglet indique déjà de quelle équipe il s'agit.
-  if(us) return name;
+  if(us || hideTeamNumbers) return name;
   const rank = side.code ?? null;
   return rank && rank > 1 ? `${name} ${rank}` : name;
 }
@@ -242,6 +245,7 @@ if(!equipes){
 const output = { season, clubId, teams: {} };
 
 for(const team of config.teams){
+  hideTeamNumbers = team.hideTeamNumbers === true;
   const fffTeam = equipes.find(t => t.category_code === team.category && t.number === team.number);
   if(!fffTeam){
     failures.push(`${team.label} : équipe ${team.category} n°${team.number} introuvable dans la liste de la FFF`);

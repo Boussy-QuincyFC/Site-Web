@@ -11,6 +11,6 @@
     { "key": "seniors1",   "label": "Séniors 1",    "category": "SEM",  "number": 2 },
     { "key": "seniors2",   "label": "Séniors 2",    "category": "SEM",  "number": 3 },
     { "key": "veterans35", "label": "Vétérans +35", "category": "SEM",  "number": 4 },
-    { "key": "veterans55", "label": "Vétérans +55", "category": "SEM",  "number": 6 }
+    { "key": "veterans55", "label": "Vétérans +55", "category": "SEM",  "number": 6, "hideTeamNumbers": true }
   ]
 }
