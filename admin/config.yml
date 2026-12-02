@@ -1,6 +1,7 @@
 backend:
-  name: git-gateway
-  branch: main
+  name: turbo-github
+  # Identifiant du site, à copier depuis le tableau de bord Decap Turbo
+  turbo_site_id: COLLER-ICI-LE-SITE-ID
 
 locale: fr
 publish_mode: simple
