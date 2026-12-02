@@ -263,6 +263,23 @@ for(const team of config.teams){
     ...(team.extraEngagements || []),
   ].filter(e => e.cp && e.phase && e.poule);
 
+  // Résultats et calendrier de l'équipe, toutes compétitions confondues.
+  // Ils servent aussi à découvrir les championnats que la FFF ne rattache pas
+  // à l'équipe dans sa liste (cas des Vétérans +35 : « Vétérans D3 »).
+  const teamMatches = [
+    ...(await attempt(`${team.label} (résultats)`, `clubs/${clubId}/equipes/${team.number}/resultat`) || []),
+    ...(await attempt(`${team.label} (calendrier)`, `clubs/${clubId}/equipes/${team.number}/calendrier?ma_dat%5Bafter%5D=${seasonStart}`) || []),
+  ];
+  addMatches(teamMatches);
+  for(const raw of teamMatches){
+    const cp = raw.competition?.cp_no;
+    const phase = raw.phase?.number;
+    const poule = raw.poule?.stage_number;
+    if(cp && phase && poule && !engagements.some(e => e.cp === cp && e.phase === phase && e.poule === poule)){
+      engagements.push({ cp, type: raw.competition.type, name: raw.competition.name, phase, poule, eliminated: false });
+    }
+  }
+
   const competitions = [];
   let standings = null;
 
@@ -287,18 +304,12 @@ for(const team of config.teams){
     } else {
       addMatches(await attempt(`${label} (matchs)`, `${base}/matchs?clNo=${clubId}`));
     }
-    competitions.push({
+    if(!competitions.some(c => c.id === engagement.cp)) competitions.push({
       id: engagement.cp,
       name: competitionLabel({ name: engagement.name }),
       type: engagement.type === 'CH' ? 'championnat' : 'coupe',
       eliminated: !!engagement.eliminated,
     });
-  }
-
-  // Résultats et calendrier de l'équipe, toutes compétitions (rattrape les tours de coupe des phases suivantes)
-  if(fffTeam){
-    addMatches(await attempt(`${team.label} (résultats)`, `clubs/${clubId}/equipes/${team.number}/resultat`));
-    addMatches(await attempt(`${team.label} (calendrier)`, `clubs/${clubId}/equipes/${team.number}/calendrier?ma_dat%5Bafter%5D=${seasonStart}`));
   }
 
   // Compétitions apparues seulement via les matchs
