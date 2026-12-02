@@ -1,0 +1,12 @@
+{
+  "kicker": "Boutique",
+  "title": "Portez les *couleurs* du club",
+  "intro": "Découvrez la boutique officielle du club ainsi que le déstockage de certains articles proposés par notre sponsor Skita. Toutes les commandes réalisées via HelloAsso sont à récupérer au stade de Boussy.",
+  "shopUrl": "https://www.helloasso.com/associations/boussy-quincy-fc/boutiques/boutique/widget",
+  "clearance": {
+    "kicker": "Déstockage",
+    "title": "Profitez des *bonnes affaires* de notre sponsor",
+    "intro": "Cette boutique est mise à jour régulièrement en fonction des opérations de déstockage proposées par notre sponsor Skita.",
+    "shopUrl": "https://www.helloasso.com/associations/boussy-quincy-fc/boutiques/destockage-bonnes-affaires/widget"
+  }
+}

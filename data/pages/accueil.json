@@ -1,0 +1,32 @@
+{
+  "hero": {
+    "image": "/images/stade accueil.jpg",
+    "imageAlt": "",
+    "title": "Boussy-Quincy *FC*",
+    "lead": "Un club amateur formateur, convivial et ambitieux, de l'école de Foot aux Vétérans. Rejoignez une équipe, vivez le club, soutenez nos couleurs.",
+    "buttonTeams": "Découvrir les équipes",
+    "buttonJoin": "Inscriptions"
+  },
+  "strip": [
+    {
+      "label": "Licenciés",
+      "value": "500+ joueurs et joueuses"
+    },
+    {
+      "label": "Équipes",
+      "value": "Des U6 aux Vétérans"
+    },
+    {
+      "label": "Compétition",
+      "value": "14 catégories, des U12 aux Vétérans engagés en compétition"
+    }
+  ],
+  "intro": {
+    "kicker": "Bienvenue au club",
+    "title": "Le Boussy-Quincy FC en *quelques mots*",
+    "text": "Le Boussy-Quincy FC est un club de football amateur qui accueille joueuses et joueurs de tous âges, de l'école de Foot aux Vétérans. Porté par des bénévoles passionnés, le club met la formation, le fair-play et la convivialité au centre de son projet.\n\nQue vous soyez déjà licencié, parent d'un jeune joueur, ou simplement curieux de nous rejoindre, ce site vous permet de suivre la vie du club sur Instagram, les résultats de chaque équipe et toutes les informations pratiques.",
+    "button": "Découvrir l'histoire du club",
+    "image": "/images/equipe_accueil.jpg",
+    "imageAlt": "Photo de l'équipe U11 à la Melun Cup"
+  }
+}

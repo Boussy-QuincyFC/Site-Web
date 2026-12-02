@@ -1,0 +1,72 @@
+{
+  "title": "Notre histoire",
+  "intro": "Retracez ici la création du Boussy-Quincy FC, ses grandes étapes, ses figures marquantes et ses moments forts.",
+  "timeline": [
+    {
+      "year": "1966",
+      "text": "Fondation du CS Quincy Football."
+    },
+    {
+      "year": "1970",
+      "text": "Fondation de l'US Boussy-Saint-Antoine (USBA) qui deviendra par la suite le FC Boussy."
+    },
+    {
+      "year": "1979-1983",
+      "text": "Le jeune Claude Makélélé fait ses premiers pas de footballeur au US Boussy-Saint-Antoine avant sa carrière internationale."
+    },
+    {
+      "year": "2004-2008",
+      "text": "Le CS Quincy forme ses propres talents, dont le futur attaquant professionnel Florian Ayé."
+    },
+    {
+      "year": "2014-2015",
+      "text": "Les deux clubs font face à un manque de bénévoles et à un besoin de moderniser leurs infrastructures."
+    },
+    {
+      "year": "2016",
+      "text": "Fusion officielle des deux entités pour fonder le Boussy-Quincy Football Club (BQFC)."
+    },
+    {
+      "year": "2017-2020",
+      "text": "Stabilisation des effectifs permettant d'aligner des équipes complètes dans toutes les catégories d'âge (des U6 aux vétérans)."
+    },
+    {
+      "year": "2021-2022",
+      "text": "Obtention des labels jeunes de la FFF, récompensant la qualité de l'encadrement et de la formation locale."
+    },
+    {
+      "year": "Aujourd'hui",
+      "text": "Le BQFC s'impose comme un club solide et familial de la vallée de l'Yerres, fort de plusieurs centaines de licenciés."
+    }
+  ],
+  "photos": [
+    {
+      "image": "/images/archives_quincy.jpg",
+      "caption": "L'équipe du CS Quincy Football dans les années 70."
+    },
+    {
+      "image": "/images/archives_boussy.png",
+      "caption": "L'équipe U7-U8 de l'US Boussy-Saint-Antoine en 2010."
+    }
+  ],
+  "logos": [
+    {
+      "image": "/images/logo quincy sous senart.png",
+      "alt": "Ancien logo du club de Quincy-sous-Sénart",
+      "caption": "L’emblème du CS Quincy.",
+      "current": false
+    },
+    {
+      "image": "/images/logo boussy saint antoine.png",
+      "alt": "Ancien logo du club de Boussy-Saint-Antoine",
+      "caption": "L’emblème de l'US\nBoussy-Saint-Antoine.",
+      "current": false
+    },
+    {
+      "image": "/images/logo ancien.jpeg",
+      "alt": "Ancien écusson du Boussy-Quincy FC",
+      "caption": "Premier écusson du Boussy-Quincy FC.",
+      "current": true
+    }
+  ]
+}

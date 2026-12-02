@@ -1,0 +1,20 @@
+{
+  "title": "Nos installations",
+  "intro": "Présentation des terrains et infrastructures du club.",
+  "items": [
+    {
+      "name": "Terrain synthétique Boussy",
+      "image": "/images/stade.jpg",
+      "description": "Terrain principal (Stade de la Ferme) situé à Boussy-Saint-Antoine. Accueille les matchs et entraînements de toutes catégories.",
+      "mapUrl": "https://www.google.com/maps?q=48.6900747,2.5266134&z=16&output=embed",
+      "routeUrl": "https://maps.app.goo.gl/Ppfcj2v6Mo6HXnTDA"
+    },
+    {
+      "name": "Terrain herbe naturelle Quincy",
+      "image": "/images/stade2.jpg",
+      "description": "Terrain annexe (Stade Maurice Perraguin) situé à Quincy-sous-Sénart. Utilisé pour certains entraînements des catégories jeunes.",
+      "mapUrl": "https://www.google.com/maps?q=48.6717833,2.5366331&z=16&output=embed",
+      "routeUrl": "https://maps.app.goo.gl/yGF1Gy6R7TjaHcYt9"
+    }
+  ]
+}

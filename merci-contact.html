@@ -6,15 +6,17 @@
   <title>Message envoyé - Boussy-Quincy FC</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="images/logo.png">
+  <script src="/admin/preview-bridge.js"></script>
+  <script src="/content.js" defer></script>
 </head>
 <body>
   <main class="form-success">
     <div class="wrap">
-      <span class="kicker">Boussy-Quincy FC</span>
-      <h1>Merci pour votre message</h1>
-      <p>Votre demande a bien été transmise au club. Nous reviendrons vers vous dès que possible.</p>
+      <span class="kicker" data-c="pages/merci-contact:kicker">Boussy-Quincy FC</span>
+      <h1 data-c="pages/merci-contact:title">Merci pour votre message</h1>
+      <p data-c="pages/merci-contact:text" data-c-format="inline">Votre demande a bien été transmise au club. Nous reviendrons vers vous dès que possible.</p>
       <p id="contact-confirmation-status" role="status" hidden></p>
-      <a class="btn btn-primary" href="index.html">Retour au site</a>
+      <a class="btn btn-primary" href="index.html" data-c="pages/merci-contact:button">Retour au site</a>
     </div>
   </main>
   <script>
