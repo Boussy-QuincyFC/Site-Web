@@ -1,0 +1,40 @@
+# Récupère les données de la FFF et les enregistre dans data/fff/
+name: Données FFF
+
+on:
+  workflow_dispatch: {}          # lancement manuel depuis l'onglet Actions de GitHub
+  # schedule:                    # à activer une fois le test réussi (toutes les 3 heures)
+  #   - cron: "17 */3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fff-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Récupérer les données de la FFF
+        run: node scripts/fff-sync.mjs
+
+      - name: Enregistrer les changements
+        run: |
+          git config user.name "Données FFF (automatique)"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/fff
+          if git diff --cached --quiet; then
+            echo "Aucun changement dans les données de la FFF."
+          else
+            git commit -m "Mise à jour automatique des données FFF"
+            git push
+          fi
