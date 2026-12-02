@@ -1420,40 +1420,31 @@ function bindContactForm(){
         formData.set('sujet', customSubject);
       }
       formData.delete('autre-sujet');
-      const submissionResponse = await fetch(form.action, {
+      const response = await fetch('/api/contact', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams(formData),
-        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          botField: String(formData.get('bot-field') || ''),
+          fields: Object.fromEntries([...formData.entries()]
+            .filter(([name]) => !['form-name', 'bot-field'].includes(name))
+            .map(([name, value]) => [name, String(value)])),
+        }),
       });
-      if(!submissionResponse.ok){
-        throw new Error('La transmission du message au club a échoué.');
+      const result = await response.json().catch(() => ({}));
+      if(!response.ok || result.sent !== true){
+        throw new Error(result.error || 'La transmission du message au club a échoué.');
       }
-
-      let confirmationSent = false;
-      try {
-        const confirmationResponse = await fetch('/.netlify/functions/send-contact-confirmation', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            botField: String(formData.get('bot-field') || ''),
-            fields: Object.fromEntries([...formData.entries()]
-              .filter(([name]) => !['form-name', 'bot-field'].includes(name))
-              .map(([name, value]) => [name, String(value)])),
-          }),
-        });
-        const result = await confirmationResponse.json();
-        confirmationSent = confirmationResponse.ok && result.confirmationSent === true;
-      } catch(error) {
-        console.error('Unable to send contact confirmation:', error);
-      }
+      const confirmationSent = result.confirmationSent === true;
 
       const thankYouUrl = new URL(form.action, window.location.href);
       thankYouUrl.searchParams.set('confirmation', confirmationSent ? 'envoyee' : 'indisponible');
       window.location.assign(thankYouUrl);
     } catch(error) {
       console.error('Unable to submit contact form:', error);
-      errorBox.textContent = "Votre message n’a pas pu être transmis. Vérifiez votre connexion puis réessayez.";
+      // Message précis renvoyé par le serveur (ex. : envoi trop rapproché), sinon message générique
+      errorBox.textContent = error.message && !/fetch|network/i.test(error.message)
+        ? error.message
+        : "Votre message n’a pas pu être transmis. Vérifiez votre connexion puis réessayez.";
       errorBox.hidden = false;
       errorBox.style.display = 'block';
       status.textContent = 'L’envoi a échoué. Vos informations n’ont pas été transmises.';
