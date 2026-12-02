@@ -1,0 +1,44 @@
+{
+  "roles": [
+    {
+      "role": "Président",
+      "name": "Malcom KACOU",
+      "photo": ""
+    },
+    {
+      "role": "Vice-président",
+      "name": "Pascal MADORRE",
+      "photo": ""
+    },
+    {
+      "role": "Trésorière",
+      "name": "Fatma JEBARI",
+      "photo": ""
+    },
+    {
+      "role": "Secrétaire",
+      "name": "Florian MOLINIER",
+      "photo": ""
+    },
+    {
+      "role": "Directeur Sportif",
+      "name": "Aymard SARAGA",
+      "photo": ""
+    },
+    {
+      "role": "Communication & Logistique",
+      "name": "Toni FERNANDES",
+      "photo": ""
+    },
+    {
+      "role": "Référent Vie du Club",
+      "name": "Bosco KALERE",
+      "photo": ""
+    },
+    {
+      "role": "Travaux, Matériel & Installations",
+      "name": "Fabien CONFESSATI",
+      "photo": ""
+    }
+  ]
+}

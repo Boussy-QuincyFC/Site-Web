@@ -1,0 +1,196 @@
+backend:
+  name: git-gateway
+  branch: main
+
+locale: fr
+publish_mode: simple
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "buvette"
+    label: "Buvette"
+    description: "Ajouter, modifier, réordonner ou supprimer les produits et leurs prix."
+    files:
+      - name: "buvette"
+        label: "Produits de la buvette"
+        file: "data/buvette.json"
+        format: "json"
+        fields:
+          - label: "Produits"
+            name: "categories"
+            widget: "buvetteProducts"
+            hint: "Gérez les catégories et les produits de chaque tableau. Les changements seront publiés sur le site après enregistrement."
+  - name: "convocations"
+    label: "Convocations"
+    description: "Modifier les informations de match et les joueurs/joueuses convoqués. Le bouton d'effacement est disponible dans chaque catégorie."
+    files:
+      - name: "convocations"
+        label: "Convocations par catégorie"
+        file: "data/convocations.json"
+        format: "json"
+        fields:
+          - label: "Convocations par catégorie"
+            name: "categories"
+            widget: "convocationCategories"
+            hint: "Sélectionnez une catégorie pour modifier ou effacer ses convocations."
+  - name: "resultats"
+    label: "Résultats"
+    description: "Modifier les résultats des matchs ainsi que les liens de classement et de calendrier."
+    files:
+      - name: "resultats"
+        label: "Résultats des matchs"
+        file: "data/resultats.json"
+        format: "json"
+        fields:
+          - label: "Matchs"
+            name: "matches"
+            widget: "resultsByCategory"
+            hint: "Sélectionnez d'abord la compétition et l'équipe. Un résultat de coupe est soit gagné, soit perdu."
+          - label: "Liens du classement et du calendrier"
+            name: "links"
+            widget: "resultsLinksByCategory"
+            hint: "En bas de la saisie des matchs, choisissez une compétition et une équipe pour modifier ou effacer ses liens externes."
+  - name: "adhesion"
+    label: "Adhésion 2026/2027"
+    description: "Choisir l'affichage de la page d'adhésion : formulaire ouvert ou message de fermeture."
+    files:
+      - name: "statut"
+        label: "Affichage des adhésions"
+        file: "data/adhesion.json"
+        format: "json"
+        fields:
+          - label: "Affichage"
+            name: "status"
+            widget: "select"
+            options:
+              - { label: "Afficher les formulaires d'adhésion", value: "open" }
+              - { label: "Afficher le message de fermeture", value: "closed" }
+  - name: "organigramme"
+    label: "Direction"
+    description: "Modifiez les rôles, les noms et les photos des membres de la direction du club."
+    files:
+      - name: "membres"
+        label: "Membres du club"
+        file: "data/organigramme.json"
+        format: "json"
+        fields:
+          - label: "Membres de la direction"
+            name: "roles"
+            widget: "list"
+            add_to_top: true
+            collapsed: true
+            minimize_collapsed: true
+            label_singular: "membre"
+            summary: "{{fields.role}} - {{fields.name}}"
+            hint: "Renseignez le rôle, le nom et, si vous le souhaitez, une photo pour chaque membre."
+            fields:
+              - { label: "Rôle", name: "role", widget: "string" }
+              - { label: "Nom", name: "name", widget: "string" }
+              - { label: "Photo du membre", name: "photo", widget: "image", required: false }
+  - name: "equipes"
+    label: "Équipes"
+    description: "Modifiez les photos, l'encadrement et les informations de chaque catégorie d'équipe."
+    files:
+      - name: "equipes"
+        label: "Fiches des équipes"
+        file: "data/equipes.json"
+        format: "json"
+        fields:
+          - label: "Catégories"
+            name: "categories"
+            widget: "list"
+            add_to_top: true
+            collapsed: true
+            minimize_collapsed: true
+            label_singular: "catégorie"
+            summary: "{{fields.id}}"
+            fields:
+              - label: "Sous-onglet"
+                name: "id"
+                widget: "select"
+                options:
+                  - { label: "U6 - U7", value: "u6u7" }
+                  - { label: "U8", value: "u8" }
+                  - { label: "U9", value: "u9" }
+                  - { label: "U10", value: "u10" }
+                  - { label: "U11", value: "u11" }
+                  - { label: "U12", value: "u12" }
+                  - { label: "U13 F", value: "u13F" }
+                  - { label: "U13", value: "u13" }
+                  - { label: "U14", value: "u14" }
+                  - { label: "U15 F", value: "u15F" }
+                  - { label: "U16", value: "u16" }
+                  - { label: "U18", value: "u18" }
+                  - { label: "Séniors F", value: "seniorsF" }
+                  - { label: "Séniors", value: "seniors" }
+                  - { label: "Vétérans +35", value: "veterans35" }
+                  - { label: "Vétérans +55", value: "veterans55" }
+              - label: "Photos des équipes (format 16:9)"
+                name: "teamPhotos"
+                widget: "list"
+                label_singular: "photo d'équipe"
+                fields:
+                  - { label: "Photo de l'équipe", name: "photo", widget: "image", required: false }
+                hint: "Ajoutez une photo par équipe, dans le même ordre que le nombre d'équipes indiqué."
+              - { label: "Génération / années de naissance", name: "years", widget: "string" }
+              - { label: "Nombre d'équipes", name: "teamCount", widget: "number", value_type: "int", min: 0 }
+              - { label: "Jours et horaires d'entraînement", name: "schedule", widget: "text" }
+              - label: "Coachs"
+                name: "coaches"
+                widget: "list"
+                add_to_top: true
+                collapsed: true
+                label_singular: "coach"
+                summary: "{{fields.name}}"
+                fields:
+                  - { label: "Nom et prénom", name: "name", widget: "string" }
+                  - { label: "Photo d'identité", name: "photo", widget: "image", required: false }
+                  - { label: "Numéro de téléphone", name: "phone", widget: "string", required: false }
+  - name: "contacts"
+    label: "Contact et responsables"
+    description: "Modifiez les coordonnées affichées sur la page Contact et les responsables de chaque catégorie."
+    files:
+      - name: "contacts"
+        label: "Coordonnées et responsables"
+        file: "data/contacts.json"
+        format: "json"
+        fields:
+          - label: "Coordonnées de la page Contact"
+            name: "details"
+            widget: "clubContactDetails"
+            hint: "Ces champs alimentent la page Contact et le pied de page. Les liens de carte doivent commencer par https://."
+          - label: "Responsables par catégorie"
+            name: "categoryContacts"
+            widget: "categoryContacts"
+            hint: "Choisissez une catégorie, renseignez le nom et un ou plusieurs numéros de téléphone séparés par des virgules."
+          - label: "Direction et responsables du club"
+            name: "clubContacts"
+            widget: "clubContacts"
+            hint: "Modifiez les rôles, noms et numéros de téléphone affichés sous les coordonnées."
+  - name: "documents"
+    label: "Documents officiels"
+    description: "Ajouter, modifier ou supprimer les PDF mis à disposition des visiteurs du site."
+    files:
+      - name: "documents"
+        label: "Documents du club"
+        file: "data/documents.json"
+        format: "json"
+        fields:
+          - label: "Documents"
+            name: "documents"
+            widget: "list"
+            add_to_top: true
+            collapsed: true
+            label_singular: "document"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Nom du document PDF", name: "title", widget: "string" }
+              - label: "Fichier PDF"
+                name: "file"
+                widget: "file"
+                media_folder: "/documents"
+                public_folder: "/documents"
+                choose_url: false
+                hint: "Déposez le PDF ici. Il sera téléversé dans le dossier documents du dépôt Git et son lien sera ajouté automatiquement."

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Préinscription envoyée - Boussy-Quincy FC</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+  <main class="form-success">
+    <div class="wrap">
+      <span class="kicker">Boussy-Quincy FC</span>
+      <h1>Merci pour votre préinscription</h1>
+      <p>Votre demande a bien été transmise au club. Elle sera étudiée selon les places disponibles dans la catégorie concernée.</p>
+      <p id="email-confirmation-status" role="status" aria-live="polite">L’état de l’envoi du courriel de confirmation n’est pas disponible. Si l’envoi a réussi, pensez à vérifier vos courriers indésirables.</p>
+      <a class="btn btn-primary" href="index.html">Retour au site</a>
+    </div>
+  </main>
+  <script>
+    const confirmationStatus = new URLSearchParams(window.location.search).get('confirmation');
+    const statusMessage = document.getElementById('email-confirmation-status');
+
+    if(confirmationStatus === 'envoyee'){
+      statusMessage.textContent = "Un courriel de confirmation a été envoyé à l’adresse indiquée. Il confirme la réception de votre demande, mais pas sa validation. Pensez à vérifier vos courriers indésirables.";
+    } else if(confirmationStatus === 'indisponible'){
+      statusMessage.textContent = "Votre demande a bien été transmise au club, mais l’envoi du courriel de confirmation n’a pas pu être confirmé. Merci de vérifier votre adresse et vos courriers indésirables, ou de contacter le club.";
+    }
+  </script>
+</body>
+</html>

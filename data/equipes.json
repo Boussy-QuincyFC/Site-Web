@@ -1,0 +1,346 @@
+{
+  "categories": [
+    {
+      "id": "u6u7",
+      "teamPhotos": [],
+      "years": "2020 à 2021",
+      "teamCount": 4,
+      "schedule": "Mercredi 14h15-15h45",
+      "coaches": [
+        {
+          "name": "Loula",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Mohamed-Amin",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Jason",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Nina",
+          "photo": "/images/uploads/coach_pole_foot_5.jpeg",
+          "phone": ""
+        },
+        {
+          "name": "Nell",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Michael",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Yassine",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u8",
+      "teamPhotos": [],
+      "years": "2019",
+      "teamCount": 2,
+      "schedule": "Lundi 17h30-19h et Mercredi 14h15-15h45",
+      "coaches": [
+        {
+          "name": "Loula",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Mohamed-Amin",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Jason",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Nina",
+          "photo": "/images/uploads/coach_pole_foot_5.jpeg",
+          "phone": ""
+        },
+        {
+          "name": "Nell",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Michael",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Yassine",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u9",
+      "teamPhotos": [],
+      "years": "2018",
+      "teamCount": 2,
+      "schedule": "Lundi 17h30-19h, Mercredi 16h-17h30 et Jeudi 17h30-19h",
+      "coaches": [
+        {
+          "name": "Loula",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Mohamed-Amin",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Jason",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Nina",
+          "photo": "/images/uploads/coach_pole_foot_5.jpeg",
+          "phone": ""
+        },
+        {
+          "name": "Nell",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Michael",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Yassine",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "teamPhotos": [],
+      "years": "2017",
+      "teamCount": 2,
+      "schedule": "Lundi 17h30-19h, Mercredi 16h-17h30 et Jeudi 17h30-19h",
+      "coaches": [
+        {
+          "name": "Ismaël",
+          "photo": "/images/uploads/coach_u10.jpeg",
+          "phone": ""
+        },
+        {
+          "name": "Ethan",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "teamPhotos": [],
+      "years": "2016",
+      "teamCount": 2,
+      "schedule": "Lundi 17h30-19h, Mercredi 16h-17h30 et Jeudi 17h30-19h",
+      "coaches": [
+        {
+          "name": "Ali",
+          "photo": "/images/uploads/coach_u11.jpeg",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "teamPhotos": [],
+      "years": "2015",
+      "teamCount": 2,
+      "schedule": "Mardi 18h-19h15, Mercredi 17h30-19h et Vendredi 18h-19h15",
+      "coaches": [
+        {
+          "name": "Willy",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Lahcen",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u13F",
+      "teamPhotos": [],
+      "years": "2014",
+      "teamCount": 1,
+      "schedule": "Mercredi 17h30-19h et Jeudi 17h30-19h",
+      "coaches": [
+        {
+          "name": "Nina",
+          "photo": "/images/uploads/whatsapp-image-2026-12-01-at-18.19.27-3-.jpeg",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u13",
+      "teamPhotos": [],
+      "years": "2014",
+      "teamCount": 2,
+      "schedule": "Mardi 18h-19h15, Mercredi 17h30-19h et Vendredi 18h-19h15",
+      "coaches": [
+        {
+          "name": "Jason",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Rayan",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u14",
+      "teamPhotos": [],
+      "years": "2013",
+      "teamCount": 1,
+      "schedule": "Lundi 19h-20h30 et Jeudi 19h-20h30",
+      "coaches": [
+        {
+          "name": "Ismaël",
+          "photo": "/images/uploads/coach_u14.jpeg",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u15F",
+      "teamPhotos": [
+        {
+          "photo": "/images/uploads/equipe_u15f.jpeg"
+        }
+      ],
+      "years": "2012 à 2014",
+      "teamCount": 1,
+      "schedule": "Lundi 19h-20h30 et Mercredi 19h-20h30",
+      "coaches": [
+        {
+          "name": "Tristan",
+          "photo": "/images/uploads/coach_u15f.png",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u16",
+      "teamPhotos": [],
+      "years": "2011 à 2012",
+      "teamCount": 1,
+      "schedule": "Mercredi 19h-20h30 et Vendredi 19h-20h30",
+      "coaches": [
+        {
+          "name": "Tyron",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "u18",
+      "teamPhotos": [],
+      "years": "2009 à 2010",
+      "teamCount": 1,
+      "schedule": "Mardi 19h-20h30 et Vendredi 19h-20h30",
+      "coaches": [
+        {
+          "name": "Esaie",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "seniorsF",
+      "teamPhotos": [],
+      "years": "Avant 2011",
+      "teamCount": 1,
+      "schedule": "Lundi 20h30-22h et Mercredi 20h30-22h",
+      "coaches": [
+        {
+          "name": "Bosco",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "seniors",
+      "teamPhotos": [
+        {
+          "photo": "/images/uploads/equipe_senior1.jpeg"
+        }
+      ],
+      "years": "Avant 2009",
+      "teamCount": 2,
+      "schedule": "Mardi 20h45-22h15 et Vendredi 20h45-22h15",
+      "coaches": [
+        {
+          "name": "Aymard",
+          "photo": "",
+          "phone": ""
+        },
+        {
+          "name": "Harouna",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans35",
+      "teamPhotos": [],
+      "years": "Avant 1992",
+      "teamCount": 1,
+      "schedule": "Jeudi 20h30-22h",
+      "coaches": [
+        {
+          "name": "Bacary",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans55",
+      "teamPhotos": [],
+      "years": "Avant 1982",
+      "teamCount": 1,
+      "schedule": "Mercredi 20h30-22h",
+      "coaches": [
+        {
+          "name": "Pascal",
+          "photo": "",
+          "phone": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "details": {
+    "address": "1 Rue de Rochopt, 91800 Boussy-Saint-Antoine",
+    "email": "581835@lpiff.fr",
+    "mapEmbedUrl": "https://www.google.com/maps?q=48.6900747,2.5266134&z=16&output=embed",
+    "mapLinkUrl": "https://maps.app.goo.gl/Ppfcj2v6Mo6HXnTDA"
+  },
+  "categoryContacts": [
+    {
+      "id": "u6u7",
+      "name": "Mohamed-Amin, Jason, Nina",
+      "phone": "06 51 65 19 33, 06 50 90 67 03, 06 30 91 72 13"
+    },
+    {
+      "id": "u8",
+      "name": "Mohamed-Amin, Jason, Nina",
+      "phone": "06 51 65 19 33, 06 50 90 67 03, 06 30 91 72 13"
+    },
+    {
+      "id": "u9",
+      "name": "Mohamed-Amin, Jason, Nina",
+      "phone": "06 51 65 19 33, 06 50 90 67 03, 06 30 91 72 13"
+    },
+    {
+      "id": "u10",
+      "name": "Ismaël",
+      "phone": "06 64 47 13 51"
+    },
+    {
+      "id": "u11",
+      "name": "Ali",
+      "phone": "06 68 29 40 05"
+    },
+    {
+      "id": "u12",
+      "name": "Willy, Lahcen",
+      "phone": ""
+    },
+    {
+      "id": "u13F",
+      "name": "Nina",
+      "phone": "06 30 91 72 13"
+    },
+    {
+      "id": "u13",
+      "name": "Jason",
+      "phone": "06 50 90 67 03"
+    },
+    {
+      "id": "u14",
+      "name": "Ismaël",
+      "phone": "06 64 47 13 51"
+    },
+    {
+      "id": "u15F",
+      "name": "Tristan",
+      "phone": "06 61 63 24 51"
+    },
+    {
+      "id": "u16",
+      "name": "Tyron",
+      "phone": "06 18 01 01 09"
+    },
+    {
+      "id": "u18",
+      "name": "Esaie",
+      "phone": ""
+    },
+    {
+      "id": "seniorsF",
+      "name": "Bosco",
+      "phone": "06 17 33 67 29"
+    },
+    {
+      "id": "seniors",
+      "name": "Aymard, Harouna",
+      "phone": "07 68 09 08 47"
+    },
+    {
+      "id": "veterans35",
+      "name": "Bacary",
+      "phone": ""
+    },
+    {
+      "id": "veterans55",
+      "name": "Pascal",
+      "phone": "06 60 50 46 44"
+    }
+  ],
+  "clubContacts": [
+    {
+      "role": "Président",
+      "name": "Malcom KACOU",
+      "phone": "06 47 17 68 92"
+    },
+    {
+      "role": "Vice-Président",
+      "name": "Pascal MADORRE",
+      "phone": "06 60 50 46 44"
+    },
+    {
+      "role": "Directeur sportif",
+      "name": "Aymard SARAGA",
+      "phone": "07 68 09 08 47"
+    },
+    {
+      "role": "Responsable Communication, Logistique et Partenariats",
+      "name": "Toni FERNANDES",
+      "phone": "06 51 09 35 24"
+    }
+  ]
+}
