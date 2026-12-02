@@ -1,7 +1,7 @@
 backend:
   name: turbo-github
   # Identifiant du site, à copier depuis le tableau de bord Decap Turbo
-  turbo_site_id: COLLER-ICI-LE-SITE-ID
+  turbo_site_id: 0ed32813-bd6a-4f43-a870-c19052935341
 
 locale: fr
 publish_mode: simple
