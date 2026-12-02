@@ -2,7 +2,7 @@
    BQFC – Pont d'aperçu du CMS
    Chargé par index.html AVANT script.js. Ne fait rien sur le site normal.
    Quand le site est affiché dans l'aperçu du CMS (?cms-preview), les
-   fichiers /data/*.json et /data/pages/*.json sont remplacés par le contenu en cours de saisie.
+   fichiers /data/*.json sont remplacés par le contenu en cours de saisie.
    ========================================================= */
 (function(){
   const inCmsPreview = window.top !== window &&
@@ -24,7 +24,7 @@
     const method = (init?.method || (typeof input === 'object' && input.method) || 'GET').toUpperCase();
 
     // Données en cours d'édition dans le CMS
-    const match = url.origin === window.location.origin && url.pathname.match(/^\/data\/((?:[\w-]+\/)?[\w-]+)\.json$/);
+    const match = url.origin === window.location.origin && url.pathname.match(/^\/data\/([\w-]+)\.json$/);
     const store = previewStore();
     if(match && store[match[1]] !== undefined){
       return Promise.resolve(new Response(JSON.stringify(store[match[1]]), {
