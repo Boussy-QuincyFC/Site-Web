@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # =========================================================
 # CMS du Boussy-Quincy FC
 # Le menu de gauche suit exactement le menu du site.
@@ -31,12 +30,6 @@ auth:
 
 logo_url: https://decapbridge.com/decapcms-with-bridge.svg
 site_url: https://boussyquincyfc.com
-=======
-backend:
-  name: turbo-github
-  # Identifiant du site, à copier depuis le tableau de bord Decap Turbo
-  turbo_site_id: COLLER-ICI-LE-SITE-ID
->>>>>>> 8f4cb1ca31e121edd2df636953ee52de070e9fc2
 
 locale: fr
 publish_mode: simple
@@ -45,7 +38,6 @@ media_folder: "images/uploads"
 public_folder: "/images/uploads"
 
 collections:
-<<<<<<< HEAD
 
   # ===================== ACCUEIL =====================
   - name: "accueil"
@@ -156,75 +148,6 @@ collections:
         format: "json"
         fields:
           - { label: "Titre de la page", name: "title", widget: "string", required: false, hint: "Laisser vide pour garder : « Direction du club »." }
-=======
-  - name: "buvette"
-    label: "Buvette"
-    description: "Ajouter, modifier, réordonner ou supprimer les produits et leurs prix."
-    files:
-      - name: "buvette"
-        label: "Produits de la buvette"
-        file: "data/buvette.json"
-        format: "json"
-        fields:
-          - label: "Produits"
-            name: "categories"
-            widget: "buvetteProducts"
-            hint: "Gérez les catégories et les produits de chaque tableau. Les changements seront publiés sur le site après enregistrement."
-  - name: "convocations"
-    label: "Convocations"
-    description: "Modifier les informations de match et les joueurs/joueuses convoqués. Le bouton d'effacement est disponible dans chaque catégorie."
-    files:
-      - name: "convocations"
-        label: "Convocations par catégorie"
-        file: "data/convocations.json"
-        format: "json"
-        fields:
-          - label: "Convocations par catégorie"
-            name: "categories"
-            widget: "convocationCategories"
-            hint: "Sélectionnez une catégorie pour modifier ou effacer ses convocations."
-  - name: "resultats"
-    label: "Résultats"
-    description: "Modifier les résultats des matchs ainsi que les liens de classement et de calendrier."
-    files:
-      - name: "resultats"
-        label: "Résultats des matchs"
-        file: "data/resultats.json"
-        format: "json"
-        fields:
-          - label: "Matchs"
-            name: "matches"
-            widget: "resultsByCategory"
-            hint: "Sélectionnez d'abord la compétition et l'équipe. Un résultat de coupe est soit gagné, soit perdu."
-          - label: "Liens du classement et du calendrier"
-            name: "links"
-            widget: "resultsLinksByCategory"
-            hint: "En bas de la saisie des matchs, choisissez une compétition et une équipe pour modifier ou effacer ses liens externes."
-  - name: "adhesion"
-    label: "Adhésion 2026/2027"
-    description: "Choisir l'affichage de la page d'adhésion : formulaire ouvert ou message de fermeture."
-    files:
-      - name: "statut"
-        label: "Affichage des adhésions"
-        file: "data/adhesion.json"
-        format: "json"
-        fields:
-          - label: "Affichage"
-            name: "status"
-            widget: "select"
-            options:
-              - { label: "Afficher les formulaires d'adhésion", value: "open" }
-              - { label: "Afficher le message de fermeture", value: "closed" }
-  - name: "organigramme"
-    label: "Direction"
-    description: "Modifiez les rôles, les noms et les photos des membres de la direction du club."
-    files:
-      - name: "membres"
-        label: "Membres du club"
-        file: "data/organigramme.json"
-        format: "json"
-        fields:
->>>>>>> 8f4cb1ca31e121edd2df636953ee52de070e9fc2
           - label: "Membres de la direction"
             name: "roles"
             widget: "list"
@@ -238,7 +161,6 @@ collections:
               - { label: "Rôle", name: "role", widget: "string" }
               - { label: "Nom", name: "name", widget: "string" }
               - { label: "Photo du membre", name: "photo", widget: "image", required: false }
-<<<<<<< HEAD
 
       - name: "planning"
         label: "Planning Entraînement"
@@ -378,18 +300,11 @@ collections:
             widget: "convocationCategories"
             hint: "Sélectionnez une catégorie pour modifier ou effacer ses convocations."
 
-=======
-  - name: "equipes"
-    label: "Équipes"
-    description: "Modifiez les photos, l'encadrement et les informations de chaque catégorie d'équipe."
-    files:
->>>>>>> 8f4cb1ca31e121edd2df636953ee52de070e9fc2
       - name: "equipes"
         label: "Fiches des équipes"
         file: "data/equipes.json"
         format: "json"
         fields:
-<<<<<<< HEAD
           - label: "En-tête de la rubrique"
             name: "page"
             widget: "object"
@@ -398,8 +313,6 @@ collections:
             fields:
               - { label: "Sur-titre", name: "kicker", widget: "string", required: false, hint: "Laisser vide pour garder : « Les Équipes »." }
               - { label: "Titre", name: "title", widget: "string", required: false, hint: "Laisser vide pour garder le titre actuel. Entourez d'astérisques le texte à mettre en couleur." }
-=======
->>>>>>> 8f4cb1ca31e121edd2df636953ee52de070e9fc2
           - label: "Catégories"
             name: "categories"
             widget: "list"
@@ -450,7 +363,6 @@ collections:
                   - { label: "Nom et prénom", name: "name", widget: "string" }
                   - { label: "Photo d'identité", name: "photo", widget: "image", required: false }
                   - { label: "Numéro de téléphone", name: "phone", widget: "string", required: false }
-<<<<<<< HEAD
 
   # ===================== RÉSULTATS =====================
   - name: "resultats"
@@ -523,17 +435,6 @@ collections:
               - { label: "Texte sous le bouton d'envoi", name: "formNote", widget: "string", required: false, hint: "Laisser vide pour garder le texte actuel." }
               - { label: "Titre « direction »", name: "directionTitle", widget: "string", required: false, hint: "Laisser vide pour garder : « Contacter la direction du club »." }
               - { label: "Titre « responsables des équipes »", name: "teamsTitle", widget: "string", required: false, hint: "Laisser vide pour garder : « Contacter les responsables des équipes »." }
-=======
-  - name: "contacts"
-    label: "Contact et responsables"
-    description: "Modifiez les coordonnées affichées sur la page Contact et les responsables de chaque catégorie."
-    files:
-      - name: "contacts"
-        label: "Coordonnées et responsables"
-        file: "data/contacts.json"
-        format: "json"
-        fields:
->>>>>>> 8f4cb1ca31e121edd2df636953ee52de070e9fc2
           - label: "Coordonnées de la page Contact"
             name: "details"
             widget: "clubContactDetails"
@@ -546,7 +447,6 @@ collections:
             name: "clubContacts"
             widget: "clubContacts"
             hint: "Modifiez les rôles, noms et numéros de téléphone affichés sous les coordonnées."
-<<<<<<< HEAD
 
       - name: "merci-contact"
         label: "Page « Message envoyé »"
@@ -582,30 +482,3 @@ collections:
               - { label: "Compte TikTok", name: "tiktok", widget: "string", required: false, pattern: ['^https://', "L'adresse doit commencer par https://"] }
               - { label: "Mention de copyright (après « © année »)", name: "copyright", widget: "string" }
               - { label: "Phrase en bas à droite", name: "signature", widget: "string" }
-=======
-  - name: "documents"
-    label: "Documents officiels"
-    description: "Ajouter, modifier ou supprimer les PDF mis à disposition des visiteurs du site."
-    files:
-      - name: "documents"
-        label: "Documents du club"
-        file: "data/documents.json"
-        format: "json"
-        fields:
-          - label: "Documents"
-            name: "documents"
-            widget: "list"
-            add_to_top: true
-            collapsed: true
-            label_singular: "document"
-            summary: "{{fields.title}}"
-            fields:
-              - { label: "Nom du document PDF", name: "title", widget: "string" }
-              - label: "Fichier PDF"
-                name: "file"
-                widget: "file"
-                media_folder: "/documents"
-                public_folder: "/documents"
-                choose_url: false
-                hint: "Déposez le PDF ici. Il sera téléversé dans le dossier documents du dépôt Git et son lien sera ajouté automatiquement."
->>>>>>> 8f4cb1ca31e121edd2df636953ee52de070e9fc2
