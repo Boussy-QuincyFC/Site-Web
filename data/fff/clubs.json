@@ -1,0 +1,279 @@
+{
+  "clubs": [
+    {
+      "id": 121478,
+      "name": "Arpajon.Egly.La Norv",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC552500.jpg"
+    },
+    {
+      "id": 197728,
+      "name": "Athis Mons Uso",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC560615.jpg"
+    },
+    {
+      "id": 11129,
+      "name": "Ballainvilliers A.S.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC526862.jpg"
+    },
+    {
+      "id": 653,
+      "name": "Ballancourt Itt FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500646.jpg"
+    },
+    {
+      "id": 21151,
+      "name": "Benfica Yerres",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC541299.jpg"
+    },
+    {
+      "id": 10243,
+      "name": "Bergeries AS",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC525517.jpg"
+    },
+    {
+      "id": 13454,
+      "name": "Boissy FC 91",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC530244.jpg"
+    },
+    {
+      "id": 11964,
+      "name": "Bondoufle Am.C.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC528130.jpg"
+    },
+    {
+      "id": 293,
+      "name": "Brunoy FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500162.jpg"
+    },
+    {
+      "id": 112598,
+      "name": "Champlan Foot. C.O.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC551194.jpg"
+    },
+    {
+      "id": 590,
+      "name": "Dourdan Sport",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500530.jpg"
+    },
+    {
+      "id": 151241,
+      "name": "Epl Fc3v Ent",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+    },
+    {
+      "id": 617,
+      "name": "Etampes F.C.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+    },
+    {
+      "id": 197708,
+      "name": "Evry Courcouronnes",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC560597.jpg"
+    },
+    {
+      "id": 172394,
+      "name": "Evry F.C.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC563603.jpg"
+    },
+    {
+      "id": 9753,
+      "name": "Fleury 91 FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524861.jpg"
+    },
+    {
+      "id": 690,
+      "name": "Gif Sfoc",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500743.jpg"
+    },
+    {
+      "id": 9733,
+      "name": "Grigny Football 91",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+    },
+    {
+      "id": 200871,
+      "name": "Horizon Aventure Ass",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC561185.jpg"
+    },
+    {
+      "id": 7449,
+      "name": "Igny A.F.C.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC521237.jpg"
+    },
+    {
+      "id": 3516,
+      "name": "Janville Lardy A.S.L",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC509803.jpg"
+    },
+    {
+      "id": 182732,
+      "name": "Jeunesse Etampoise",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581141.jpg"
+    },
+    {
+      "id": 214,
+      "name": "Juvisy Academie",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500072.jpg"
+    },
+    {
+      "id": 5452,
+      "name": "Longjumeau F.C.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC517523.jpg"
+    },
+    {
+      "id": 168226,
+      "name": "M-N-Vdb FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC551438.jpg"
+    },
+    {
+      "id": 205119,
+      "name": "Marolles US FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC565186.jpg"
+    },
+    {
+      "id": 6053,
+      "name": "Massy 91 FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+    },
+    {
+      "id": 623,
+      "name": "Mennecy C.S.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500582.jpg"
+    },
+    {
+      "id": 9623,
+      "name": "Milly Gatinais FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524630.jpg"
+    },
+    {
+      "id": 630,
+      "name": "Montgeron E.S.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500592.jpg"
+    },
+    {
+      "id": 5968,
+      "name": "Morangis Chilly FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+    },
+    {
+      "id": 161641,
+      "name": "Morsang sur Orge FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC552483.jpg"
+    },
+    {
+      "id": 18542,
+      "name": "Ollainville AS",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC537760.jpg"
+    },
+    {
+      "id": 23619,
+      "name": "Orsay Bures FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC545759.jpg"
+    },
+    {
+      "id": 665,
+      "name": "Palaiseau U.S.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500684.jpg"
+    },
+    {
+      "id": 21042,
+      "name": "Pecqueuse A.S",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC541173.jpg"
+    },
+    {
+      "id": 201922,
+      "name": "Racing Club 91",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC564435.jpg"
+    },
+    {
+      "id": 206354,
+      "name": "Réal de Corbeil",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC565837.jpg"
+    },
+    {
+      "id": 645,
+      "name": "Ris Orangis U.S.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500623.jpg"
+    },
+    {
+      "id": 4979,
+      "name": "Saclas Mereville U.S",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC516187.jpg"
+    },
+    {
+      "id": 207448,
+      "name": "Savigny FC 91",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC566338.jpg"
+    },
+    {
+      "id": 11387,
+      "name": "St Germain Saintry",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+    },
+    {
+      "id": 6730,
+      "name": "St Michel F.C. 91",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC520101.jpg"
+    },
+    {
+      "id": 13460,
+      "name": "St Vrain Vlg Ent",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC530251.jpg"
+    },
+    {
+      "id": 675,
+      "name": "Ste Genevieve FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+    },
+    {
+      "id": 12327,
+      "name": "Ulis CO",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC528671.jpg"
+    },
+    {
+      "id": 650,
+      "name": "Val Yerres Crosne",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500640.jpg"
+    },
+    {
+      "id": 3279,
+      "name": "Verrieres le Buisson",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC508613.jpg"
+    },
+    {
+      "id": 8109,
+      "name": "Vigneux F.C.O.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC522260.jpg"
+    },
+    {
+      "id": 17288,
+      "name": "Villabe Et.S.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC535974.jpg"
+    },
+    {
+      "id": 9788,
+      "name": "Villebon Sp.F.",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524904.jpg"
+    },
+    {
+      "id": 12201,
+      "name": "Villejust Avenir",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC528454.jpg"
+    },
+    {
+      "id": 7311,
+      "name": "Villemoisson FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC521045.jpg"
+    },
+    {
+      "id": 191896,
+      "name": "Villiers sur Orge FC",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC582625.jpg"
+    },
+    {
+      "id": 4287,
+      "name": "Viry Chatillon ES",
+      "logo": "https://cdn-transverse.azureedge.net/phlogos/BC513751.jpg"
+    }
+  ]
+}
