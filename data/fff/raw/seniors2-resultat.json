@@ -1,0 +1,255 @@
+{
+  "@context": "/api/contexts/MatchEntity",
+  "@id": "/api/match_entities",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "ma_no": 56136417,
+      "competition": {
+        "cp_no": 455681,
+        "season": 2026,
+        "type": "CH",
+        "name": "SENIORS D5",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-02T16:07:14+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:32:32+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "external_updated_at": "2026-09-20T17:09:34+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 6,
+        "external_updated_at": "2026-08-27T13:32:01+00:00",
+        "name": "6"
+      },
+      "home": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "SEM",
+        "number": 3,
+        "code": 2,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455681,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D5",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:34:27+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 205119,
+          "external_updated_at": "2026-11-23T14:49:31+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC565186.jpg"
+        },
+        "category_code": "SEM",
+        "number": 1,
+        "code": 1,
+        "short_name": "MAROLLES US FC",
+        "short_name_ligue": "USM FC",
+        "short_name_federation": "USM FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455681,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D5",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456417,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:34:58+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 910970101,
+        "name": "STADE DE LA FERME",
+        "zip_code": "91800",
+        "city": "BOUSSY ST ANTOINE",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:06:34+00:00",
+        "address": "1 RUE DE ROCHOPT"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-29T00:00:00+00:00",
+      "time": "15H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 3,
+      "home_score": 3,
+      "home_but_contre": 0,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 0,
+      "away_score": 0,
+      "away_but_contre": 3,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 168594232,
+          "po_cod": "AC",
+          "prenom": "REMY",
+          "nom": "ALCIME",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-18T10:15:53+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26425089",
+      "external_updated_at": "2026-11-29T17:59:03+00:00",
+      "status_label": "/"
+    }
+  ],
+  "hydra:totalItems": 1,
+  "hydra:search": {
+    "@type": "hydra:IriTemplate",
+    "hydra:template": "/api/clubs/186863/equipes/3/resultat{?clNo,competition.cp_no,competition.cp_no[],ma_dat[before],ma_dat[strictly_before],ma_dat[after],ma_dat[strictly_after]}",
+    "hydra:variableRepresentation": "BasicRepresentation",
+    "hydra:mapping": [
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "clNo",
+        "property": "clNo",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no[]",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[after]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_after]",
+        "property": "ma_dat",
+        "required": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "@context": "/api/contexts/ClassementJournee",
+  "@id": "/api/compets/456310/phases/1/poules/3/classement_journees",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 21,
+      "penalty_point_count": 0,
+      "won_games_count": 7,
+      "draw_games_count": 0,
+      "lost_games_count": 0,
+      "forfeits_games_count": 0,
+      "goals_for_count": 65,
+      "goals_against_count": 3,
+      "rank": 1,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 690,
+          "external_updated_at": "2026-09-30T09:24:55+00:00"
+        },
+        "category_code": "U15",
+        "number": 6,
+        "code": 1,
+        "short_name": "GIF SFOC",
+        "short_name_ligue": "GIF SECT. FOOT OC",
+        "short_name_federation": "GIF SECT. FOOT OC",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:37:57+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 62,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 18,
+      "penalty_point_count": 0,
+      "won_games_count": 6,
+      "draw_games_count": 0,
+      "lost_games_count": 1,
+      "forfeits_games_count": 0,
+      "goals_for_count": 32,
+      "goals_against_count": 15,
+      "rank": 2,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 630,
+          "external_updated_at": "2026-11-16T15:14:57+00:00"
+        },
+        "category_code": "U15",
+        "number": 8,
+        "code": 1,
+        "short_name": "MONTGERON E.S.",
+        "short_name_ligue": "MONTGERON E.S.",
+        "short_name_federation": "MONTGERON E.S.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:37:55+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 17,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 15,
+      "penalty_point_count": 0,
+      "won_games_count": 5,
+      "draw_games_count": 0,
+      "lost_games_count": 2,
+      "forfeits_games_count": 0,
+      "goals_for_count": 27,
+      "goals_against_count": 8,
+      "rank": 3,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 3516,
+          "external_updated_at": "2026-09-24T14:45:07+00:00"
+        },
+        "category_code": "U15",
+        "number": 8,
+        "code": 1,
+        "short_name": "JANVILLE LARDY A.S.L",
+        "short_name_ligue": "JANVILLE LARDY A.S.L",
+        "short_name_federation": "JANVILLE LARDY A.S.L",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:38:16+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 19,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 12,
+      "penalty_point_count": 0,
+      "won_games_count": 4,
+      "draw_games_count": 0,
+      "lost_games_count": 3,
+      "forfeits_games_count": 0,
+      "goals_for_count": 26,
+      "goals_against_count": 23,
+      "rank": 4,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 121478,
+          "external_updated_at": "2026-08-24T14:51:40+00:00"
+        },
+        "category_code": "U15",
+        "number": 10,
+        "code": 2,
+        "short_name": "ARPAJON.EGLY.LA NORV",
+        "short_name_ligue": "FC 91 A.E.L",
+        "short_name_federation": "FC 91 A.E.L",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:39:20+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 3,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 11,
+      "penalty_point_count": 0,
+      "won_games_count": 3,
+      "draw_games_count": 2,
+      "lost_games_count": 2,
+      "forfeits_games_count": 0,
+      "goals_for_count": 13,
+      "goals_against_count": 13,
+      "rank": 5,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 8109,
+          "external_updated_at": "2026-08-24T12:35:26+00:00"
+        },
+        "category_code": "U15",
+        "number": 9,
+        "code": 2,
+        "short_name": "VIGNEUX F.C.O.",
+        "short_name_ligue": "VIGNEUX F.C.O.",
+        "short_name_federation": "VIGNEUX F.C.O.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:38:39+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 0,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 7,
+      "penalty_point_count": 0,
+      "won_games_count": 2,
+      "draw_games_count": 1,
+      "lost_games_count": 3,
+      "forfeits_games_count": 0,
+      "goals_for_count": 21,
+      "goals_against_count": 17,
+      "rank": 6,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 665,
+          "external_updated_at": "2026-08-24T14:18:27+00:00"
+        },
+        "category_code": "U15",
+        "number": 12,
+        "code": 2,
+        "short_name": "PALAISEAU U.S.",
+        "short_name_ligue": "PALAISEAU U.S.",
+        "short_name_federation": "PALAISEAU U.S.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:37:56+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 4,
+      "total_games_count": 6,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 6,
+      "penalty_point_count": 0,
+      "won_games_count": 2,
+      "draw_games_count": 0,
+      "lost_games_count": 5,
+      "forfeits_games_count": 0,
+      "goals_for_count": 18,
+      "goals_against_count": 19,
+      "rank": 7,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 6730,
+          "external_updated_at": "2026-11-25T16:13:07+00:00"
+        },
+        "category_code": "U15",
+        "number": 12,
+        "code": 2,
+        "short_name": "ST MICHEL F.C. 91",
+        "short_name_ligue": "ST MICHEL F.C. 91",
+        "short_name_federation": "ST MICHEL F.C. 91",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:38:33+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 1,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 5,
+      "penalty_point_count": 0,
+      "won_games_count": 1,
+      "draw_games_count": 2,
+      "lost_games_count": 4,
+      "forfeits_games_count": 0,
+      "goals_for_count": 11,
+      "goals_against_count": 26,
+      "rank": 8,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 182732,
+          "external_updated_at": "2026-10-02T08:42:03+00:00"
+        },
+        "category_code": "U15",
+        "number": 10,
+        "code": 1,
+        "short_name": "JEUNESSE ETAMPOISE",
+        "short_name_ligue": "JEUNESSE ETAMPOISE",
+        "short_name_federation": "JEUNESSE ETAMPOISE",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:39:30+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 15,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 3,
+      "penalty_point_count": 0,
+      "won_games_count": 1,
+      "draw_games_count": 1,
+      "lost_games_count": 3,
+      "forfeits_games_count": 1,
+      "goals_for_count": 10,
+      "goals_against_count": 26,
+      "rank": 9,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00"
+        },
+        "category_code": "U15",
+        "number": 8,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:39:32+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 16,
+      "total_games_count": 6,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 0,
+      "penalty_point_count": 0,
+      "won_games_count": 0,
+      "draw_games_count": 0,
+      "lost_games_count": 7,
+      "forfeits_games_count": 0,
+      "goals_for_count": 9,
+      "goals_against_count": 82,
+      "rank": 10,
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 13460,
+          "external_updated_at": "2026-09-15T14:03:53+00:00"
+        },
+        "category_code": "U15",
+        "number": 3,
+        "code": 1,
+        "short_name": "ST VRAIN VLG ENT",
+        "short_name_ligue": "ENT.VLG ST VRAIN",
+        "short_name_federation": "ENT.VLG ST VRAIN",
+        "type": "E",
+        "external_updated_at": "2026-09-04T12:19:13+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T10:55:31+00:00",
+      "goals_diff": 73,
+      "total_games_count": 7,
+      "is_forfait": false
+    }
+  ],
+  "hydra:totalItems": 10
+}

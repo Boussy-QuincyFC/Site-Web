@@ -1,0 +1,5949 @@
+{
+  "@context": "/api/contexts/MatchEntity",
+  "@id": "/api/match_entities",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "ma_no": 79522466,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 1,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "1"
+      },
+      "home": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 913770601,
+        "name": "Parc Des Sports 2 N°1 (ex Diaz)",
+        "zip_code": "91300",
+        "city": "MASSY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-10-20T11:51:16+00:00",
+        "address": "294 AVENUE DU MARECHAL LECLERC"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-09T00:00:00+00:00",
+      "time": "17H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:38+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522465,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 1,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "1"
+      },
+      "home": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-09T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:38+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522464,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 1,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "1"
+      },
+      "home": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-09T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:38+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522463,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 1,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "1"
+      },
+      "home": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 915730101,
+        "name": "STADE JUST FONTAINE",
+        "zip_code": "91280",
+        "city": "ST PIERRE DU PERRAY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:13:50+00:00",
+        "address": "PARC INTERCOMMUNAL DES SPORTS 8 RUE ANTONIO VIVALDI"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-09T00:00:00+00:00",
+      "time": "16H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:38+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522462,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 1,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "1"
+      },
+      "home": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 915490104,
+        "name": "PARC DES SPORTS LÉO LAGRANGE 4",
+        "zip_code": "91700",
+        "city": "STE GENEVIEVE DES BOIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-11-30T08:57:33+00:00",
+        "address": "TERRAIN ANNEXE 2 RUE LEO LAGRANGE"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-09T00:00:00+00:00",
+      "time": "17H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:38+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522471,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 2,
+        "external_updated_at": "2026-09-27T08:10:25+00:00",
+        "name": "2"
+      },
+      "home": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 913380101,
+        "name": "STADE VINCENT COUPET 1",
+        "zip_code": "91470",
+        "city": "LIMOURS",
+        "libelle_surface": "Pelouse Naturelle",
+        "external_updated_at": "2026-10-14T10:56:01+00:00",
+        "address": "ROUTE D ARPAJON"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-09-26T00:00:00+00:00",
+      "time": "14H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "PE",
+      "cr_nb_but": 0,
+      "home_score": 0,
+      "home_but_contre": 4,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "GA",
+      "away_nb_but": 4,
+      "away_score": 4,
+      "away_but_contre": 0,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165161260,
+          "po_cod": "AC",
+          "prenom": "MOHAMED",
+          "nom": "ZOUE",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-09-21T12:02:03+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26206353",
+      "external_updated_at": "2026-09-27T08:10:14+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522469,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 2,
+        "external_updated_at": "2026-09-27T08:10:25+00:00",
+        "name": "2"
+      },
+      "home": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 912230101,
+        "name": "COMPLEXE SPORTIF JO BOUILLON",
+        "zip_code": "91150",
+        "city": "ETAMPES",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:08:50+00:00",
+        "address": "RUE DU FILOIR"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-09-26T00:00:00+00:00",
+      "time": "13H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "PE",
+      "cr_nb_but": 0,
+      "home_score": 0,
+      "home_but_contre": 3,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "GA",
+      "away_nb_but": 3,
+      "away_score": 3,
+      "away_but_contre": 0,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165161259,
+          "po_cod": "AC",
+          "prenom": "HAMIDOU",
+          "nom": "SACKO",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-09-24T15:15:52+00:00"
+        }
+      ],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-03T13:03:39+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522467,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 2,
+        "external_updated_at": "2026-09-27T08:10:25+00:00",
+        "name": "2"
+      },
+      "home": null,
+      "away": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-09-26T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:38+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522468,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 2,
+        "external_updated_at": "2026-09-27T08:10:25+00:00",
+        "name": "2"
+      },
+      "home": null,
+      "away": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-09-26T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:38+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522470,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 2,
+        "external_updated_at": "2026-09-27T08:10:25+00:00",
+        "name": "2"
+      },
+      "home": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 910970101,
+        "name": "STADE DE LA FERME",
+        "zip_code": "91800",
+        "city": "BOUSSY ST ANTOINE",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:06:34+00:00",
+        "address": "1 RUE DE ROCHOPT"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-07T00:00:00+00:00",
+      "time": "14H30",
+      "initial_date": "2026-09-26T00:00:00+00:00",
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 6,
+      "home_score": 6,
+      "home_but_contre": 0,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 0,
+      "away_score": 0,
+      "away_but_contre": 6,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165161261,
+          "po_cod": "AC",
+          "prenom": "WILLIAM",
+          "nom": "TCHALA",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-06T13:26:43+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26374979",
+      "external_updated_at": "2026-11-07T19:00:12+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522472,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "3"
+      },
+      "home": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 912860102,
+        "name": "Stade Jean Miaud N° 2",
+        "zip_code": "91350",
+        "city": "GRIGNY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-07-06T10:11:31+00:00",
+        "address": "2 RUE DU RAVIN"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-17T00:00:00+00:00",
+      "time": "15H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 5,
+      "home_score": 5,
+      "home_but_contre": 0,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 0,
+      "away_score": 0,
+      "away_but_contre": 5,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165716799,
+          "po_cod": "AC",
+          "prenom": "CEDRIK",
+          "nom": "CHALAL",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-10-16T14:50:06+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26230374",
+      "external_updated_at": "2026-10-17T17:28:26+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522473,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "3"
+      },
+      "home": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-17T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:40+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522475,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "3"
+      },
+      "home": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 914320103,
+        "name": "COMPLEXE SPORTIF DU COSEC 3",
+        "zip_code": "91420",
+        "city": "MORANGIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-09-29T08:55:02+00:00",
+        "address": "TERRAIN ANNEXE 2 RUE COLETTE BESSON"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-17T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 6,
+      "home_score": 6,
+      "home_but_contre": 2,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 2,
+      "away_score": 2,
+      "away_but_contre": 6,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165716756,
+          "po_cod": "AC",
+          "prenom": "MEHDI",
+          "nom": "HAMZAOUI",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-09-24T11:41:17+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26230373",
+      "external_updated_at": "2026-10-18T00:38:53+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522474,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "3"
+      },
+      "home": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-17T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:40+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522476,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "3"
+      },
+      "home": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 913770601,
+        "name": "Parc Des Sports 2 N°1 (ex Diaz)",
+        "zip_code": "91300",
+        "city": "MASSY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-10-20T11:51:16+00:00",
+        "address": "294 AVENUE DU MARECHAL LECLERC"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-17T00:00:00+00:00",
+      "time": "17H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "PE",
+      "cr_nb_but": 3,
+      "home_score": 3,
+      "home_but_contre": 4,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "GA",
+      "away_nb_but": 4,
+      "away_score": 4,
+      "away_but_contre": 3,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165716884,
+          "po_cod": "AC",
+          "prenom": "Anonyme",
+          "nom": "",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-10-16T14:49:23+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26230375",
+      "external_updated_at": "2026-10-17T19:06:25+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522477,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 4,
+        "external_updated_at": "2026-11-03T13:03:43+00:00",
+        "name": "4"
+      },
+      "home": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 912230101,
+        "name": "COMPLEXE SPORTIF JO BOUILLON",
+        "zip_code": "91150",
+        "city": "ETAMPES",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:08:50+00:00",
+        "address": "RUE DU FILOIR"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-10T00:00:00+00:00",
+      "time": "13H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "PE",
+      "cr_nb_but": 0,
+      "home_score": 0,
+      "home_but_contre": 3,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "GA",
+      "away_nb_but": 3,
+      "away_score": 3,
+      "away_but_contre": 0,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165552634,
+          "po_cod": "AC",
+          "prenom": "IWAN",
+          "nom": "ACHEMAOUI",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-09-23T10:55:29+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26228354",
+      "external_updated_at": "2026-10-10T14:49:04+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522481,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 4,
+        "external_updated_at": "2026-11-03T13:03:43+00:00",
+        "name": "4"
+      },
+      "home": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 912860102,
+        "name": "Stade Jean Miaud N° 2",
+        "zip_code": "91350",
+        "city": "GRIGNY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-07-06T10:11:31+00:00",
+        "address": "2 RUE DU RAVIN"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-10T00:00:00+00:00",
+      "time": "15H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 4,
+      "home_score": 4,
+      "home_but_contre": 0,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 0,
+      "away_score": 0,
+      "away_but_contre": 4,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165552636,
+          "po_cod": "AC",
+          "prenom": "MATTHIEU",
+          "nom": "MONTAUFIER",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-09-23T10:55:28+00:00"
+        }
+      ],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-03T15:30:40+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522480,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 4,
+        "external_updated_at": "2026-11-03T13:03:43+00:00",
+        "name": "4"
+      },
+      "home": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 913380101,
+        "name": "STADE VINCENT COUPET 1",
+        "zip_code": "91470",
+        "city": "LIMOURS",
+        "libelle_surface": "Pelouse Naturelle",
+        "external_updated_at": "2026-10-14T10:56:01+00:00",
+        "address": "ROUTE D ARPAJON"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-10T00:00:00+00:00",
+      "time": "14H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 3,
+      "home_score": 3,
+      "home_but_contre": 0,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 0,
+      "away_score": 0,
+      "away_but_contre": 3,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 165552635,
+          "po_cod": "AC",
+          "prenom": "RAYANE",
+          "nom": "BEN ABDALLAH",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-09-23T10:55:28+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26228359",
+      "external_updated_at": "2026-10-10T15:45:25+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522479,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 4,
+        "external_updated_at": "2026-11-03T13:03:43+00:00",
+        "name": "4"
+      },
+      "home": null,
+      "away": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-10T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:42+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522478,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 4,
+        "external_updated_at": "2026-11-03T13:03:43+00:00",
+        "name": "4"
+      },
+      "home": null,
+      "away": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-10-10T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:42+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522482,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 5,
+        "external_updated_at": "2026-11-07T16:02:04+00:00",
+        "name": "5"
+      },
+      "home": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 915490104,
+        "name": "PARC DES SPORTS LÉO LAGRANGE 4",
+        "zip_code": "91700",
+        "city": "STE GENEVIEVE DES BOIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-11-30T08:57:33+00:00",
+        "address": "TERRAIN ANNEXE 2 RUE LEO LAGRANGE"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-07T00:00:00+00:00",
+      "time": "17H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "NU",
+      "cr_nb_but": 3,
+      "home_score": 3,
+      "home_but_contre": 3,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "NU",
+      "away_nb_but": 3,
+      "away_score": 3,
+      "away_but_contre": 3,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 167287252,
+          "po_cod": "AC",
+          "prenom": "KOSSIVI KALEB",
+          "nom": "AHOUN",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-10-22T10:25:34+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26319439",
+      "external_updated_at": "2026-11-07T19:27:23+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522483,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 5,
+        "external_updated_at": "2026-11-07T16:02:04+00:00",
+        "name": "5"
+      },
+      "home": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 915730101,
+        "name": "STADE JUST FONTAINE",
+        "zip_code": "91280",
+        "city": "ST PIERRE DU PERRAY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:13:50+00:00",
+        "address": "PARC INTERCOMMUNAL DES SPORTS 8 RUE ANTONIO VIVALDI"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-07T00:00:00+00:00",
+      "time": "16H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "PE",
+      "cr_nb_but": 0,
+      "home_score": 0,
+      "home_but_contre": 2,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "GA",
+      "away_nb_but": 2,
+      "away_score": 2,
+      "away_but_contre": 0,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 167287250,
+          "po_cod": "AC",
+          "prenom": "Anonyme",
+          "nom": "",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-10-22T10:25:38+00:00"
+        }
+      ],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-17T11:35:10+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522484,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 5,
+        "external_updated_at": "2026-11-07T16:02:04+00:00",
+        "name": "5"
+      },
+      "home": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-07T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:50+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522485,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 5,
+        "external_updated_at": "2026-11-07T16:02:04+00:00",
+        "name": "5"
+      },
+      "home": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 913770601,
+        "name": "Parc Des Sports 2 N°1 (ex Diaz)",
+        "zip_code": "91300",
+        "city": "MASSY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-10-20T11:51:16+00:00",
+        "address": "294 AVENUE DU MARECHAL LECLERC"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-07T00:00:00+00:00",
+      "time": "14H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 7,
+      "home_score": 7,
+      "home_but_contre": 1,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 1,
+      "away_score": 1,
+      "away_but_contre": 7,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 167287251,
+          "po_cod": "AC",
+          "prenom": "INES",
+          "nom": "CHETTOUH",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-10-22T10:25:34+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26319438",
+      "external_updated_at": "2026-11-07T16:01:53+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522486,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 5,
+        "external_updated_at": "2026-11-07T16:02:04+00:00",
+        "name": "5"
+      },
+      "home": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-07T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:53+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522491,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 6,
+        "external_updated_at": "2026-11-17T11:35:10+00:00",
+        "name": "6"
+      },
+      "home": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 915730101,
+        "name": "STADE JUST FONTAINE",
+        "zip_code": "91280",
+        "city": "ST PIERRE DU PERRAY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:13:50+00:00",
+        "address": "PARC INTERCOMMUNAL DES SPORTS 8 RUE ANTONIO VIVALDI"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-14T00:00:00+00:00",
+      "time": "16H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "NU",
+      "cr_nb_but": 3,
+      "home_score": 3,
+      "home_but_contre": 3,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "NU",
+      "away_nb_but": 3,
+      "away_score": 3,
+      "away_but_contre": 3,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 168390058,
+          "po_cod": "AC",
+          "prenom": "GRACE",
+          "nom": "NZILA GOMA",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-12T16:45:41+00:00"
+        }
+      ],
+      "match_feuille": null,
+      "external_updated_at": "2026-12-01T11:46:22+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522487,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 6,
+        "external_updated_at": "2026-11-17T11:35:10+00:00",
+        "name": "6"
+      },
+      "home": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 912860102,
+        "name": "Stade Jean Miaud N° 2",
+        "zip_code": "91350",
+        "city": "GRIGNY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-07-06T10:11:31+00:00",
+        "address": "2 RUE DU RAVIN"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-14T00:00:00+00:00",
+      "time": "15H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 3,
+      "home_score": 3,
+      "home_but_contre": 1,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 1,
+      "away_score": 1,
+      "away_but_contre": 3,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 168390057,
+          "po_cod": "AC",
+          "prenom": "ADAM",
+          "nom": "BENCHIEKH",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-13T10:43:08+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26386568",
+      "external_updated_at": "2026-11-14T17:38:15+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522488,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 6,
+        "external_updated_at": "2026-11-17T11:35:10+00:00",
+        "name": "6"
+      },
+      "home": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 913380101,
+        "name": "STADE VINCENT COUPET 1",
+        "zip_code": "91470",
+        "city": "LIMOURS",
+        "libelle_surface": "Pelouse Naturelle",
+        "external_updated_at": "2026-10-14T10:56:01+00:00",
+        "address": "ROUTE D ARPAJON"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-14T00:00:00+00:00",
+      "time": "14H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 7,
+      "home_score": 7,
+      "home_but_contre": 0,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 0,
+      "away_score": 0,
+      "away_but_contre": 7,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 168390056,
+          "po_cod": "AC",
+          "prenom": "KOSSIVI KALEB",
+          "nom": "AHOUN",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-12T16:45:40+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26389322",
+      "external_updated_at": "2026-11-14T16:12:22+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522489,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 6,
+        "external_updated_at": "2026-11-17T11:35:10+00:00",
+        "name": "6"
+      },
+      "home": null,
+      "away": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-14T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:53+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522490,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 6,
+        "external_updated_at": "2026-11-17T11:35:10+00:00",
+        "name": "6"
+      },
+      "home": null,
+      "away": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-14T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:53+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522492,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 7,
+        "external_updated_at": "2026-12-01T11:46:18+00:00",
+        "name": "7"
+      },
+      "home": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-28T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:52+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522494,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 7,
+        "external_updated_at": "2026-12-01T11:46:18+00:00",
+        "name": "7"
+      },
+      "home": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 914320103,
+        "name": "COMPLEXE SPORTIF DU COSEC 3",
+        "zip_code": "91420",
+        "city": "MORANGIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-09-29T08:55:02+00:00",
+        "address": "TERRAIN ANNEXE 2 RUE COLETTE BESSON"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-28T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "PE",
+      "cr_nb_but": 1,
+      "home_score": 1,
+      "home_but_contre": 2,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "GA",
+      "away_nb_but": 2,
+      "away_score": 2,
+      "away_but_contre": 1,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 169069366,
+          "po_cod": "AC",
+          "prenom": "Anonyme",
+          "nom": "",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-27T17:04:32+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26447334",
+      "external_updated_at": "2026-11-28T20:34:19+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522493,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 7,
+        "external_updated_at": "2026-12-01T11:46:18+00:00",
+        "name": "7"
+      },
+      "home": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 910970101,
+        "name": "STADE DE LA FERME",
+        "zip_code": "91800",
+        "city": "BOUSSY ST ANTOINE",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:06:34+00:00",
+        "address": "1 RUE DE ROCHOPT"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-28T00:00:00+00:00",
+      "time": "16H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 3,
+      "home_score": 3,
+      "home_but_contre": 2,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 2,
+      "away_score": 2,
+      "away_but_contre": 3,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 169069367,
+          "po_cod": "AC",
+          "prenom": "GLOIRE",
+          "nom": "MBEMBA BIBAKU",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-27T17:02:44+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26446607",
+      "external_updated_at": "2026-11-28T17:55:21+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522495,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 7,
+        "external_updated_at": "2026-12-01T11:46:18+00:00",
+        "name": "7"
+      },
+      "home": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 915490104,
+        "name": "PARC DES SPORTS LÉO LAGRANGE 4",
+        "zip_code": "91700",
+        "city": "STE GENEVIEVE DES BOIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-11-30T08:57:33+00:00",
+        "address": "TERRAIN ANNEXE 2 RUE LEO LAGRANGE"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-28T00:00:00+00:00",
+      "time": "17H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 9,
+      "home_score": 9,
+      "home_but_contre": 0,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "PE",
+      "away_nb_but": 0,
+      "away_score": 0,
+      "away_but_contre": 9,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 169069368,
+          "po_cod": "AC",
+          "prenom": "RAYANE",
+          "nom": "BEN ABDALLAH",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-27T17:02:46+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26445346",
+      "external_updated_at": "2026-11-28T19:20:36+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522496,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 7,
+        "external_updated_at": "2026-12-01T11:46:18+00:00",
+        "name": "7"
+      },
+      "home": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-28T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:52+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522498,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 8,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "8"
+      },
+      "home": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 913380101,
+        "name": "STADE VINCENT COUPET 1",
+        "zip_code": "91470",
+        "city": "LIMOURS",
+        "libelle_surface": "Pelouse Naturelle",
+        "external_updated_at": "2026-10-14T10:56:01+00:00",
+        "address": "ROUTE D ARPAJON"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-05T00:00:00+00:00",
+      "time": "14H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:48+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522499,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 8,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "8"
+      },
+      "home": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 912860102,
+        "name": "Stade Jean Miaud N° 2",
+        "zip_code": "91350",
+        "city": "GRIGNY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-07-06T10:11:31+00:00",
+        "address": "2 RUE DU RAVIN"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-05T00:00:00+00:00",
+      "time": "15H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:48+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522500,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 8,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "8"
+      },
+      "home": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 915730101,
+        "name": "STADE JUST FONTAINE",
+        "zip_code": "91280",
+        "city": "ST PIERRE DU PERRAY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:13:50+00:00",
+        "address": "PARC INTERCOMMUNAL DES SPORTS 8 RUE ANTONIO VIVALDI"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-05T00:00:00+00:00",
+      "time": "16H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:48+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522501,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 8,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "8"
+      },
+      "home": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 915490104,
+        "name": "PARC DES SPORTS LÉO LAGRANGE 4",
+        "zip_code": "91700",
+        "city": "STE GENEVIEVE DES BOIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-11-30T08:57:33+00:00",
+        "address": "TERRAIN ANNEXE 2 RUE LEO LAGRANGE"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-05T00:00:00+00:00",
+      "time": "17H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:49+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522497,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 8,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "8"
+      },
+      "home": null,
+      "away": null,
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-05T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:52+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522503,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 9,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "9"
+      },
+      "home": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 11387,
+          "external_updated_at": "2026-12-02T13:05:26+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC527270.jpg"
+        },
+        "category_code": "U15F",
+        "number": 9,
+        "code": 1,
+        "short_name": "ST GERMAIN SAINTRY",
+        "short_name_ligue": "ST GERMAIN ST PIERRE",
+        "short_name_federation": "ST GERMAIN ST PIERRE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 910970101,
+        "name": "STADE DE LA FERME",
+        "zip_code": "91800",
+        "city": "BOUSSY ST ANTOINE",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:06:34+00:00",
+        "address": "1 RUE DE ROCHOPT"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-16T00:00:00+00:00",
+      "time": "14H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:49+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522502,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 9,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "9"
+      },
+      "home": {
+        "club": {
+          "cl_no": 5968,
+          "external_updated_at": "2026-11-29T12:48:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg"
+        },
+        "category_code": "U15F",
+        "number": 17,
+        "code": 1,
+        "short_name": "MORANGIS CHILLY FC",
+        "short_name_ligue": "MORANGIS CHILLY FC",
+        "short_name_federation": "MORANGIS CHILLY FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "U15F",
+        "number": 16,
+        "code": 1,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 914320103,
+        "name": "COMPLEXE SPORTIF DU COSEC 3",
+        "zip_code": "91420",
+        "city": "MORANGIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-09-29T08:55:02+00:00",
+        "address": "TERRAIN ANNEXE 2 RUE COLETTE BESSON"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-16T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:49+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522504,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 9,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "9"
+      },
+      "home": null,
+      "away": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "U15F",
+        "number": 11,
+        "code": 1,
+        "short_name": "EPL FC3V ENT",
+        "short_name_ligue": "ENT-FC3V-EPL",
+        "short_name_federation": "ENT-FC3V-EPL",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-11T16:00:40+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-16T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:49+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522505,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 9,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "9"
+      },
+      "home": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500570.jpg"
+        },
+        "category_code": "U15F",
+        "number": 13,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:52+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 912230101,
+        "name": "COMPLEXE SPORTIF JO BOUILLON",
+        "zip_code": "91150",
+        "city": "ETAMPES",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:08:50+00:00",
+        "address": "RUE DU FILOIR"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-16T00:00:00+00:00",
+      "time": "13H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:49+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 79522506,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 9,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "9"
+      },
+      "home": null,
+      "away": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "U15F",
+        "number": 19,
+        "code": 1,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:59+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": null,
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2027-01-16T00:00:00+00:00",
+      "time": "",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:49+00:00",
+      "status_label": "/"
+    }
+  ],
+  "hydra:totalItems": 45,
+  "hydra:view": {
+    "@id": "/api/compets/456387/phases/1/poules/2/matchs?page=1",
+    "@type": "hydra:PartialCollectionView",
+    "hydra:first": "/api/compets/456387/phases/1/poules/2/matchs?page=1",
+    "hydra:last": "/api/compets/456387/phases/1/poules/2/matchs?page=2",
+    "hydra:next": "/api/compets/456387/phases/1/poules/2/matchs?page=2"
+  },
+  "hydra:search": {
+    "@type": "hydra:IriTemplate",
+    "hydra:template": "/api/compets/456387/phases/1/poules/2/matchs{?clNo,competition.cp_no,competition.cp_no[],ma_dat[before],ma_dat[strictly_before],ma_dat[after],ma_dat[strictly_after]}",
+    "hydra:variableRepresentation": "BasicRepresentation",
+    "hydra:mapping": [
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "clNo",
+        "property": "clNo",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no[]",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[after]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_after]",
+        "property": "ma_dat",
+        "required": false
+      }
+    ]
+  }
+}

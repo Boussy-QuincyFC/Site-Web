@@ -1,0 +1,215 @@
+{
+  "@context": "/api/contexts/MatchEntity",
+  "@id": "/api/match_entities",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "ma_no": 56141555,
+      "competition": {
+        "cp_no": 455897,
+        "season": 2026,
+        "type": "CH",
+        "name": "VÉTÉRANS D3",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-02T16:04:13+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:32:33+00:00"
+      },
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "external_updated_at": "2026-09-20T11:35:36+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 6,
+        "external_updated_at": "2026-08-27T13:34:58+00:00",
+        "name": "6"
+      },
+      "home": {
+        "club": {
+          "cl_no": 191896,
+          "external_updated_at": "2026-09-01T12:24:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC582625.jpg"
+        },
+        "category_code": "SEM",
+        "number": 1,
+        "code": 1,
+        "short_name": "VILLIERS SUR ORGE FC",
+        "short_name_ligue": "FC VILLIERS SUR ORGE",
+        "short_name_federation": "FC VILLIERS SUR ORGE",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456452,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE VÉTÉRANS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-11-23T14:56:18+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 455897,
+              "season": 2026,
+              "type": "CH",
+              "name": "VÉTÉRANS D3",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:04:13+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:34:34+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "SEM",
+        "number": 4,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456452,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE VÉTÉRANS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-11-23T14:56:18+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:34:27+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 912070101,
+        "name": "Stade  François Faillu N° 1",
+        "zip_code": "91520",
+        "city": "EGLY",
+        "libelle_surface": "Pelouse Naturelle",
+        "external_updated_at": "2026-06-07T13:08:34+00:00",
+        "address": "RUE DU STADE"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-29T00:00:00+00:00",
+      "time": "09H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "PE",
+      "cr_nb_but": 2,
+      "home_score": 2,
+      "home_but_contre": 4,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "GA",
+      "away_nb_but": 4,
+      "away_score": 4,
+      "away_but_contre": 2,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": "/api/match_feuilles/26445244",
+      "external_updated_at": "2026-11-29T12:07:55+00:00",
+      "status_label": "/"
+    }
+  ],
+  "hydra:totalItems": 1,
+  "hydra:search": {
+    "@type": "hydra:IriTemplate",
+    "hydra:template": "/api/clubs/186863/equipes/4/resultat{?clNo,competition.cp_no,competition.cp_no[],ma_dat[before],ma_dat[strictly_before],ma_dat[after],ma_dat[strictly_after]}",
+    "hydra:variableRepresentation": "BasicRepresentation",
+    "hydra:mapping": [
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "clNo",
+        "property": "clNo",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no[]",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[after]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_after]",
+        "property": "ma_dat",
+        "required": false
+      }
+    ]
+  }
+}

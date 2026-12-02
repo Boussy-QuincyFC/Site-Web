@@ -1,0 +1,548 @@
+{
+  "@context": "/api/contexts/ClassementJournee",
+  "@id": "/api/compets/455671/phases/1/poules/2/classement_journees",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 17,
+      "penalty_point_count": 0,
+      "won_games_count": 5,
+      "draw_games_count": 2,
+      "lost_games_count": 1,
+      "forfeits_games_count": 0,
+      "goals_for_count": 22,
+      "goals_against_count": 15,
+      "rank": 1,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 3279,
+          "external_updated_at": "2026-12-02T07:53:36+00:00"
+        },
+        "category_code": "SEM",
+        "number": 3,
+        "code": 1,
+        "short_name": "VERRIERES LE BUISSON",
+        "short_name_ligue": "VERRIERES LE BUISSON",
+        "short_name_federation": "VERRIERES LE BUISSON",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:22:00+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 7,
+      "total_games_count": 8,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 16,
+      "penalty_point_count": 0,
+      "won_games_count": 5,
+      "draw_games_count": 1,
+      "lost_games_count": 1,
+      "forfeits_games_count": 0,
+      "goals_for_count": 22,
+      "goals_against_count": 7,
+      "rank": 2,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 161641,
+          "external_updated_at": "2026-09-03T13:34:35+00:00"
+        },
+        "category_code": "SEM",
+        "number": 2,
+        "code": 1,
+        "short_name": "MORSANG SUR ORGE FC",
+        "short_name_ligue": "MORSANG SUR ORGE FC",
+        "short_name_federation": "MORSANG SUR ORGE FC",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:34:02+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 15,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 16,
+      "penalty_point_count": 0,
+      "won_games_count": 5,
+      "draw_games_count": 1,
+      "lost_games_count": 1,
+      "forfeits_games_count": 0,
+      "goals_for_count": 21,
+      "goals_against_count": 9,
+      "rank": 3,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00"
+        },
+        "category_code": "SEM",
+        "number": 9,
+        "code": 2,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:24:57+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 12,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 14,
+      "penalty_point_count": 0,
+      "won_games_count": 4,
+      "draw_games_count": 2,
+      "lost_games_count": 1,
+      "forfeits_games_count": 0,
+      "goals_for_count": 17,
+      "goals_against_count": 11,
+      "rank": 4,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 197728,
+          "external_updated_at": "2026-10-07T11:34:04+00:00"
+        },
+        "category_code": "SEM",
+        "number": 4,
+        "code": 1,
+        "short_name": "ATHIS MONS USO",
+        "short_name_ligue": "ATHIS MONS USO",
+        "short_name_federation": "ATHIS MONS USO",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:34:44+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 6,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 11,
+      "penalty_point_count": 0,
+      "won_games_count": 3,
+      "draw_games_count": 2,
+      "lost_games_count": 2,
+      "forfeits_games_count": 0,
+      "goals_for_count": 15,
+      "goals_against_count": 10,
+      "rank": 5,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 590,
+          "external_updated_at": "2026-08-26T18:33:55+00:00"
+        },
+        "category_code": "SEM",
+        "number": 3,
+        "code": 1,
+        "short_name": "DOURDAN SPORT",
+        "short_name_ligue": "DOURDAN SPORT",
+        "short_name_federation": "DOURDAN SPORT",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:19:52+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 5,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 10,
+      "penalty_point_count": 0,
+      "won_games_count": 3,
+      "draw_games_count": 1,
+      "lost_games_count": 3,
+      "forfeits_games_count": 0,
+      "goals_for_count": 16,
+      "goals_against_count": 16,
+      "rank": 6,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00"
+        },
+        "category_code": "SEM",
+        "number": 2,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:34:27+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 0,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 9,
+      "penalty_point_count": 0,
+      "won_games_count": 3,
+      "draw_games_count": 0,
+      "lost_games_count": 5,
+      "forfeits_games_count": 0,
+      "goals_for_count": 9,
+      "goals_against_count": 17,
+      "rank": 7,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 182732,
+          "external_updated_at": "2026-10-02T08:42:03+00:00"
+        },
+        "category_code": "SEM",
+        "number": 2,
+        "code": 1,
+        "short_name": "JEUNESSE ETAMPOISE",
+        "short_name_ligue": "JEUNESSE ETAMPOISE",
+        "short_name_federation": "JEUNESSE ETAMPOISE",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:34:21+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 8,
+      "total_games_count": 8,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 8,
+      "penalty_point_count": 0,
+      "won_games_count": 2,
+      "draw_games_count": 2,
+      "lost_games_count": 3,
+      "forfeits_games_count": 0,
+      "goals_for_count": 11,
+      "goals_against_count": 15,
+      "rank": 8,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 4287,
+          "external_updated_at": "2026-08-24T14:27:35+00:00"
+        },
+        "category_code": "SEM",
+        "number": 2,
+        "code": 1,
+        "short_name": "VIRY CHATILLON ES",
+        "short_name_ligue": "VIRY CHATILLON ES",
+        "short_name_federation": "VIRY CHATILLON ES",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:22:42+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 4,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 5,
+      "penalty_point_count": 0,
+      "won_games_count": 1,
+      "draw_games_count": 2,
+      "lost_games_count": 4,
+      "forfeits_games_count": 0,
+      "goals_for_count": 8,
+      "goals_against_count": 10,
+      "rank": 9,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 11964,
+          "external_updated_at": "2026-08-24T14:39:04+00:00"
+        },
+        "category_code": "SEM",
+        "number": 3,
+        "code": 1,
+        "short_name": "BONDOUFLE AM.C.",
+        "short_name_ligue": "BONDOUFLE AM.C.",
+        "short_name_federation": "BONDOUFLE AM.C.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:25:32+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 2,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 3,
+      "penalty_point_count": 0,
+      "won_games_count": 0,
+      "draw_games_count": 3,
+      "lost_games_count": 4,
+      "forfeits_games_count": 0,
+      "goals_for_count": 5,
+      "goals_against_count": 20,
+      "rank": 10,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 623,
+          "external_updated_at": "2026-09-28T14:13:57+00:00"
+        },
+        "category_code": "SEM",
+        "number": 2,
+        "code": 1,
+        "short_name": "MENNECY C.S.",
+        "short_name_ligue": "MENNECY C.S.",
+        "short_name_federation": "MENNECY C.S.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:19:54+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 15,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 2,
+      "penalty_point_count": 0,
+      "won_games_count": 0,
+      "draw_games_count": 2,
+      "lost_games_count": 6,
+      "forfeits_games_count": 0,
+      "goals_for_count": 11,
+      "goals_against_count": 27,
+      "rank": 11,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 13460,
+          "external_updated_at": "2026-09-15T14:03:53+00:00"
+        },
+        "category_code": "SEM",
+        "number": 1,
+        "code": 1,
+        "short_name": "ST VRAIN FC",
+        "short_name_ligue": "ST VRAIN FC",
+        "short_name_federation": "ST VRAIN FC",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:26:02+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 16,
+      "total_games_count": 8,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-11-30T00:00:00+00:00",
+      "cj_no": 10,
+      "type": "J",
+      "point_count": 0,
+      "penalty_point_count": 0,
+      "won_games_count": 0,
+      "draw_games_count": 0,
+      "lost_games_count": 0,
+      "forfeits_games_count": 0,
+      "goals_for_count": 0,
+      "goals_against_count": 0,
+      "rank": 12,
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T18:18:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 197708,
+          "external_updated_at": "2026-09-21T11:16:26+00:00"
+        },
+        "category_code": "SEM",
+        "number": 2,
+        "code": 1,
+        "short_name": "EVRY COURCOURONNES",
+        "short_name_ligue": "A.S.E COURCOURONNES",
+        "short_name_federation": "A.S.E COURCOURONNES",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:34:44+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-11-29T21:07:04+00:00",
+      "goals_diff": 0,
+      "total_games_count": 0,
+      "is_forfait": true
+    }
+  ],
+  "hydra:totalItems": 12
+}

@@ -1,0 +1,458 @@
+{
+  "@context": "/api/contexts/ClassementJournee",
+  "@id": "/api/compets/456221/phases/1/poules/1/classement_journees",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 19,
+      "penalty_point_count": 0,
+      "won_games_count": 6,
+      "draw_games_count": 1,
+      "lost_games_count": 0,
+      "forfeits_games_count": 0,
+      "goals_for_count": 39,
+      "goals_against_count": 7,
+      "rank": 1,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00"
+        },
+        "category_code": "U19",
+        "number": 12,
+        "code": 2,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:43:17+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 32,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 16,
+      "penalty_point_count": 0,
+      "won_games_count": 5,
+      "draw_games_count": 1,
+      "lost_games_count": 1,
+      "forfeits_games_count": 0,
+      "goals_for_count": 29,
+      "goals_against_count": 12,
+      "rank": 2,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 630,
+          "external_updated_at": "2026-11-16T15:14:57+00:00"
+        },
+        "category_code": "U19",
+        "number": 1,
+        "code": 1,
+        "short_name": "MONTGERON E.S.",
+        "short_name_ligue": "MONTGERON E.S.",
+        "short_name_federation": "MONTGERON E.S.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:41:54+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 17,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 15,
+      "penalty_point_count": 0,
+      "won_games_count": 4,
+      "draw_games_count": 3,
+      "lost_games_count": 0,
+      "forfeits_games_count": 0,
+      "goals_for_count": 28,
+      "goals_against_count": 13,
+      "rank": 3,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 690,
+          "external_updated_at": "2026-09-30T09:24:55+00:00"
+        },
+        "category_code": "U19",
+        "number": 1,
+        "code": 1,
+        "short_name": "GIF SFOC",
+        "short_name_ligue": "GIF SECT. FOOT OC",
+        "short_name_federation": "GIF SECT. FOOT OC",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:41:54+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 15,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 13,
+      "penalty_point_count": 0,
+      "won_games_count": 4,
+      "draw_games_count": 1,
+      "lost_games_count": 2,
+      "forfeits_games_count": 0,
+      "goals_for_count": 21,
+      "goals_against_count": 15,
+      "rank": 4,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 161641,
+          "external_updated_at": "2026-09-03T13:34:35+00:00"
+        },
+        "category_code": "U19",
+        "number": 1,
+        "code": 1,
+        "short_name": "MORSANG SUR ORGE FC",
+        "short_name_ligue": "MORSANG SUR ORGE FC",
+        "short_name_federation": "MORSANG SUR ORGE FC",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:44:42+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 6,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 9,
+      "penalty_point_count": 0,
+      "won_games_count": 3,
+      "draw_games_count": 0,
+      "lost_games_count": 4,
+      "forfeits_games_count": 0,
+      "goals_for_count": 23,
+      "goals_against_count": 21,
+      "rank": 5,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 617,
+          "external_updated_at": "2026-08-24T14:18:22+00:00"
+        },
+        "category_code": "U19",
+        "number": 1,
+        "code": 1,
+        "short_name": "ETAMPES F.C.",
+        "short_name_ligue": "ETAMPES F.C.",
+        "short_name_federation": "ETAMPES F.C.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:41:54+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 2,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 9,
+      "penalty_point_count": 0,
+      "won_games_count": 3,
+      "draw_games_count": 0,
+      "lost_games_count": 4,
+      "forfeits_games_count": 0,
+      "goals_for_count": 23,
+      "goals_against_count": 34,
+      "rank": 6,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 11964,
+          "external_updated_at": "2026-08-24T14:39:04+00:00"
+        },
+        "category_code": "U19",
+        "number": 1,
+        "code": 1,
+        "short_name": "BONDOUFLE AM.C.",
+        "short_name_ligue": "BONDOUFLE AM.C.",
+        "short_name_federation": "BONDOUFLE AM.C.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:43:29+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 11,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 8,
+      "penalty_point_count": 0,
+      "won_games_count": 2,
+      "draw_games_count": 2,
+      "lost_games_count": 3,
+      "forfeits_games_count": 0,
+      "goals_for_count": 23,
+      "goals_against_count": 17,
+      "rank": 7,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 5452,
+          "external_updated_at": "2026-08-24T12:30:50+00:00"
+        },
+        "category_code": "U19",
+        "number": 1,
+        "code": 1,
+        "short_name": "LONGJUMEAU F.C.",
+        "short_name_ligue": "LONGJUMEAU F.C.",
+        "short_name_federation": "LONGJUMEAU F.C.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:42:41+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 6,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 6,
+      "penalty_point_count": 0,
+      "won_games_count": 2,
+      "draw_games_count": 0,
+      "lost_games_count": 5,
+      "forfeits_games_count": 0,
+      "goals_for_count": 19,
+      "goals_against_count": 15,
+      "rank": 8,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 623,
+          "external_updated_at": "2026-09-28T14:13:57+00:00"
+        },
+        "category_code": "U19",
+        "number": 6,
+        "code": 2,
+        "short_name": "MENNECY C.S.",
+        "short_name_ligue": "MENNECY C.S.",
+        "short_name_federation": "MENNECY C.S.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:41:54+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 4,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": 5,
+      "penalty_point_count": 1,
+      "won_games_count": 2,
+      "draw_games_count": 0,
+      "lost_games_count": 5,
+      "forfeits_games_count": 0,
+      "goals_for_count": 16,
+      "goals_against_count": 29,
+      "rank": 9,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 172394,
+          "external_updated_at": "2026-08-24T15:02:16+00:00"
+        },
+        "category_code": "U19",
+        "number": 11,
+        "code": 3,
+        "short_name": "EVRY F.C.",
+        "short_name_ligue": "EVRY F.C.",
+        "short_name_federation": "EVRY F.C.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:44:48+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 13,
+      "total_games_count": 7,
+      "is_forfait": false
+    },
+    {
+      "season": 2026,
+      "date": "2026-12-02T00:00:00+00:00",
+      "cj_no": 7,
+      "type": "J",
+      "point_count": -2,
+      "penalty_point_count": 0,
+      "won_games_count": 0,
+      "draw_games_count": 0,
+      "lost_games_count": 5,
+      "forfeits_games_count": 2,
+      "goals_for_count": 2,
+      "goals_against_count": 60,
+      "rank": 10,
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "cdg": {
+          "cg_no": 110,
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false
+      },
+      "equipe": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00"
+        },
+        "category_code": "U19",
+        "number": 1,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "external_updated_at": "2026-08-27T14:45:06+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "external_updated_at": "2026-12-02T11:25:38+00:00",
+      "goals_diff": 58,
+      "total_games_count": 7,
+      "is_forfait": false
+    }
+  ],
+  "hydra:totalItems": 10
+}

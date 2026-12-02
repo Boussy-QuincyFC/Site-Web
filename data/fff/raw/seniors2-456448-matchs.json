@@ -1,0 +1,1516 @@
+{
+  "@context": "/api/contexts/MatchEntity",
+  "@id": "/api/match_entities",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "ma_no": 81861896,
+      "competition": {
+        "cp_no": 456448,
+        "season": 2026,
+        "type": "CP",
+        "name": "COUPE DISTRICT SENIORS",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-13T20:55:27+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CP",
+        "name": "COUPE",
+        "external_updated_at": "2026-08-26T14:30:58+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE UNIQUE",
+        "external_updated_at": "2026-11-25T19:35:49+00:00",
+        "poule_unique": true,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-11-23T13:15:28+00:00",
+        "name": "CADRAGE AVANT HUITIEME DE FINALE"
+      },
+      "home": {
+        "club": {
+          "cl_no": 151241,
+          "external_updated_at": "2026-09-10T13:45:36+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC554312.jpg"
+        },
+        "category_code": "SEM",
+        "number": 3,
+        "code": 2,
+        "short_name": "PAYS LIMOURS ENT.",
+        "short_name_ligue": "PAYS LIMOURS ENT.",
+        "short_name_federation": "PAYS LIMOURS ENT.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455675,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D4",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:33:58+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 12327,
+          "external_updated_at": "2026-10-01T20:37:57+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC528671.jpg"
+        },
+        "category_code": "SEM",
+        "number": 5,
+        "code": 3,
+        "short_name": "ULIS CO",
+        "short_name_ligue": "ULIS CO",
+        "short_name_federation": "ULIS CO",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455681,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D5",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:25:40+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 913380101,
+        "name": "STADE VINCENT COUPET 1",
+        "zip_code": "91470",
+        "city": "LIMOURS",
+        "libelle_surface": "Pelouse Naturelle",
+        "external_updated_at": "2026-10-14T10:56:01+00:00",
+        "address": "ROUTE D ARPAJON"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-20T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-25T10:17:02+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 81861897,
+      "competition": {
+        "cp_no": 456448,
+        "season": 2026,
+        "type": "CP",
+        "name": "COUPE DISTRICT SENIORS",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-13T20:55:27+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CP",
+        "name": "COUPE",
+        "external_updated_at": "2026-08-26T14:30:58+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE UNIQUE",
+        "external_updated_at": "2026-11-25T19:35:49+00:00",
+        "poule_unique": true,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-11-23T13:15:28+00:00",
+        "name": "CADRAGE AVANT HUITIEME DE FINALE"
+      },
+      "home": {
+        "club": {
+          "cl_no": 618,
+          "external_updated_at": "2026-10-22T14:59:45+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500572.jpg"
+        },
+        "category_code": "SEM",
+        "number": 2,
+        "code": 1,
+        "short_name": "SOISY SUR SEINE AS",
+        "short_name_ligue": "SOISY SUR SEINE AS",
+        "short_name_federation": "SOISY SUR SEINE AS",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455675,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D4",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456417,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:19:54+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 5452,
+          "external_updated_at": "2026-08-24T12:30:50+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC517523.jpg"
+        },
+        "category_code": "SEM",
+        "number": 4,
+        "code": 2,
+        "short_name": "LONGJUMEAU F.C.",
+        "short_name_ligue": "LONGJUMEAU F.C.",
+        "short_name_federation": "LONGJUMEAU F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455673,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D3",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:23:20+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 916000101,
+        "name": "STADE DES DONJONS 1",
+        "zip_code": "91450",
+        "city": "SOISY SUR SEINE",
+        "libelle_surface": "Pelouse Naturelle",
+        "external_updated_at": "2026-06-07T13:14:12+00:00",
+        "address": "RUE DU BAC DE RIS"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-20T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-25T10:17:02+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 81861898,
+      "competition": {
+        "cp_no": 456448,
+        "season": 2026,
+        "type": "CP",
+        "name": "COUPE DISTRICT SENIORS",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-13T20:55:27+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CP",
+        "name": "COUPE",
+        "external_updated_at": "2026-08-26T14:30:58+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE UNIQUE",
+        "external_updated_at": "2026-11-25T19:35:49+00:00",
+        "poule_unique": true,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-11-23T13:15:28+00:00",
+        "name": "CADRAGE AVANT HUITIEME DE FINALE"
+      },
+      "home": {
+        "club": {
+          "cl_no": 197728,
+          "external_updated_at": "2026-10-07T11:34:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC560615.jpg"
+        },
+        "category_code": "SEM",
+        "number": 5,
+        "code": 2,
+        "short_name": "ATHIS MONS USO",
+        "short_name_ligue": "ATHIS MONS USO",
+        "short_name_federation": "ATHIS MONS USO",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455675,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D4",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:34:44+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 26082,
+          "external_updated_at": "2026-08-24T14:48:47+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC549327.jpg"
+        },
+        "category_code": "SEM",
+        "number": 4,
+        "code": 2,
+        "short_name": "SUD ESSONNE ETRECHY",
+        "short_name_ligue": "SUD ESSONNE ETRECHY",
+        "short_name_federation": "SUD ESSONNE ETRECHY",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455681,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D5",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:32:46+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 910270301,
+        "name": "STADE DE LA CITÉ DE L' AIR N° 1",
+        "zip_code": "91200",
+        "city": "ATHIS MONS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-10-13T08:36:46+00:00",
+        "address": "AVENUE JEAN MERMOZ"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-20T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-25T10:17:03+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 81861899,
+      "competition": {
+        "cp_no": 456448,
+        "season": 2026,
+        "type": "CP",
+        "name": "COUPE DISTRICT SENIORS",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-13T20:55:27+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CP",
+        "name": "COUPE",
+        "external_updated_at": "2026-08-26T14:30:58+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE UNIQUE",
+        "external_updated_at": "2026-11-25T19:35:49+00:00",
+        "poule_unique": true,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-11-23T13:15:28+00:00",
+        "name": "CADRAGE AVANT HUITIEME DE FINALE"
+      },
+      "home": {
+        "club": {
+          "cl_no": 4979,
+          "external_updated_at": "2026-11-24T18:09:47+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC516187.jpg"
+        },
+        "category_code": "SEM",
+        "number": 2,
+        "code": 1,
+        "short_name": "SACLAS MEREVILLE U.S",
+        "short_name_ligue": "SACLAS MEREVILLE U.S",
+        "short_name_federation": "SACLAS MEREVILLE U.S",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455675,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D4",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456417,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:23:04+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 6053,
+          "external_updated_at": "2026-11-20T18:50:10+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518832.jpg"
+        },
+        "category_code": "SEM",
+        "number": 7,
+        "code": 2,
+        "short_name": "MASSY 91 FC",
+        "short_name_ligue": "MASSY 91 FC",
+        "short_name_federation": "MASSY 91 FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455673,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D3",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:23:39+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 913900201,
+        "name": "STADE DES HAUTES CROIX",
+        "zip_code": "91660",
+        "city": "MEREVILLE",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:11:15+00:00",
+        "address": "ROUTE DE MONTREAU"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-20T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-25T10:17:03+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 81861900,
+      "competition": {
+        "cp_no": 456448,
+        "season": 2026,
+        "type": "CP",
+        "name": "COUPE DISTRICT SENIORS",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-13T20:55:27+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CP",
+        "name": "COUPE",
+        "external_updated_at": "2026-08-26T14:30:58+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE UNIQUE",
+        "external_updated_at": "2026-11-25T19:35:49+00:00",
+        "poule_unique": true,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-11-23T13:15:28+00:00",
+        "name": "CADRAGE AVANT HUITIEME DE FINALE"
+      },
+      "home": {
+        "club": {
+          "cl_no": 172394,
+          "external_updated_at": "2026-08-24T15:02:16+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC563603.jpg"
+        },
+        "category_code": "SEM",
+        "number": 8,
+        "code": 2,
+        "short_name": "EVRY F.C.",
+        "short_name_ligue": "EVRY F.C.",
+        "short_name_federation": "EVRY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455673,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D3",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:34:09+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 23619,
+          "external_updated_at": "2026-10-19T13:53:39+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC545759.jpg"
+        },
+        "category_code": "SEM",
+        "number": 3,
+        "code": 2,
+        "short_name": "ORSAY BURES FC",
+        "short_name_ligue": "ORSAY BURES FC",
+        "short_name_federation": "ORSAY BURES FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455673,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D3",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:32:02+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 912280101,
+        "name": "STADE DESROYS DU ROURE 1",
+        "zip_code": "91000",
+        "city": "EVRY COURCOURONNES",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-09-29T08:54:20+00:00",
+        "address": "STADE DES BORDS DE SEINE 2 RUE PISSONNIER"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-20T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-25T10:17:03+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 81861901,
+      "competition": {
+        "cp_no": 456448,
+        "season": 2026,
+        "type": "CP",
+        "name": "COUPE DISTRICT SENIORS",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-13T20:55:27+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CP",
+        "name": "COUPE",
+        "external_updated_at": "2026-08-26T14:30:58+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE UNIQUE",
+        "external_updated_at": "2026-11-25T19:35:49+00:00",
+        "poule_unique": true,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-11-23T13:15:28+00:00",
+        "name": "CADRAGE AVANT HUITIEME DE FINALE"
+      },
+      "home": {
+        "club": {
+          "cl_no": 205119,
+          "external_updated_at": "2026-11-23T14:49:31+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC565186.jpg"
+        },
+        "category_code": "SEM",
+        "number": 1,
+        "code": 1,
+        "short_name": "MAROLLES US FC",
+        "short_name_ligue": "USM FC",
+        "short_name_federation": "USM FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455681,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D5",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456417,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:34:58+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 9485,
+          "external_updated_at": "2026-10-28T15:01:18+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524415.jpg"
+        },
+        "category_code": "SEM",
+        "number": 3,
+        "code": 1,
+        "short_name": "VERT LE GRAND U.S.",
+        "short_name_ligue": "VERT LE GRAND U.S.",
+        "short_name_federation": "VERT LE GRAND U.S.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455681,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D5",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456417,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:24:53+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 913760101,
+        "name": "STADE NORBERT BATIGNE 1",
+        "zip_code": "91630",
+        "city": "MAROLLES EN HUREPOIX",
+        "libelle_surface": "Pelouse Naturelle",
+        "external_updated_at": "2026-07-03T15:43:31+00:00",
+        "address": "36 CHEMIN DE LA POSTE"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-20T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-25T10:17:03+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 81861902,
+      "competition": {
+        "cp_no": 456448,
+        "season": 2026,
+        "type": "CP",
+        "name": "COUPE DISTRICT SENIORS",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-13T20:55:27+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CP",
+        "name": "COUPE",
+        "external_updated_at": "2026-08-26T14:30:58+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE UNIQUE",
+        "external_updated_at": "2026-11-25T19:35:49+00:00",
+        "poule_unique": true,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-11-23T13:15:28+00:00",
+        "name": "CADRAGE AVANT HUITIEME DE FINALE"
+      },
+      "home": {
+        "club": {
+          "cl_no": 645,
+          "external_updated_at": "2026-11-12T16:04:21+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500623.jpg"
+        },
+        "category_code": "SEM",
+        "number": 5,
+        "code": 2,
+        "short_name": "RIS ORANGIS U.S.",
+        "short_name_ligue": "RIS ORANGIS U.S.",
+        "short_name_federation": "RIS ORANGIS U.S.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455675,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D4",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:19:55+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 675,
+          "external_updated_at": "2026-11-17T08:30:00+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500710.jpg"
+        },
+        "category_code": "SEM",
+        "number": 5,
+        "code": 4,
+        "short_name": "STE GENEVIEVE FC",
+        "short_name_ligue": "STE GENEVIEVE FC",
+        "short_name_federation": "STE GENEVIEVE FC",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455673,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D3",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:20:01+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 915210103,
+        "name": "STADE ÉMILE GAGNEUX 3",
+        "zip_code": "91130",
+        "city": "RIS ORANGIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:12:54+00:00",
+        "address": "TERRAIN ANNEXE 2 RUE JOHNSTONE ET RECKITT"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-20T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-25T10:17:04+00:00",
+      "status_label": "/"
+    },
+    {
+      "ma_no": 81861903,
+      "competition": {
+        "cp_no": 456448,
+        "season": 2026,
+        "type": "CP",
+        "name": "COUPE DISTRICT SENIORS",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-10-13T20:55:27+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CP",
+        "name": "COUPE",
+        "external_updated_at": "2026-08-26T14:30:58+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE UNIQUE",
+        "external_updated_at": "2026-11-25T19:35:49+00:00",
+        "poule_unique": true,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 3,
+        "external_updated_at": "2026-11-23T13:15:28+00:00",
+        "name": "CADRAGE AVANT HUITIEME DE FINALE"
+      },
+      "home": {
+        "club": {
+          "cl_no": 9753,
+          "external_updated_at": "2026-11-10T13:57:20+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524861.jpg"
+        },
+        "category_code": "SEM",
+        "number": 18,
+        "code": 3,
+        "short_name": "FLEURY 91 FC",
+        "short_name_ligue": "FC FLEURY 91",
+        "short_name_federation": "FC FLEURY 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 455671,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D2",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:20+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:24:58+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 206354,
+          "external_updated_at": "2026-10-29T12:00:11+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC565837.jpg"
+        },
+        "category_code": "SEM",
+        "number": 1,
+        "code": 1,
+        "short_name": "RÉAL DE CORBEIL",
+        "short_name_ligue": "RÉAL DE CORBEIL",
+        "short_name_federation": "RÉAL DE CORBEIL",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 455681,
+              "season": 2026,
+              "type": "CH",
+              "name": "SENIORS D5",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-02T16:07:14+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456417,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456448,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE DISTRICT SENIORS",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:35:01+00:00",
+        "category_label": "Senior Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 912350201,
+        "name": "STADE LASCOMBE",
+        "zip_code": "91700",
+        "city": "FLEURY MEROGIS",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-16T14:14:51+00:00",
+        "address": "Ex J. Anquetil 5 RUE PIERRE BROSSOLETTE"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-20T00:00:00+00:00",
+      "time": "15H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-11-25T10:17:04+00:00",
+      "status_label": "/"
+    }
+  ],
+  "hydra:totalItems": 8,
+  "hydra:search": {
+    "@type": "hydra:IriTemplate",
+    "hydra:template": "/api/compets/456448/phases/1/poules/1/matchs{?clNo,competition.cp_no,competition.cp_no[],ma_dat[before],ma_dat[strictly_before],ma_dat[after],ma_dat[strictly_after]}",
+    "hydra:variableRepresentation": "BasicRepresentation",
+    "hydra:mapping": [
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "clNo",
+        "property": "clNo",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no[]",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[after]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_after]",
+        "property": "ma_dat",
+        "required": false
+      }
+    ]
+  }
+}

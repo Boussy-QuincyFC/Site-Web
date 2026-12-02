@@ -1,0 +1,230 @@
+{
+  "@context": "/api/contexts/MatchEntity",
+  "@id": "/api/match_entities",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "ma_no": 56171815,
+      "competition": {
+        "cp_no": 456310,
+        "season": 2026,
+        "type": "CH",
+        "name": "U14 D3",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-08-26T14:22:49+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:55+00:00"
+      },
+      "poule": {
+        "stage_number": 3,
+        "name": "POULE C",
+        "external_updated_at": "2026-09-19T17:12:44+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 8,
+        "external_updated_at": "2026-08-27T13:37:34+00:00",
+        "name": "8"
+      },
+      "home": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15",
+        "number": 8,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456310,
+              "season": 2026,
+              "type": "CH",
+              "name": "U14 D3",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-08-26T14:22:49+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 458608,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE U14",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:39:32+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 13460,
+          "external_updated_at": "2026-09-15T14:03:53+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC530251.jpg"
+        },
+        "category_code": "U15",
+        "number": 3,
+        "code": 1,
+        "short_name": "ST VRAIN VLG ENT",
+        "short_name_ligue": "ENT.VLG ST VRAIN",
+        "short_name_federation": "ENT.VLG ST VRAIN",
+        "type": "E",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456310,
+              "season": 2026,
+              "type": "CH",
+              "name": "U14 D3",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-08-26T14:22:49+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 458608,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE U14",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:27+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-09-04T12:19:13+00:00",
+        "category_label": "U15 - U14 Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 910970101,
+        "name": "STADE DE LA FERME",
+        "zip_code": "91800",
+        "city": "BOUSSY ST ANTOINE",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:06:34+00:00",
+        "address": "1 RUE DE ROCHOPT"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-05T00:00:00+00:00",
+      "time": "16H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-09T10:32:44+00:00",
+      "status_label": "/"
+    }
+  ],
+  "hydra:totalItems": 1,
+  "hydra:search": {
+    "@type": "hydra:IriTemplate",
+    "hydra:template": "/api/clubs/186863/equipes/8/calendrier{?clNo,competition.cp_no,competition.cp_no[],ma_dat[before],ma_dat[strictly_before],ma_dat[after],ma_dat[strictly_after]}",
+    "hydra:variableRepresentation": "BasicRepresentation",
+    "hydra:mapping": [
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "clNo",
+        "property": "clNo",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no[]",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[after]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_after]",
+        "property": "ma_dat",
+        "required": false
+      }
+    ]
+  }
+}

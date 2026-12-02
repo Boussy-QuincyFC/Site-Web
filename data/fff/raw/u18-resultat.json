@@ -1,0 +1,240 @@
+{
+  "@context": "/api/contexts/MatchEntity",
+  "@id": "/api/match_entities",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "ma_no": 56169539,
+      "competition": {
+        "cp_no": 456221,
+        "season": 2026,
+        "type": "CH",
+        "name": "U18 D2",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-08-26T14:22:47+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:53+00:00"
+      },
+      "poule": {
+        "stage_number": 1,
+        "name": "POULE A",
+        "external_updated_at": "2026-09-20T14:09:20+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 6,
+        "external_updated_at": "2026-08-27T13:37:16+00:00",
+        "name": "6"
+      },
+      "home": {
+        "club": {
+          "cl_no": 623,
+          "external_updated_at": "2026-09-28T14:13:57+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500582.jpg"
+        },
+        "category_code": "U19",
+        "number": 6,
+        "code": 2,
+        "short_name": "MENNECY C.S.",
+        "short_name_ligue": "MENNECY C.S.",
+        "short_name_federation": "MENNECY C.S.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456221,
+              "season": 2026,
+              "type": "CH",
+              "name": "U18 D2",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-08-26T14:22:47+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:41:54+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "away": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U19",
+        "number": 1,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 449670,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE GAMBARDELLA CRÉDIT AGRICOLE",
+              "level": "F",
+              "cdg": {
+                "cg_no": 0,
+                "name": "FEDERATION FRANCAISE DE FOOTBALL",
+                "external_updated_at": "2026-11-30T15:35:07+00:00"
+              },
+              "external_updated_at": "2026-12-01T09:19:57+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456221,
+              "season": 2026,
+              "type": "CH",
+              "name": "U18 D2",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-08-26T14:22:47+00:00"
+            }
+          },
+          {
+            "competition": {
+              "cp_no": 456475,
+              "season": 2026,
+              "type": "CP",
+              "name": "COUPE ESSONNE U18",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-10-13T20:55:26+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:45:06+00:00",
+        "category_label": "U19 - U18 Libre",
+        "category_gender": "M"
+      },
+      "terrain": {
+        "te_no": 913860101,
+        "name": "STADE ALEXANDRE RIDEAU 1",
+        "zip_code": "91540",
+        "city": "MENNECY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-06-07T13:11:07+00:00",
+        "address": "53, BD CHARLES DE GAULLE"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-11-29T00:00:00+00:00",
+      "time": "13H00",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "GA",
+      "cr_nb_but": 5,
+      "home_score": 5,
+      "home_but_contre": 0,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": 0,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "FM",
+      "away_nb_but": 0,
+      "away_score": 0,
+      "away_but_contre": 5,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": 0,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [
+        {
+          "mm_no": 168595559,
+          "po_cod": "AC",
+          "prenom": "FRANCK",
+          "nom": "TIEYAM NJOUONANG",
+          "label_position": "Arbitre centre",
+          "position_ordre": 1,
+          "external_updated_at": "2026-11-19T03:18:34+00:00"
+        }
+      ],
+      "match_feuille": "/api/match_feuilles/26425170",
+      "external_updated_at": "2026-12-02T11:25:40+00:00",
+      "status_label": "/"
+    }
+  ],
+  "hydra:totalItems": 1,
+  "hydra:search": {
+    "@type": "hydra:IriTemplate",
+    "hydra:template": "/api/clubs/186863/equipes/1/resultat{?clNo,competition.cp_no,competition.cp_no[],ma_dat[before],ma_dat[strictly_before],ma_dat[after],ma_dat[strictly_after]}",
+    "hydra:variableRepresentation": "BasicRepresentation",
+    "hydra:mapping": [
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "clNo",
+        "property": "clNo",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no[]",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[after]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_after]",
+        "property": "ma_dat",
+        "required": false
+      }
+    ]
+  }
+}

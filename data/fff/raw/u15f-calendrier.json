@@ -1,0 +1,200 @@
+{
+  "@context": "/api/contexts/MatchEntity",
+  "@id": "/api/match_entities",
+  "@type": "hydra:Collection",
+  "hydra:member": [
+    {
+      "ma_no": 79522499,
+      "competition": {
+        "cp_no": 456387,
+        "season": 2026,
+        "type": "CH",
+        "name": "U15 F À 11 D1",
+        "level": "D",
+        "cdg": {
+          "cg_no": 110,
+          "name": "DISTRICT ESSONNE",
+          "external_updated_at": "2026-12-01T14:31:36+00:00"
+        },
+        "external_updated_at": "2026-09-28T19:33:22+00:00"
+      },
+      "phase": {
+        "number": 1,
+        "type": "CH",
+        "name": "PHASE 1",
+        "external_updated_at": "2026-08-26T14:30:57+00:00"
+      },
+      "poule": {
+        "stage_number": 2,
+        "name": "POULE B",
+        "external_updated_at": "2026-09-27T08:10:14+00:00",
+        "poule_unique": false,
+        "at_least_one_match_resultat": true
+      },
+      "poule_journee": {
+        "number": 8,
+        "external_updated_at": "2026-09-10T10:10:37+00:00",
+        "name": "8"
+      },
+      "home": {
+        "club": {
+          "cl_no": 9733,
+          "external_updated_at": "2026-11-16T16:36:04+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524833.jpg"
+        },
+        "category_code": "U15F",
+        "number": 20,
+        "code": 1,
+        "short_name": "GRIGNY FOOTBALL 91",
+        "short_name_ligue": "GRIGNY FOOTBALL 91",
+        "short_name_federation": "GRIGNY FOOTBALL 91",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:00+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "away": {
+        "club": {
+          "cl_no": 186863,
+          "external_updated_at": "2026-11-14T09:41:07+00:00",
+          "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg"
+        },
+        "category_code": "U15F",
+        "number": 10,
+        "code": 1,
+        "short_name": "BOUSSY-QUINCY F.C.",
+        "short_name_ligue": "BOUSSY-QUINCY F.C.",
+        "short_name_federation": "BOUSSY-QUINCY F.C.",
+        "type": "C",
+        "engagements": [
+          {
+            "competition": {
+              "cp_no": 456387,
+              "season": 2026,
+              "type": "CH",
+              "name": "U15 F À 11 D1",
+              "level": "D",
+              "cdg": {
+                "cg_no": 110,
+                "name": "DISTRICT ESSONNE",
+                "external_updated_at": "2026-12-01T14:31:36+00:00"
+              },
+              "external_updated_at": "2026-09-28T19:33:22+00:00"
+            }
+          }
+        ],
+        "external_updated_at": "2026-08-27T14:40:04+00:00",
+        "category_label": "U15 F - U14 F Libre",
+        "category_gender": "F"
+      },
+      "terrain": {
+        "te_no": 912860102,
+        "name": "Stade Jean Miaud N° 2",
+        "zip_code": "91350",
+        "city": "GRIGNY",
+        "libelle_surface": "Synthétique",
+        "external_updated_at": "2026-07-06T10:11:31+00:00",
+        "address": "2 RUE DU RAVIN"
+      },
+      "season": 2026,
+      "status": "A",
+      "ma_ar": "A",
+      "ma_inver": "N",
+      "ma_arret": "N",
+      "is_overtime": "N",
+      "date": "2026-12-05T00:00:00+00:00",
+      "time": "15H30",
+      "initial_date": null,
+      "cr_eq_naff": null,
+      "home_resu": "",
+      "cr_nb_but": null,
+      "home_score": null,
+      "home_but_contre": null,
+      "home_nb_point": null,
+      "home_nb_tir_but": null,
+      "home_nb_point_pena": null,
+      "home_is_forfeit": "N",
+      "cv_eq_naff": null,
+      "away_resu": "",
+      "away_nb_but": null,
+      "away_score": null,
+      "away_but_contre": null,
+      "away_nb_point": null,
+      "away_nb_tir_but": null,
+      "away_nb_point_pena": null,
+      "away_is_forfeit": "N",
+      "seems_postponed": "",
+      "match_membres": [],
+      "match_feuille": null,
+      "external_updated_at": "2026-09-10T10:10:48+00:00",
+      "status_label": "/"
+    }
+  ],
+  "hydra:totalItems": 1,
+  "hydra:search": {
+    "@type": "hydra:IriTemplate",
+    "hydra:template": "/api/clubs/186863/equipes/10/calendrier{?clNo,competition.cp_no,competition.cp_no[],ma_dat[before],ma_dat[strictly_before],ma_dat[after],ma_dat[strictly_after]}",
+    "hydra:variableRepresentation": "BasicRepresentation",
+    "hydra:mapping": [
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "clNo",
+        "property": "clNo",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "competition.cp_no[]",
+        "property": "competition.cp_no",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_before]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[after]",
+        "property": "ma_dat",
+        "required": false
+      },
+      {
+        "@type": "IriTemplateMapping",
+        "variable": "ma_dat[strictly_after]",
+        "property": "ma_dat",
+        "required": false
+      }
+    ]
+  }
+}
