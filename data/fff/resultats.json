@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:09:34.560Z",
+  "updatedAt": "2026-12-02T21:17:02.706Z",
   "season": 2026,
   "clubId": 186863,
   "teams": {
@@ -7995,7 +7995,7 @@
         "rows": [
           {
             "rank": 1,
-            "name": "Morangis Chilly FC 6",
+            "name": "Morangis Chilly FC",
             "clubId": 5968,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg",
             "us": false,
@@ -8013,7 +8013,7 @@
           },
           {
             "rank": 2,
-            "name": "Ris Orangis U.S. 6",
+            "name": "Ris Orangis U.S.",
             "clubId": 645,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500623.jpg",
             "us": false,
@@ -8031,7 +8031,7 @@
           },
           {
             "rank": 3,
-            "name": "Palaiseau U.S. 6",
+            "name": "Palaiseau U.S.",
             "clubId": 665,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500684.jpg",
             "us": false,
@@ -8049,7 +8049,7 @@
           },
           {
             "rank": 4,
-            "name": "Fleury 91 FC 6",
+            "name": "Fleury 91 FC",
             "clubId": 9753,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524861.jpg",
             "us": false,
@@ -8067,7 +8067,7 @@
           },
           {
             "rank": 5,
-            "name": "Verrieres le Buisson 6",
+            "name": "Verrieres le Buisson",
             "clubId": 3279,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC508613.jpg",
             "us": false,
@@ -8085,7 +8085,7 @@
           },
           {
             "rank": 6,
-            "name": "Villabe Et.S. 6",
+            "name": "Villabe Et.S.",
             "clubId": 17288,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC535974.jpg",
             "us": false,
@@ -8103,7 +8103,7 @@
           },
           {
             "rank": 7,
-            "name": "Val Yerres Crosne 6",
+            "name": "Val Yerres Crosne",
             "clubId": 650,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500640.jpg",
             "us": false,
@@ -8139,7 +8139,7 @@
           },
           {
             "rank": 9,
-            "name": "Villebon Sp.F. 6",
+            "name": "Villebon Sp.F.",
             "clubId": 9788,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524904.jpg",
             "us": false,
@@ -8157,7 +8157,7 @@
           },
           {
             "rank": 10,
-            "name": "M-N-Vdb FC 6",
+            "name": "M-N-Vdb FC",
             "clubId": 168226,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC551438.jpg",
             "us": false,
@@ -8175,7 +8175,7 @@
           },
           {
             "rank": 11,
-            "name": "Milly Gatinais FC 6",
+            "name": "Milly Gatinais FC",
             "clubId": 9623,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524630.jpg",
             "us": false,
@@ -8207,7 +8207,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Palaiseau U.S. 6",
+            "name": "Palaiseau U.S.",
             "clubId": 665,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500684.jpg",
             "us": false
@@ -8253,7 +8253,7 @@
             "us": true
           },
           "away": {
-            "name": "Milly Gatinais FC 6",
+            "name": "Milly Gatinais FC",
             "clubId": 9623,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524630.jpg",
             "us": false
@@ -8293,7 +8293,7 @@
             "us": true
           },
           "away": {
-            "name": "Val Yerres Crosne 6",
+            "name": "Val Yerres Crosne",
             "clubId": 650,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500640.jpg",
             "us": false
@@ -8327,7 +8327,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Villebon Sp.F. 6",
+            "name": "Villebon Sp.F.",
             "clubId": 9788,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524904.jpg",
             "us": false
@@ -8367,7 +8367,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Ris Orangis U.S. 6",
+            "name": "Ris Orangis U.S.",
             "clubId": 645,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500623.jpg",
             "us": false
@@ -8413,7 +8413,7 @@
             "us": true
           },
           "away": {
-            "name": "Villejust Avenir 6",
+            "name": "Villejust Avenir",
             "clubId": 12201,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC528454.jpg",
             "us": false
@@ -8453,7 +8453,7 @@
             "us": true
           },
           "away": {
-            "name": "Morangis Chilly FC 6",
+            "name": "Morangis Chilly FC",
             "clubId": 5968,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg",
             "us": false
@@ -8487,7 +8487,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Verrieres le Buisson 6",
+            "name": "Verrieres le Buisson",
             "clubId": 3279,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC508613.jpg",
             "us": false
@@ -8533,7 +8533,7 @@
             "us": true
           },
           "away": {
-            "name": "Villabe Et.S. 6",
+            "name": "Villabe Et.S.",
             "clubId": 17288,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC535974.jpg",
             "us": false
@@ -8567,7 +8567,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "M-N-Vdb FC 6",
+            "name": "M-N-Vdb FC",
             "clubId": 168226,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC551438.jpg",
             "us": false
@@ -8613,7 +8613,7 @@
             "us": true
           },
           "away": {
-            "name": "Fleury 91 FC 6",
+            "name": "Fleury 91 FC",
             "clubId": 9753,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524861.jpg",
             "us": false
@@ -8676,7 +8676,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Val Yerres Crosne 6",
+            "name": "Val Yerres Crosne",
             "clubId": 650,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500640.jpg",
             "us": false
@@ -8722,7 +8722,7 @@
             "us": true
           },
           "away": {
-            "name": "Ris Orangis U.S. 6",
+            "name": "Ris Orangis U.S.",
             "clubId": 645,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500623.jpg",
             "us": false
@@ -8756,7 +8756,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Morangis Chilly FC 6",
+            "name": "Morangis Chilly FC",
             "clubId": 5968,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC518656.jpg",
             "us": false
@@ -8802,7 +8802,7 @@
             "us": true
           },
           "away": {
-            "name": "Verrieres le Buisson 6",
+            "name": "Verrieres le Buisson",
             "clubId": 3279,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC508613.jpg",
             "us": false
@@ -8836,7 +8836,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Villabe Et.S. 6",
+            "name": "Villabe Et.S.",
             "clubId": 17288,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC535974.jpg",
             "us": false
@@ -8882,7 +8882,7 @@
             "us": true
           },
           "away": {
-            "name": "M-N-Vdb FC 6",
+            "name": "M-N-Vdb FC",
             "clubId": 168226,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC551438.jpg",
             "us": false
@@ -8916,7 +8916,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Milly Gatinais FC 6",
+            "name": "Milly Gatinais FC",
             "clubId": 9623,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524630.jpg",
             "us": false
@@ -8956,7 +8956,7 @@
           "postponed": false,
           "exempt": false,
           "home": {
-            "name": "Fleury 91 FC 6",
+            "name": "Fleury 91 FC",
             "clubId": 9753,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524861.jpg",
             "us": false
@@ -9002,7 +9002,7 @@
             "us": true
           },
           "away": {
-            "name": "Villebon Sp.F. 6",
+            "name": "Villebon Sp.F.",
             "clubId": 9788,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524904.jpg",
             "us": false
@@ -9071,7 +9071,7 @@
             "us": true
           },
           "away": {
-            "name": "Palaiseau U.S. 6",
+            "name": "Palaiseau U.S.",
             "clubId": 665,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500684.jpg",
             "us": false
