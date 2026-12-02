@@ -84,16 +84,20 @@ const toInt = value => {
   return Number.isInteger(number) ? number : null;
 };
 
-function teamName(side){
+function teamName(side, us = false){
   const name = titleCase(side.short_name || side.short_name_federation || '');
-  // Numéro d'équipe affiché comme sur le site du District (ex. « Boussy-Quincy F.C. 3 »)
-  return side.number && side.number > 1 ? `${name} ${side.number}` : name;
+  // « code » = rang de l'équipe dans sa catégorie (1 = équipe première, 2 = réserve…),
+  // comme sur le site du District. « number » est un numéro interne de la FFF, à ne pas afficher.
+  // Pour nos propres équipes, pas de numéro : l'onglet indique déjà de quelle équipe il s'agit.
+  if(us) return name;
+  const rank = side.code ?? null;
+  return rank && rank > 1 ? `${name} ${rank}` : name;
 }
 
 function sideOf(side, us){
   if(!side) return null;
   return {
-    name: teamName(side),
+    name: teamName(side, us),
     clubId: side.club?.cl_no ?? null,
     logo: side.club?.logo || null,
     us,
@@ -193,12 +197,13 @@ function normalizeStandings(rows, logos, clubId, number){
   const list = [...latest.values()].map(row => {
     const goalsFor = toInt(row.goals_for_count) ?? 0;
     const goalsAgainst = toInt(row.goals_against_count) ?? 0;
+    const us = row.equipe?.club?.cl_no === clubId && row.equipe?.number === number;
     return {
       rank: toInt(row.rank),
-      name: teamName(row.equipe || {}),
+      name: teamName(row.equipe || {}, us),
       clubId: row.equipe?.club?.cl_no ?? null,
       logo: logos.get(row.equipe?.club?.cl_no) || null,
-      us: row.equipe?.club?.cl_no === clubId && row.equipe?.number === number,
+      us,
       points: toInt(row.point_count) ?? 0,
       played: toInt(row.total_games_count) ?? 0,
       won: toInt(row.won_games_count) ?? 0,
@@ -337,7 +342,7 @@ let previous = null;
 try { previous = JSON.parse(await readFile(OUT_FILE, 'utf8')); } catch {}
 
 // Si une équipe n'a rien reçu cette fois-ci (coupure, refus…), on garde ses anciennes données
-if(previous?.teams){
+if(previous?.teams && previous.season === season){ // jamais d'une saison sur l'autre
   for(const [key, team] of Object.entries(output.teams)){
     const old = previous.teams[key];
     if(old && !team.matches.length && !team.standings && (old.matches?.length || old.standings)){
