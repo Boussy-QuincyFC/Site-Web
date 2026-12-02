@@ -1,0 +1,5 @@
+netlify/
+google-apps-script/
+wrangler.jsonc
+.git*
+node_modules/
