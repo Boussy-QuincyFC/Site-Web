@@ -6,7 +6,9 @@
    ========================================================= */
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
-const API = 'https://api-dofa.fff.fr/api/';
+// Deux adresses possibles de l'API : on garde la première qui répond
+const API_HOSTS = ['https://api-dofa.fff.fr/api/', 'https://api-dofa.prd-aws.fff.fr/api/'];
+let apiIndex = 0;
 const OUT = 'data/fff/raw';
 const HEADERS = {
   Accept: 'application/json, application/ld+json',
@@ -21,16 +23,31 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 let calls = 0;
 const failures = [];
 
-async function getJson(path){
+async function getJsonFrom(api, path){
   await sleep(PAUSE_MS);
   calls++;
-  const response = await fetch(new URL(path, API), { headers: HEADERS, signal: AbortSignal.timeout(20000) });
+  const response = await fetch(new URL(path, api), { headers: HEADERS, signal: AbortSignal.timeout(20000) });
   const text = await response.text();
-  if(!response.ok) throw new Error(`${response.status} sur ${path} : ${text.slice(0, 120).replace(/\s+/g, ' ')}`);
+  const extract = text.slice(0, 120).replace(/\s+/g, ' ');
+  if(!response.ok) throw Object.assign(new Error(`${response.status} sur ${new URL(path, api).host}/${path} : ${extract}`), {status: response.status});
   try {
     return JSON.parse(text);
   } catch {
-    throw new Error(`réponse non JSON sur ${path} : ${text.slice(0, 120).replace(/\s+/g, ' ')}`);
+    throw Object.assign(new Error(`réponse non JSON sur ${new URL(path, api).host}/${path} : ${extract}`), {status: 0});
+  }
+}
+
+async function getJson(path){
+  try {
+    return await getJsonFrom(API_HOSTS[apiIndex], path);
+  } catch(error) {
+    // Refus du pare-feu : on bascule une fois pour toutes sur l'autre adresse
+    if(apiIndex === 0 && (error.status === 403 || error.status === 0)){
+      console.log(`Adresse principale refusée (${error.message.slice(0, 60)}…), essai de l'adresse de secours.`);
+      apiIndex = 1;
+      return getJsonFrom(API_HOSTS[apiIndex], path);
+    }
+    throw error;
   }
 }
 
@@ -95,7 +112,7 @@ for(const team of config.teams){
   }
 }
 
-console.log(`${calls} appels à l'API de la FFF.`);
+console.log(`${calls} appels à l'API de la FFF, adresse utilisée : ${API_HOSTS[apiIndex]}`);
 if(failures.length){
   console.log(`\n${failures.length} élément(s) non récupéré(s) :\n- ` + failures.join('\n- '));
 }

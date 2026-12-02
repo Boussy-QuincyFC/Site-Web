@@ -24,6 +24,19 @@ jobs:
         with:
           node-version: 20
 
+      - name: Diagnostic de l'accès à la FFF
+        continue-on-error: true
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0 Safari/537.36"
+          for host in api-dofa.fff.fr api-dofa.prd-aws.fff.fr; do
+            for path in clubs/186863/equipes clubs/186863.json; do
+              code=$(curl -s -o /tmp/r -w "%{http_code}" --max-time 20 -A "$UA" \
+                -H "Accept: application/json" -H "Origin: https://www.fff.fr" -H "Referer: https://www.fff.fr/" \
+                "https://$host/api/$path")
+              echo "$host/api/$path -> $code : $(head -c 80 /tmp/r | tr -d '\n')"
+            done
+          done
+
       - name: Récupérer les données de la FFF
         run: node scripts/fff-sync.mjs
 
