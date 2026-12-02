@@ -46,17 +46,18 @@
 }
 </script>
 <script src="/admin/preview-bridge.js"></script>
+<script src="/content.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap nav">
     <a href="#" class="brand" data-page="accueil">
-      <img src="images/logo.png" alt="Logo Boussy-Quincy FC" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <img src="images/logo.png" alt="Logo Boussy-Quincy FC" data-c-src="pages/site:logo" data-c-alt="pages/site:logoAlt" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
       <div class="logo-fallback">BQ</div>
       <div class="brand-text">
-        <span class="name">Boussy-Quincy FC</span>
-        <span class="tag">Club de football amateur</span>
+        <span class="name" data-c="pages/site:name">Boussy-Quincy FC</span>
+        <span class="tag" data-c="pages/site:tagline">Club de football amateur</span>
       </div>
     </a>
 
@@ -74,7 +75,7 @@
             <li><a href="#" data-page="club" data-sub="club-organigramme">Direction</a></li>
             <li><a href="#" data-page="club" data-sub="club-planning">Planning Entraînement</a></li>
             <li><a href="#" data-page="club" data-sub="club-agenda">Agenda</a></li>
-            <li><a href="#" data-page="club" data-sub="club-adhesion">Adhésion 2026/2027</a></li>
+            <li><a href="#" data-page="club" data-sub="club-adhesion" data-c="adhesion:title">Adhésion 2026/2027</a></li>
             <li><a href="#" data-page="club" data-sub="club-terrains">Terrains</a></li>
             <li><a href="#" data-page="club" data-sub="club-buvette">Buvette</a></li>
             <li><a href="#" data-page="club" data-sub="club-partenaires">Nos Partenaires</a></li>
@@ -104,7 +105,7 @@
   <section id="accueil" class="page">
     <div class="hero">
       <div class="hero-photo-wrap">
-        <img src="images/stade accueil.jpg" alt="" class="hero-photo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <img src="images/stade accueil.jpg" alt="" data-c-src="pages/accueil:hero.image" data-c-alt="pages/accueil:hero.imageAlt" class="hero-photo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
         <div class="hero-photo-fallback">
           <span class="ico">🏟️</span>
           <strong>Photo du stade</strong>
@@ -114,21 +115,22 @@
       <div class="hero-scrim">
         <div class="hero-inner">
         <div class="hero-logo">
-          <img src="images/logo.png" alt="Logo Boussy-Quincy FC" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <img src="images/logo.png" alt="Logo Boussy-Quincy FC" data-c-src="pages/site:logo" data-c-alt="pages/site:logoAlt" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
           <div class="logo-fallback">BQ</div>
-          <h1>Boussy-Quincy <span>FC</span></h1>
+          <h1 data-c="pages/accueil:hero.title" data-c-format="accent" data-c-accent-tag="span">Boussy-Quincy <span>FC</span></h1>
         </div>
         
-        <p class="lead">Un club amateur formateur, convivial et ambitieux, de l'école de Foot aux Vétérans. Rejoignez une équipe, vivez le club, soutenez nos couleurs.</p>
+        <p class="lead" data-c="pages/accueil:hero.lead" data-c-format="inline">Un club amateur formateur, convivial et ambitieux, de l'école de Foot aux Vétérans. Rejoignez une équipe, vivez le club, soutenez nos couleurs.</p>
         <div class="hero-actions">
-          <a href="#" class="btn btn-primary" data-page="equipes" data-sub="eq-seniors">Découvrir les équipes</a>
-          <a href="#" class="btn btn-outline" data-page="club" data-sub="club-adhesion">Inscriptions</a>
+          <a href="#" class="btn btn-primary" data-page="equipes" data-sub="eq-seniors" data-c="pages/accueil:hero.buttonTeams">Découvrir les équipes</a>
+          <a href="#" class="btn btn-outline" data-page="club" data-sub="club-adhesion" data-c="pages/accueil:hero.buttonJoin">Inscriptions</a>
         </div>
         </div>
       </div>
     </div>
 
-    <div class="quick-strip">
+    <div class="quick-strip" data-c-list="pages/accueil:strip">
+      <template><div class="qs"><span class="label" data-ci="label"></span><div class="val" data-ci="value"></div></div></template>
       <div class="qs"><span class="label">Licenciés</span><div class="val">500+ joueurs et joueuses</div></div>
       <div class="qs"><span class="label">Équipes</span><div class="val">Des U6 aux Vétérans</div></div>
       <div class="qs"><span class="label">Compétition</span><div class="val">14 catégories, des U12 aux Vétérans engagés en compétition</div></div>
@@ -137,16 +139,18 @@
     <section>
       <div class="wrap">
         <div class="section-head">
-          <span class="kicker">Bienvenue au club</span>
-          <h2>Le Boussy-Quincy FC en <em>quelques mots</em></h2>
+          <span class="kicker" data-c="pages/accueil:intro.kicker">Bienvenue au club</span>
+          <h2 data-c="pages/accueil:intro.title" data-c-format="accent">Le Boussy-Quincy FC en <em>quelques mots</em></h2>
         </div>
         <div class="content-block">
           <div>
+            <div data-c="pages/accueil:intro.text" data-c-format="rich">
             <p>Le Boussy-Quincy FC est un club de football amateur qui accueille joueuses et joueurs de tous âges, de l'école de Foot aux Vétérans. Porté par des bénévoles passionnés, le club met la formation, le fair-play et la convivialité au centre de son projet.</p>
             <p>Que vous soyez déjà licencié, parent d'un jeune joueur, ou simplement curieux de nous rejoindre, ce site vous permet de suivre la vie du club sur Instagram, les résultats de chaque équipe et toutes les informations pratiques.</p>
-            <a href="#" class="btn btn-primary" data-page="club" data-sub="club-histoire">Découvrir l'histoire du club</a>
+            </div>
+            <a href="#" class="btn btn-primary" data-page="club" data-sub="club-histoire" data-c="pages/accueil:intro.button">Découvrir l'histoire du club</a>
           </div>
-          <div class="photo"><img src="images/equipe_accueil.jpg" alt="Photo de l'équipe U11 à la Melun Cup"></div>
+          <div class="photo"><img src="images/equipe_accueil.jpg" alt="Photo de l'équipe U11 à la Melun Cup" data-c-src="pages/accueil:intro.image" data-c-alt="pages/accueil:intro.imageAlt"></div>
         </div>
       </div>
     </section>
@@ -156,14 +160,12 @@
   <section id="actualites" class="page">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Actualités</span>
-        <h2>La vie du club en <em>images</em></h2>
+        <span class="kicker" data-c="pages/actualites:kicker">Actualités</span>
+        <h2 data-c="pages/actualites:title" data-c-format="accent">La vie du club en <em>images</em></h2>
       </div>
       <p class="instagram-status" id="instagram-status" role="status" aria-live="polite">Chargement des publications Instagram…</p>
       <div class="instagram-grid" id="instagram-grid"></div>
-      <a class="instagram-profile-link" href="https://www.instagram.com/boussyquincyfc" target="_blank" rel="noopener noreferrer">
-        Voir le profil Instagram du club
-      </a>
+      <a class="instagram-profile-link" href="https://www.instagram.com/boussyquincyfc" data-c-href="pages/actualites:profileUrl" target="_blank" rel="noopener noreferrer"><span data-c="pages/actualites:profileLabel">Voir le profil Instagram du club</span></a>
     </div>
   </section>
 
@@ -171,8 +173,8 @@
   <section id="club" class="page">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Le Club</span>
-        <h2>Tout savoir sur <em>le Boussy-Quincy FC</em></h2>
+        <span class="kicker" data-c="pages/club:kicker">Le Club</span>
+        <h2 data-c="pages/club:title" data-c-format="accent">Tout savoir sur <em>le Boussy-Quincy FC</em></h2>
       </div>
 
       <div class="subtabs" data-page="club">
@@ -180,7 +182,7 @@
         <button data-target="club-organigramme">Direction</button>
         <button data-target="club-planning">Planning Entraînement</button>
         <button data-target="club-agenda">Agenda</button>
-        <button data-target="club-adhesion">Adhésion 2026/2027</button>
+        <button data-target="club-adhesion" data-c="adhesion:title">Adhésion 2026/2027</button>
         <button data-target="club-terrains">Terrains</button>
         <button data-target="club-buvette">Buvette</button>
         <button data-target="club-partenaires">Nos Partenaires</button>
@@ -191,9 +193,10 @@
       <div class="subpanel active" id="club-histoire">
         <div class="content-block">
           <div>
-            <h3>Notre histoire</h3>
-            <p>Retracez ici la création du Boussy-Quincy FC, ses grandes étapes, ses figures marquantes et ses moments forts.</p>
-            <ul class="timeline">
+            <h3 data-c="pages/histoire:title">Notre histoire</h3>
+            <p data-c="pages/histoire:intro" data-c-format="inline">Retracez ici la création du Boussy-Quincy FC, ses grandes étapes, ses figures marquantes et ses moments forts.</p>
+            <ul class="timeline" data-c-list="pages/histoire:timeline">
+              <template><li><span class="year" data-ci="year"></span><br><span data-ci="text" data-ci-format="inline"></span></li></template>
               <li><span class="year">1966</span><br>Fondation du CS Quincy Football.</li>
               <li><span class="year">1970</span><br>Fondation de l'US Boussy-Saint-Antoine (USBA) qui deviendra par la suite le FC Boussy.</li>
               <li><span class="year">1979-1983</span><br>Le jeune Claude Makélélé fait ses premiers pas de footballeur au US Boussy-Saint-Antoine avant sa carrière internationale.</li>
@@ -206,6 +209,11 @@
             </ul>
           </div>
           <div class="history-aside">
+            <div class="history-photos" style="display:contents" data-c-list="pages/histoire:photos">
+            <template><figure class="history-photo-card">
+              <div class="photo"><img data-ci-src="image" data-ci-alt="caption"></div>
+              <figcaption data-ci="caption" data-ci-format="inline"></figcaption>
+            </figure></template>
             <figure class="history-photo-card">
               <div class="photo"><img src="images/archives_quincy.jpg" alt="L'équipe du CS Quincy Football dans les années 70."></div>
               <figcaption>L'équipe du CS Quincy Football dans les années 70.</figcaption>
@@ -214,7 +222,12 @@
               <div class="photo"><img src="images/archives_boussy.png" alt="L'équipe U7-U8 de l'US Boussy-Saint-Antoine en 2010."></div>
               <figcaption>L'équipe U7-U8 de l'US Boussy-Saint-Antoine en 2010.</figcaption>
             </figure>
-            <div class="history-logos">
+            </div>
+            <div class="history-logos" data-c-list="pages/histoire:logos">
+              <template><figure class="history-logo-card" data-ci-toggle="current:history-logo-card-current">
+                <img data-ci-src="image" data-ci-alt="alt" loading="lazy">
+                <figcaption data-ci="caption" data-ci-format="inline"></figcaption>
+              </figure></template>
               <figure class="history-logo-card">
                 <img src="images/logo%20quincy%20sous%20senart.png" alt="Ancien logo du club de Quincy-sous-Sénart" loading="lazy">
                 <figcaption>L’emblème du CS Quincy.</figcaption>
@@ -234,14 +247,14 @@
 
       <!-- Organigramme -->
       <div class="subpanel" id="club-organigramme">
-        <h3>Direction du club</h3>
+        <h3 data-c="organigramme:title">Direction du club</h3>
         <p class="form-note" id="organigramme-load-status" role="status" aria-live="polite">Chargement de l'organigramme…</p>
         <div class="org-grid" id="organigramme-grid"></div>
       </div>
 
       <!-- Planning -->
       <div class="subpanel" id="club-planning">
-        <h3>Planning des entraînements</h3>
+        <h3 data-c="pages/planning:title">Planning des entraînements</h3>
         <p class="form-note" id="planning-load-status" role="status" aria-live="polite">Chargement du planning…</p>
         <div style="overflow-x:auto;">
           <table class="plan">
@@ -253,13 +266,14 @@
 
       <!-- Agenda -->
       <div class="subpanel" id="club-agenda">
-        <h3 style="margin-top:40px;">Agenda du Boussy-Quincy FC</h3>
+        <h3 style="margin-top:40px;" data-c="pages/agenda:title">Agenda du Boussy-Quincy FC</h3>
         <p class="agenda-legend">
-          <span><span class="agenda-color agenda-color-quincy"></span>Les entraînements en noir ont lieu sur le terrain de Boussy.</span>
-          <span><span class="agenda-color agenda-color-boussy"></span>Les entraînements en jaune ont lieu sur le terrain de Quincy.</span>
+          <span><span class="agenda-color agenda-color-quincy"></span><span data-c="pages/agenda:legendBlack">Les entraînements en noir ont lieu sur le terrain de Boussy.</span></span>
+          <span><span class="agenda-color agenda-color-boussy"></span><span data-c="pages/agenda:legendYellow">Les entraînements en jaune ont lieu sur le terrain de Quincy.</span></span>
         </p>
         <div class="booking-embed">
           <iframe
+            data-c-src="pages/agenda:calendarUrl"
             src="https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Europe%2FParis&showTz=0&mode=WEEK&title=Agenda%20du%20Boussy%20Quincy%20FC&src=ZTUzMzgzMDJhOTY3NmUyODdkMmEzNThjNWRkNjQyMWMxOTUwMmZmYWM5NmZmZTkzNGM4YjQ5NmE4ZmFkZjFjMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=YTZhMzY0MGI2NDE5ZjEyYzg2NWNiY2M4MDliYjA5ZDliMDExNGFhNjUxZWM3ZjZiZmE0MmQ0M2NkMjljMTU0MEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4uZnJlbmNoI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&src=ZnIuZnJlbmNoI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%23616161&color=%23e4c441&color=%230b8043&color=%230b8043"
             title="Agenda du Boussy-Quincy FC"
             style="border-width:0"
@@ -273,19 +287,19 @@
 
       <!-- Adhésion 2026/2027 -->
       <div class="subpanel" id="club-adhesion">
-        <h3>Adhésion 2026/2027</h3>
+        <h3 data-c="adhesion:title">Adhésion 2026/2027</h3>
         <p id="adhesion-status-error" class="form-error" role="alert" hidden></p>
         <p id="adhesion-status-loading" class="form-note" role="status">Chargement du statut des adhésions…</p>
 
         <div id="adhesion-open-content" hidden>
         <div class="subtabs subtabs-nested" id="adhesion-subtabs">
-          <button class="active" data-adh="nouveau">Nouveaux joueurs / joueuses</button>
-          <button data-adh="ancien">Déjà licencié(e) au club</button>
+          <button class="active" data-adh="nouveau" data-c="adhesion:newTab">Nouveaux joueurs / joueuses</button>
+          <button data-adh="ancien" data-c="adhesion:oldTab">Déjà licencié(e) au club</button>
         </div>
  
         <!-- Nouveaux joueurs/joueuses : formulaire de préinscription -->
         <div class="adh-panel active" id="adh-nouveau">
-          <p>Bienvenue au Boussy-Quincy FC ! Pour toute première inscription, merci de remplir le formulaire de préinscription
+          <p data-c="adhesion:newIntro" data-c-format="inline">Bienvenue au Boussy-Quincy FC ! Pour toute première inscription, merci de remplir le formulaire de préinscription
           ci-dessous. Il sera envoyé au club, qui validera votre demande selon les places disponibles dans la catégorie
           concernée.</p>
  
@@ -341,27 +355,29 @@
             <div id="preinscription-error" class="form-error" role="alert" aria-live="polite"></div>
           </form>
  
-          <div class="adhesion-note">
+          <div class="adhesion-note" data-c="adhesion:afterForm" data-c-format="inline">
             Ce formulaire est transmis au club pour validation selon les places disponibles dans la catégorie concernée.
             <strong>Une fois la préinscription validée et le feu vert donné par le club</strong>, l'adhésion peut être finalisée
             en réglant la cotisation directement ci-dessous, via HelloAsso.
           </div>
  
-          <iframe id="haWidgetNouveau" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/boussy-quincy-fc/adhesions/adhesion-2026-2027-sport/widget" style="width: 100%; height: 750px; border: none; margin-top:20px;" onload="window.addEventListener('message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidgetNouveau'); 
+          <iframe id="haWidgetNouveau" data-c-src="adhesion:helloassoUrl" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/boussy-quincy-fc/adhesions/adhesion-2026-2027-sport/widget" style="width: 100%; height: 750px; border: none; margin-top:20px;" onload="window.addEventListener('message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidgetNouveau'); 
           if (dataHeight > parseFloat(haWidgetElement.height || 0)) { haWidgetElement.height = dataHeight + 'px';}})"></iframe>
                 </div>
  
         <!-- Joueurs déjà licenciés : renouvellement -->
         <div class="adh-panel" id="adh-ancien">
+          <div data-c="adhesion:oldText" data-c-format="rich">
           <p>Si vous étiez déjà licencié(e) au Boussy-Quincy FC la saison dernière, <strong>pas besoin de formulaire</strong> :
           vous recevez directement votre proposition de renouvellement de licence par email de la part du club.</p>
           <p>Le règlement de votre adhésion 2026/2027 peut se faire directement ci-dessous, via HelloAsso.</p>
+          </div>
  
-          <iframe id="haWidgetAncien" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/boussy-quincy-fc/adhesions/adhesion-2026-2027-sport/widget" style="width: 100%; height: 750px; border: none; margin-top:20px;" onload="window.addEventListener('message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidgetAncien'); 
+          <iframe id="haWidgetAncien" data-c-src="adhesion:helloassoUrl" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/boussy-quincy-fc/adhesions/adhesion-2026-2027-sport/widget" style="width: 100%; height: 750px; border: none; margin-top:20px;" onload="window.addEventListener('message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidgetAncien'); 
           if (dataHeight > parseFloat(haWidgetElement.height || 0)) { haWidgetElement.height = dataHeight + 'px';}})"></iframe>
         </div>
         </div>
-        <div id="adhesion-closed-message" class="adhesion-note" hidden>
+        <div id="adhesion-closed-message" class="adhesion-note" hidden data-c="adhesion:closedMessage" data-c-format="inline">
           Les adhésions sont clôturées pour cette année et rouvriront en mai 2027 pour la saison 2027-2028.
         </div>
       </div>
@@ -369,9 +385,18 @@
 
       <!-- Terrains -->
       <div class="subpanel" id="club-terrains">
-        <h3>Nos installations</h3>
-        <p>Présentation des terrains et infrastructures du club.</p>
-        <div class="terrains-grid">
+        <h3 data-c="pages/terrains:title">Nos installations</h3>
+        <p data-c="pages/terrains:intro" data-c-format="inline">Présentation des terrains et infrastructures du club.</p>
+        <div class="terrains-grid" data-c-list="pages/terrains:items">
+          <template><div class="terrain-card">
+            <div class="photo"><img data-ci-src="image" data-ci-alt="name"></div>
+            <iframe class="terrain-map" data-ci-src="mapUrl" data-ci-title="name" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="info">
+              <h4 data-ci="name"></h4>
+              <p data-ci="description" data-ci-format="inline"></p>
+              <a class="map-link" data-ci-href="routeUrl" target="_blank" rel="noopener">Itinéraire vers ce terrain ↗</a>
+            </div>
+          </div></template>
           <div class="terrain-card">
             <div class="photo"><img src="images/stade.jpg" alt="Photo Stade à Boussy Saint Antoine"></div>
             <iframe class="terrain-map" src="https://www.google.com/maps?q=48.6900747,2.5266134&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte du terrain d'honneur, Boussy-Saint-Antoine"></iframe>
@@ -395,16 +420,17 @@
 
       <!-- Buvette -->
       <div class="subpanel" id="club-buvette">
-        <h3>La buvette du club</h3>
+        <h3 data-c="buvette:title">La buvette du club</h3>
         <div class="buvette-tables" id="buvette-products"></div>
         <p class="form-note" id="buvette-load-status" role="status" aria-live="polite">Chargement des produits…</p>
-        <p><strong>Mode de paiement accepté :</strong> Espèces & Carte bancaire sans contact.</p>
+        <p data-c="buvette:paymentNote" data-c-format="inline"><strong>Mode de paiement accepté :</strong> Espèces & Carte bancaire sans contact.</p>
       </div>
 
       <!-- Nos Partenaires -->
       <div class="subpanel" id="club-partenaires">
-        <h3>Ils soutiennent le Boussy-Quincy FC</h3>
-        <div class="partners-grid">
+        <h3 data-c="pages/partenaires:title">Ils soutiennent le Boussy-Quincy FC</h3>
+        <div class="partners-grid" data-c-list="pages/partenaires:partners">
+          <template><div class="partner-card"><img data-ci-src="logo" data-ci-alt="name"></div></template>
           <div class="partner-card"><img src="images/partenaire1.png" alt="Skita"></div>
           <div class="partner-card"><img src="images/partenaire2.png" alt="Générale d'Optique"></div>
           <div class="partner-card"><img src="images/partenaire3.PNG" alt="Vrai Bonhomme"></div>
@@ -414,16 +440,16 @@
         </div>
         <div class="partner-cta">
           <div>
-            <h3>Devenez partenaire du club</h3>
-            <p>Associez votre entreprise aux valeurs du Boussy-Quincy FC et soutenez le football amateur local.</p>
+            <h3 data-c="pages/partenaires:cta.title">Devenez partenaire du club</h3>
+            <p data-c="pages/partenaires:cta.text" data-c-format="inline">Associez votre entreprise aux valeurs du Boussy-Quincy FC et soutenez le football amateur local.</p>
           </div>
-          <a href="#" class="btn btn-primary" data-page="contact">Devenir partenaire</a>
+          <a href="#" class="btn btn-primary" data-page="contact" data-c="pages/partenaires:cta.button">Devenir partenaire</a>
         </div>
       </div>
 
       <!-- Documents officiels -->
       <div class="subpanel" id="club-documents">
-        <h3>Documents officiels du club</h3>
+        <h3 data-c="documents:title">Documents officiels du club</h3>
         <p class="form-note" id="documents-load-status" role="status" aria-live="polite">Chargement des documents…</p>
         <div class="documents-list" id="documents-list"></div>
       </div>
@@ -435,8 +461,8 @@
   <section id="equipes" class="page">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Les Équipes</span>
-        <h2>Toutes nos catégories, <em>de l'école de Foot aux Vétérans</em></h2>
+        <span class="kicker" data-c="equipes:page.kicker">Les Équipes</span>
+        <h2 data-c="equipes:page.title" data-c-format="accent">Toutes nos catégories, <em>de l'école de Foot aux Vétérans</em></h2>
       </div>
       <p class="form-note" id="equipes-load-status" role="status" aria-live="polite">Chargement des équipes…</p>
       <div class="subtabs" id="equipes-subtabs" data-page="equipes"></div>
@@ -448,8 +474,8 @@
   <section id="resultats" class="page">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Résultats</span>
-        <h2>Suivez <em>tous nos matchs</em>, catégorie par catégorie</h2>
+        <span class="kicker" data-c="resultats:page.kicker">Résultats</span>
+        <h2 data-c="resultats:page.title" data-c-format="accent">Suivez <em>tous nos matchs</em>, catégorie par catégorie</h2>
       </div>
       <p class="form-note" id="resultats-load-status" role="status" aria-live="polite">Chargement des résultats…</p>
       <div class="subtabs" id="resultats-comp-subtabs"></div>
@@ -461,18 +487,18 @@
   <section id="boutique" class="page">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">Boutique</span>
-      <h2>Portez les <em>couleurs</em> du club</h2>
-      <p>Découvrez la boutique officielle du club ainsi que le déstockage de certains articles proposés par notre sponsor Skita. Toutes les commandes réalisées via HelloAsso sont à récupérer au stade de Boussy.</p>
+      <span class="kicker" data-c="pages/boutique:kicker">Boutique</span>
+      <h2 data-c="pages/boutique:title" data-c-format="accent">Portez les <em>couleurs</em> du club</h2>
+      <p data-c="pages/boutique:intro" data-c-format="inline">Découvrez la boutique officielle du club ainsi que le déstockage de certains articles proposés par notre sponsor Skita. Toutes les commandes réalisées via HelloAsso sont à récupérer au stade de Boussy.</p>
     </div>
-    <iframe id="haWidget" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/boussy-quincy-fc/boutiques/boutique/widget" style="width: 100%; height: 750px; border: none;" onload="window.addEventListener('message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidget'); 
+    <iframe id="haWidget" data-c-src="pages/boutique:shopUrl" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/boussy-quincy-fc/boutiques/boutique/widget" style="width: 100%; height: 750px; border: none;" onload="window.addEventListener('message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidget'); 
   if (dataHeight > parseFloat(haWidgetElement.height || 0)) { haWidgetElement.height = dataHeight + 'px';}})"></iframe>
     <div class="section-head shop-clearance">
-      <span class="kicker">Déstockage</span>
-      <h2>Profitez des <em>bonnes affaires</em> de notre sponsor</h2>
-      <p>Cette boutique est mise à jour régulièrement en fonction des opérations de déstockage proposées par notre sponsor Skita.</p>
+      <span class="kicker" data-c="pages/boutique:clearance.kicker">Déstockage</span>
+      <h2 data-c="pages/boutique:clearance.title" data-c-format="accent">Profitez des <em>bonnes affaires</em> de notre sponsor</h2>
+      <p data-c="pages/boutique:clearance.intro" data-c-format="inline">Cette boutique est mise à jour régulièrement en fonction des opérations de déstockage proposées par notre sponsor Skita.</p>
     </div>
-      <iframe id="haWidgetDestockage" title="Boutique déstockage et bonnes affaires du Boussy-Quincy FC" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/boussy-quincy-fc/boutiques/destockage-bonnes-affaires/widget" style="width: 100%; height: 750px; border: none;" onload="window.addEventListener('message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidgetDestockage'); 
+      <iframe id="haWidgetDestockage" data-c-src="pages/boutique:clearance.shopUrl" title="Boutique déstockage et bonnes affaires du Boussy-Quincy FC" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/boussy-quincy-fc/boutiques/destockage-bonnes-affaires/widget" style="width: 100%; height: 750px; border: none;" onload="window.addEventListener('message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidgetDestockage'); 
   if (dataHeight > parseFloat(haWidgetElement.height || 0)) { haWidgetElement.height = dataHeight + 'px';}})"></iframe>
   </div>
   </section>
@@ -482,8 +508,8 @@
   <section id="contact" class="page">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Contact</span>
-        <h2>Une question ? <em>Contactez-nous</em></h2>
+        <span class="kicker" data-c="contacts:page.kicker">Contact</span>
+        <h2 data-c="contacts:page.title" data-c-format="accent">Une question ? <em>Contactez-nous</em></h2>
       </div>
       <div class="contact-grid">
         <div>
@@ -522,7 +548,7 @@
             <div class="form-row"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
             <p class="form-error" id="contact-error" role="alert" hidden></p>
             <button type="submit" class="btn btn-primary">Envoyer le message</button>
-            <p class="form-note" id="contact-submit-status" role="status">Votre message sera transmis au club. Un e-mail de confirmation sera envoyé à l'adresse indiquée.</p>
+            <p class="form-note" id="contact-submit-status" role="status" data-c="contacts:page.formNote">Votre message sera transmis au club. Un e-mail de confirmation sera envoyé à l'adresse indiquée.</p>
           </form>
         </div>
       </div>
@@ -531,11 +557,11 @@
       <div id="club-contacts">
         <p class="form-note" id="contact-load-status" role="status" aria-live="polite">Chargement des coordonnées et des responsables…</p>
         <div class="contacts-section">
-          <h3>Contacter la direction du club</h3>
+          <h3 data-c="contacts:page.directionTitle">Contacter la direction du club</h3>
           <div class="contacts-grid" id="contacts-direction"></div>
         </div>
         <div class="contacts-section">
-          <h3>Contacter les responsables des équipes</h3>
+          <h3 data-c="contacts:page.teamsTitle">Contacter les responsables des équipes</h3>
           <div class="contacts-grid" id="contacts-equipes"></div>
         </div>
       </div>
@@ -548,16 +574,16 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h4>Boussy-Quincy FC</h4>
-        <p>Club de football amateur - de l'école de Foot aux Vétérans. Formation, convivialité et esprit d'équipe depuis toujours.</p>
+        <h4 data-c="pages/site:name">Boussy-Quincy FC</h4>
+        <p data-c="pages/site:footer.description">Club de football amateur - de l'école de Foot aux Vétérans. Formation, convivialité et esprit d'équipe depuis toujours.</p>
         <div class="social-row">
-          <a href="https://www.facebook.com/boussyquincyfc" target="_blank" rel="noopener" aria-label="Facebook">
+          <a href="https://www.facebook.com/boussyquincyfc" data-c-href="pages/site:footer.facebook" target="_blank" rel="noopener" aria-label="Facebook">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13.5 21v-8h2.68l.4-3.1h-3.08V7.9c0-.9.25-1.5 1.53-1.5h1.64V3.63C15.9 3.6 15 3.5 13.94 3.5c-2.2 0-3.7 1.34-3.7 3.8V9.9H7.55v3.1h2.69v8h3.26z"/></svg>
           </a>
-          <a href="https://www.instagram.com/boussyquincyfc" target="_blank" rel="noopener" aria-label="Instagram">
+          <a href="https://www.instagram.com/boussyquincyfc" data-c-href="pages/site:footer.instagram" target="_blank" rel="noopener" aria-label="Instagram">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.1" cy="6.9" r="1.1" fill="currentColor" stroke="none"/></svg>
           </a>
-          <a href="https://www.tiktok.com/@boussyquincyfc" target="_blank" rel="noopener" aria-label="TikTok">
+          <a href="https://www.tiktok.com/@boussyquincyfc" data-c-href="pages/site:footer.tiktok" target="_blank" rel="noopener" aria-label="TikTok">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.6 3h-3.1v12.2c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5 1.1-2.5 2.5-2.5c.28 0 .55.04.8.13V9.6a5.6 5.6 0 1 0 4.8 5.55V9.9a7.2 7.2 0 0 0 4 1.2V8c-1.9 0-3.4-1.4-4-3.4V3z"/></svg>
           </a>
         </div>
@@ -567,7 +593,7 @@
         <ul>
           <li><a href="#" data-page="club" data-sub="club-histoire">Le Club</a></li>
           <li><a href="#" data-page="equipes">Les Équipes</a></li>
-          <li><a href="#" data-page="club" data-sub="club-adhesion">Adhésion 2026/2027</a></li>
+          <li><a href="#" data-page="club" data-sub="club-adhesion" data-c="adhesion:title">Adhésion 2026/2027</a></li>
           <li><a href="#" data-page="resultats">Résultats</a></li>
           <li><a href="#" data-page="boutique">Boutique</a></li>
         </ul>
@@ -581,8 +607,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="year"></span> Boussy-Quincy FC - Tous droits réservés - v 1.1.0</span>
-      <span>Site réalisé pour les licenciés et supporters du club</span>
+      <span>© <span id="year"></span> <span data-c="pages/site:footer.copyright">Boussy-Quincy FC - Tous droits réservés - v 1.1.0</span></span>
+      <span data-c="pages/site:footer.signature">Site réalisé pour les licenciés et supporters du club</span>
     </div>
   </div>
 </footer>
