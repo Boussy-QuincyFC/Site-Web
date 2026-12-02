@@ -1,15 +1,20 @@
 /* =========================================================
    BQFC – Synchronisation des données de la FFF
-   Exécuté par GitHub Actions (.github/workflows/fff.yml).
-   Étape 1 : récupère les données brutes dans data/fff/raw/
-   (calendriers, résultats, classements de chaque équipe suivie).
+   Lancé par la tâche planifiée Windows (scripts/fff-sync.ps1),
+   depuis une connexion internet « normale » (la FFF bloque
+   les serveurs de Cloudflare et de GitHub).
+
+   Produit un seul fichier lu par la page Résultats :
+     data/fff/resultats.json
+   Le fichier n'est réécrit que si les données ont changé
+   (sinon aucun commit n'est fait).
+
+   Réglages : data/fff/config.json
    ========================================================= */
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
-// Deux adresses possibles de l'API : on garde la première qui répond
-const API_HOSTS = ['https://api-dofa.fff.fr/api/', 'https://api-dofa.prd-aws.fff.fr/api/'];
-let apiIndex = 0;
-const OUT = 'data/fff/raw';
+const API = 'https://api-dofa.fff.fr/api/';
+const OUT_FILE = 'data/fff/resultats.json';
 const HEADERS = {
   Accept: 'application/json, application/ld+json',
   'Accept-Language': 'fr-FR,fr;q=0.9',
@@ -23,96 +28,328 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 let calls = 0;
 const failures = [];
 
-async function getJsonFrom(api, path){
+async function getJson(path){
   await sleep(PAUSE_MS);
   calls++;
-  const response = await fetch(new URL(path, api), { headers: HEADERS, signal: AbortSignal.timeout(20000) });
+  const url = new URL(path.replace(/^\/api\//, ''), API);
+  const response = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(20000) });
   const text = await response.text();
-  const extract = text.slice(0, 120).replace(/\s+/g, ' ');
-  if(!response.ok) throw Object.assign(new Error(`${response.status} sur ${new URL(path, api).host}/${path} : ${extract}`), {status: response.status});
+  if(!response.ok){
+    throw new Error(`${response.status} sur ${url.pathname}${url.search} : ${text.slice(0, 100).replace(/\s+/g, ' ')}`);
+  }
   try {
     return JSON.parse(text);
   } catch {
-    throw Object.assign(new Error(`réponse non JSON sur ${new URL(path, api).host}/${path} : ${extract}`), {status: 0});
+    throw new Error(`réponse non JSON sur ${url.pathname}`);
   }
 }
 
-async function getJson(path){
-  try {
-    return await getJsonFrom(API_HOSTS[apiIndex], path);
-  } catch(error) {
-    // Refus du pare-feu : on bascule une fois pour toutes sur l'autre adresse
-    if(apiIndex === 0 && (error.status === 403 || error.status === 0)){
-      console.log(`Adresse principale refusée (${error.message.slice(0, 60)}…), essai de l'adresse de secours.`);
-      apiIndex = 1;
-      return getJsonFrom(API_HOSTS[apiIndex], path);
-    }
-    throw error;
-  }
-}
-
-// Suit la pagination « hydra » pour récupérer toutes les pages d'une liste
+// Suit la pagination « hydra » pour récupérer tous les éléments d'une liste
 async function getAll(path){
   const first = await getJson(path);
   const members = [...(first['hydra:member'] || [])];
   let next = first['hydra:view']?.['hydra:next'];
-  for(let page = 0; next && page < 30; page++){
-    const data = await getJson(next.replace(/^\/api\//, ''));
+  for(let page = 0; next && page < 40; page++){
+    const data = await getJson(next);
     members.push(...(data['hydra:member'] || []));
     next = data['hydra:view']?.['hydra:next'];
   }
-  return { ...first, 'hydra:member': members };
+  return members;
 }
 
-async function save(name, data){
-  await writeFile(`${OUT}/${name}.json`, JSON.stringify(data, null, 2) + '\n', 'utf8');
-}
-
-async function attempt(name, path, { all = false } = {}){
+async function attempt(label, path){
   try {
-    const data = all ? await getAll(path) : await getJson(path);
-    await save(name, data);
-    return data;
+    return await getAll(path);
   } catch(error) {
-    failures.push(`${name} : ${error.message}`);
+    failures.push(`${label} : ${error.message}`);
     return null;
   }
 }
 
-const config = JSON.parse(await readFile('data/fff/config.json', 'utf8'));
-await mkdir(OUT, { recursive: true });
+/* ---------- Mise en forme ---------- */
+const UPPER_WORDS = new Set(['FC', 'F.C.', 'AS', 'US', 'CS', 'ES', 'RC', 'AC', 'SC', 'JS', 'USC', 'ASC', 'CO', 'SO', 'FCO', 'UF', 'OC', 'AJ', 'SA', 'CA', 'UA', 'ESC', 'ASL', 'USM', 'FCM', 'AAS', 'ACS', 'II', 'III']);
+const LOWER_WORDS = new Set(['de', 'du', 'des', 'd', 'la', 'le', 'les', 'l', 'sur', 'sous', 'et', 'en', 'au', 'aux', 'à']);
+const clean = value => String(value ?? '').replace(/\s+/g, ' ').trim();
+const titleCase = value => clean(value).split(' ').map((word, index) => {
+  const upper = word.toUpperCase();
+  if(UPPER_WORDS.has(upper) || /^\d/.test(word) || /^[A-Z]\d+$/i.test(word)) return upper;
+  const lower = word.toLowerCase();
+  if(index > 0 && LOWER_WORDS.has(lower)) return lower;
+  return lower.replace(/(^|[\-'’(/.])(\p{L})/gu, (all, sep, letter) => sep + letter.toUpperCase());
+}).join(' ');
+const dateOnly = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}/.test(value) ? value.slice(0, 10) : null;
+const toInt = value => {
+  if(value === null || value === undefined || value === '') return null;
+  const number = Number(value);
+  return Number.isInteger(number) ? number : null;
+};
 
-const equipes = await attempt('equipes', `clubs/${config.clubId}/equipes`);
+function teamName(side){
+  const name = titleCase(side.short_name || side.short_name_federation || '');
+  // Numéro d'équipe affiché comme sur le site du District (ex. « Boussy-Quincy F.C. 3 »)
+  return side.number && side.number > 1 ? `${name} ${side.number}` : name;
+}
+
+function sideOf(side, us){
+  if(!side) return null;
+  return {
+    name: teamName(side),
+    clubId: side.club?.cl_no ?? null,
+    logo: side.club?.logo || null,
+    us,
+  };
+}
+
+const RESULT_CODES = { GA: 'V', NU: 'N', PE: 'D', PP: 'D' };
+
+function roundLabel(match){
+  const journee = match.poule_journee || {};
+  const name = clean(journee.name);
+  if(match.competition?.type === 'CH') return `J${journee.number ?? name}`;
+  if(name && !/^\d+$/.test(name)) return titleCase(name);
+  return journee.number ? `Tour ${journee.number}` : '';
+}
+
+const competitionLabel = competition => titleCase(competition?.name || '');
+
+function normalizeMatch(match, clubId, number){
+  const isUs = side => side?.club?.cl_no === clubId && side?.number === number;
+  const homeUs = isUs(match.home);
+  const awayUs = isUs(match.away);
+  if(!homeUs && !awayUs) return null;
+
+  const home = sideOf(match.home, homeUs);
+  const away = sideOf(match.away, awayUs);
+  const homeScore = toInt(match.home_score);
+  const awayScore = toInt(match.away_score);
+  const homeForfeit = match.home_is_forfeit === 'O';
+  const awayForfeit = match.away_is_forfeit === 'O';
+  const homePens = toInt(match.home_nb_tir_but);
+  const awayPens = toInt(match.away_nb_tir_but);
+
+  // Résultat vu du côté de Boussy-Quincy : V, N, D ou null (pas encore joué / exempt)
+  let result = null;
+  const ourCode = homeUs ? match.home_resu : match.away_resu;
+  if(!home || !away){
+    result = null;
+  } else if(homeForfeit || awayForfeit){
+    const weForfeit = homeUs ? homeForfeit : awayForfeit;
+    const theyForfeit = homeUs ? awayForfeit : homeForfeit;
+    result = theyForfeit && !weForfeit ? 'V' : 'D';
+  } else if(RESULT_CODES[ourCode]){
+    result = RESULT_CODES[ourCode];
+  } else if(homeScore !== null && awayScore !== null){
+    const ours = homeUs ? homeScore : awayScore;
+    const theirs = homeUs ? awayScore : homeScore;
+    if(ours !== theirs) result = ours > theirs ? 'V' : 'D';
+    else if(homePens !== null && awayPens !== null && homePens !== awayPens){
+      result = (homeUs ? homePens > awayPens : awayPens > homePens) ? 'V' : 'D';
+    } else result = 'N';
+  }
+
+  const terrain = match.terrain ? {
+    name: titleCase(match.terrain.name),
+    address: titleCase(match.terrain.address),
+    zip: clean(match.terrain.zip_code),
+    city: titleCase(match.terrain.city),
+    surface: clean(match.terrain.libelle_surface),
+  } : null;
+
+  return {
+    id: match.ma_no,
+    competitionId: match.competition?.cp_no ?? null,
+    competition: competitionLabel(match.competition),
+    type: match.competition?.type === 'CH' ? 'championnat' : 'coupe',
+    round: roundLabel(match),
+    roundNumber: match.poule_journee?.number ?? null,
+    date: dateOnly(match.date),
+    initialDate: dateOnly(match.initial_date),
+    time: /^\d{1,2}H\d{2}$/i.test(match.time || '') ? match.time.toUpperCase().replace('H', 'h') : null,
+    postponed: /report/i.test(match.status_label || '') || (!match.date && !!match.initial_date),
+    exempt: !home || !away,
+    home,
+    away,
+    homeScore,
+    awayScore,
+    homePens,
+    awayPens,
+    homeForfeit,
+    awayForfeit,
+    played: result !== null,
+    result,
+    terrain,
+  };
+}
+
+function normalizeStandings(rows, logos, clubId, number){
+  if(!rows?.length) return null;
+  // Pour chaque équipe, on garde la ligne de la journée la plus récente
+  const latest = new Map();
+  for(const row of rows){
+    const key = `${row.equipe?.club?.cl_no}-${row.equipe?.number}`;
+    const previous = latest.get(key);
+    if(!previous || (row.cj_no ?? 0) > (previous.cj_no ?? 0)) latest.set(key, row);
+  }
+  const list = [...latest.values()].map(row => {
+    const goalsFor = toInt(row.goals_for_count) ?? 0;
+    const goalsAgainst = toInt(row.goals_against_count) ?? 0;
+    return {
+      rank: toInt(row.rank),
+      name: teamName(row.equipe || {}),
+      clubId: row.equipe?.club?.cl_no ?? null,
+      logo: logos.get(row.equipe?.club?.cl_no) || null,
+      us: row.equipe?.club?.cl_no === clubId && row.equipe?.number === number,
+      points: toInt(row.point_count) ?? 0,
+      played: toInt(row.total_games_count) ?? 0,
+      won: toInt(row.won_games_count) ?? 0,
+      drawn: toInt(row.draw_games_count) ?? 0,
+      lost: toInt(row.lost_games_count) ?? 0,
+      forfeits: toInt(row.forfeits_games_count) ?? 0,
+      penaltyPoints: toInt(row.penalty_point_count) ?? 0,
+      goalsFor,
+      goalsAgainst,
+      goalDiff: goalsFor - goalsAgainst, // l'écart fourni par la FFF n'est pas fiable
+      excluded: !!row.is_forfait,
+    };
+  }).sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999) || b.points - a.points);
+  const reference = [...latest.values()].sort((a, b) => (b.cj_no ?? 0) - (a.cj_no ?? 0))[0];
+  return {
+    journee: reference?.cj_no ?? null,
+    date: dateOnly(reference?.date),
+    poule: titleCase(reference?.poule?.name || ''),
+    rows: list,
+  };
+}
+
+/* ---------- Programme principal ---------- */
+const config = JSON.parse(await readFile('data/fff/config.json', 'utf8'));
+const clubId = config.clubId;
+const now = new Date();
+const season = config.season || (now.getMonth() >= 6 ? now.getFullYear() : now.getFullYear() - 1);
+const seasonStart = `${season}-07-01`;
+
+const equipes = await attempt('liste des équipes', `clubs/${clubId}/equipes`);
 if(!equipes){
   console.error('Impossible de récupérer la liste des équipes :\n' + failures.join('\n'));
   process.exit(1);
 }
 
-for(const team of config.teams){
-  const fffTeam = equipes['hydra:member'].find(t => t.category_code === team.category && t.number === team.number);
-  if(!fffTeam){
-    failures.push(`${team.key} : équipe ${team.category} n°${team.number} introuvable dans la liste de la FFF`);
-    continue;
-  }
-  // Calendrier et résultats de l'équipe, toutes compétitions confondues
-  await attempt(`${team.key}-calendrier`, `clubs/${config.clubId}/equipes/${team.number}/calendrier`, { all: true });
-  await attempt(`${team.key}-resultat`, `clubs/${config.clubId}/equipes/${team.number}/resultat`, { all: true });
+const output = { season, clubId, teams: {} };
 
-  // Pour chaque compétition : classement (championnat) et matchs de la poule
-  for(const engagement of fffTeam.engagements || []){
-    const cp = engagement.competition?.cp_no;
-    const phase = engagement.phase?.number;
-    const poule = engagement.poule?.stage_number;
-    if(!cp || !phase || !poule) continue;
-    const base = `compets/${cp}/phases/${phase}/poules/${poule}`;
-    if(engagement.competition.type === 'CH'){
-      await attempt(`${team.key}-${cp}-classement`, `${base}/classement_journees`, { all: true });
+for(const team of config.teams){
+  const fffTeam = equipes.find(t => t.category_code === team.category && t.number === team.number);
+  if(!fffTeam){
+    failures.push(`${team.label} : équipe ${team.category} n°${team.number} introuvable dans la liste de la FFF`);
+  }
+
+  const matches = new Map();
+  const addMatches = list => {
+    for(const raw of list || []){
+      const match = normalizeMatch(raw, clubId, team.number);
+      if(match) matches.set(match.id, match);
     }
-    await attempt(`${team.key}-${cp}-matchs`, `${base}/matchs`, { all: true });
+  };
+
+  // Engagements connus de la FFF + éventuels engagements ajoutés à la main dans config.json
+  const engagements = [
+    ...(fffTeam?.engagements || []).map(e => ({
+      cp: e.competition?.cp_no,
+      type: e.competition?.type,
+      name: e.competition?.name,
+      phase: e.phase?.number,
+      poule: e.poule?.stage_number,
+      eliminated: e.en_elimine === 'O',
+    })),
+    ...(team.extraEngagements || []),
+  ].filter(e => e.cp && e.phase && e.poule);
+
+  const competitions = [];
+  let standings = null;
+
+  for(const engagement of engagements){
+    const base = `compets/${engagement.cp}/phases/${engagement.phase}/poules/${engagement.poule}`;
+    const label = `${team.label} – ${engagement.name || engagement.cp}`;
+    if(engagement.type === 'CH'){
+      // Championnat : tous les matchs de la poule (pour les logos des adversaires) + classement
+      const pouleMatches = await attempt(`${label} (matchs)`, `${base}/matchs`);
+      addMatches(pouleMatches);
+      const logos = new Map();
+      for(const m of pouleMatches || []){
+        for(const side of [m.home, m.away]){
+          if(side?.club?.cl_no && side.club.logo) logos.set(side.club.cl_no, side.club.logo);
+        }
+      }
+      const rows = await attempt(`${label} (classement)`, `${base}/classement_journees`);
+      const table = normalizeStandings(rows, logos, clubId, team.number);
+      if(table && !standings){
+        standings = { competitionId: engagement.cp, competition: competitionLabel({ name: engagement.name }), ...table };
+      }
+    } else {
+      addMatches(await attempt(`${label} (matchs)`, `${base}/matchs?clNo=${clubId}`));
+    }
+    competitions.push({
+      id: engagement.cp,
+      name: competitionLabel({ name: engagement.name }),
+      type: engagement.type === 'CH' ? 'championnat' : 'coupe',
+      eliminated: !!engagement.eliminated,
+    });
+  }
+
+  // Résultats et calendrier de l'équipe, toutes compétitions (rattrape les tours de coupe des phases suivantes)
+  if(fffTeam){
+    addMatches(await attempt(`${team.label} (résultats)`, `clubs/${clubId}/equipes/${team.number}/resultat`));
+    addMatches(await attempt(`${team.label} (calendrier)`, `clubs/${clubId}/equipes/${team.number}/calendrier?ma_dat%5Bafter%5D=${seasonStart}`));
+  }
+
+  // Compétitions apparues seulement via les matchs
+  for(const match of matches.values()){
+    if(match.competitionId && !competitions.some(c => c.id === match.competitionId)){
+      competitions.push({ id: match.competitionId, name: match.competition, type: match.type, eliminated: false });
+    }
+  }
+
+  const sorted = [...matches.values()].sort((a, b) =>
+    (a.date || a.initialDate || '9999').localeCompare(b.date || b.initialDate || '9999') ||
+    (a.roundNumber ?? 0) - (b.roundNumber ?? 0)
+  );
+
+  output.teams[team.key] = {
+    label: team.label,
+    districtUrl: `https://epreuves.fff.fr/competition/club/${config.affiliation}-${config.clubSlug}/equipe/${season}_${clubId}_${team.category}_${team.number}`,
+    competitions: competitions.sort((a, b) => (a.type === 'championnat' ? 0 : 1) - (b.type === 'championnat' ? 0 : 1)),
+    standings,
+    matches: sorted,
+  };
+}
+
+let previous = null;
+try { previous = JSON.parse(await readFile(OUT_FILE, 'utf8')); } catch {}
+
+// Si une équipe n'a rien reçu cette fois-ci (coupure, refus…), on garde ses anciennes données
+if(previous?.teams){
+  for(const [key, team] of Object.entries(output.teams)){
+    const old = previous.teams[key];
+    if(old && !team.matches.length && !team.standings && (old.matches?.length || old.standings)){
+      output.teams[key] = old;
+      failures.push(`${team.label} : aucune donnée reçue, anciennes données conservées`);
+    }
   }
 }
 
-console.log(`${calls} appels à l'API de la FFF, adresse utilisée : ${API_HOSTS[apiIndex]}`);
+// On n'écrit le fichier que si les données ont réellement changé
+const { updatedAt: _ignored, ...previousData } = previous || {};
+if(JSON.stringify(previousData) !== JSON.stringify(output)){
+  await mkdir('data/fff', { recursive: true });
+  await writeFile(OUT_FILE, JSON.stringify({ updatedAt: now.toISOString(), ...output }, null, 2) + '\n', 'utf8');
+  console.log(`Données mises à jour dans ${OUT_FILE}.`);
+} else {
+  console.log('Aucun changement depuis la dernière synchronisation.');
+}
+
+console.log(`${calls} appels à l'API de la FFF.`);
+for(const team of Object.values(output.teams)){
+  console.log(`- ${team.label.padEnd(14)} ${String(team.matches.length).padStart(3)} matchs, classement : ${team.standings ? 'oui' : 'non'}`);
+}
 if(failures.length){
   console.log(`\n${failures.length} élément(s) non récupéré(s) :\n- ` + failures.join('\n- '));
 }

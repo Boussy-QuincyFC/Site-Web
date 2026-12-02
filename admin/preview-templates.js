@@ -30,7 +30,7 @@
     // Les Équipes, Résultats, Boutique
     'convocations':         {data: 'convocations',               page: '/equipes/convocations'},
     'equipes':              {data: 'equipes',                    page: '/equipes/u6u7'},
-    'resultats':            {data: 'resultats',                  page: '/resultats/championnat/seniors1'},
+    'resultats':            {data: 'resultats',                  page: '/resultats/seniors1'},
     'boutique':             {data: 'pages/boutique',             page: '/boutique'},
     // Contact
     'contacts':             {data: 'contacts',                   page: '/contact'},

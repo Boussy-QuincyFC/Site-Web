@@ -1,11 +1,13 @@
 {
   "clubId": 186863,
+  "affiliation": 581835,
+  "clubSlug": "boussy-quincy-football-club",
   "teams": [
     { "key": "u14",        "label": "U14",          "category": "U15",  "number": 8 },
-    { "key": "u15f",       "label": "U15 F",        "category": "U15F", "number": 10 },
+    { "key": "u15F",       "label": "U15 F",        "category": "U15F", "number": 10 },
     { "key": "u16",        "label": "U16",          "category": "U17",  "number": 7 },
     { "key": "u18",        "label": "U18",          "category": "U19",  "number": 1 },
-    { "key": "seniorsf",   "label": "Séniors F",    "category": "SEF",  "number": 9 },
+    { "key": "seniorsF",   "label": "Séniors F",    "category": "SEF",  "number": 9 },
     { "key": "seniors1",   "label": "Séniors 1",    "category": "SEM",  "number": 2 },
     { "key": "seniors2",   "label": "Séniors 2",    "category": "SEM",  "number": 3 },
     { "key": "veterans35", "label": "Vétérans +35", "category": "SEM",  "number": 4 },

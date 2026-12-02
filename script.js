@@ -36,41 +36,35 @@ const CONVOCATION_CATEGORIES = [
   { id: "u13F", label: "U13 F", teams: 1 },
 ];
 
-/* Compétitions pour la page Résultats : Championnat et Coupe.
-   -> Ajouter une compétition = ajouter une ligne ici. */
-const COMPETITIONS = [
-  { id: "championnat", label: "Championnat" },
-  { id: "coupe",       label: "Coupe" },
+/* Équipes affichées dans l'onglet Résultats (données importées de la FFF :
+   data/fff/resultats.json, mis à jour automatiquement par la tâche planifiée).
+   -> "division" sert seulement à la fiche de l'équipe dans « Les Équipes ». */
+const RESULTAT_TEAMS = [
+  { id: "u14", label: "U14", division: "D3 Poule C" },
+  { id: "u15F", label: "U15 F", division: "D1 Poule B" },
+  { id: "u16", label: "U16", division: "D4 Poule B" },
+  { id: "u18", label: "U18", division: "D2 Poule A" },
+  { id: "seniorsF", label: "Séniors F", division: "D1" },
+  { id: "seniors1", label: "Séniors 1", division: "D2 Poule B" },
+  { id: "seniors2", label: "Séniors 2", division: "D5 Poule A" },
+  { id: "veterans35", label: "Vétérans +35", division: "Vétérans D3 Poule C" },
+  { id: "veterans55", label: "Vétérans +55", division: "Critérium 55 ans Poule A" },
 ];
 
-const RESULTAT_TEAMS = {
-  championnat: [
-    { id: "u14", label: "U14", division: "D3 Poule C" },
-    { id: "u15F", label: "U15 F", division: "D1 Poule B" },
-    { id: "u16", label: "U16", division: "D4 Poule B" },
-    { id: "u18", label: "U18", division: "D2 Poule A" },
-    { id: "seniorsF", label: "Séniors F", division: "D1" },
-    { id: "seniors1", label: "Séniors 1", division: "D2 Poule B" },
-    { id: "seniors2", label: "Séniors 2", division: "D5 Poule A" },
-    { id: "veterans35", label: "Vétérans +35", division: "Vétérans D3 Poule C" },
-    { id: "veterans55", label: "Vétérans +55", division: "Critérium 55 ans Poule A" },
-  ],
-  coupe: [
-    { id: "u14", label: "U14", competition: "Coupe Essonne" },
-    { id: "u16", label: "U16", competition: "Coupe Essonne" },
-    { id: "seniors1", label: "Séniors 1", competition: "Coupe Essonne" },
-    { id: "seniors2", label: "Séniors 2", competition: "Coupe District" },
-    { id: "veterans55", label: "Vétérans +55", competition: "Coupe" },
-  ],
-};
+/* Onglets proposés pour chaque équipe */
+const RESULTAT_VIEWS = [
+  { id: "calendrier", label: "Résultats & calendrier" },
+  { id: "classement", label: "Classement" },
+  { id: "saison", label: "Saison" },
+];
 
-const RESULTAT_TEAM_OPTIONS = Object.fromEntries(
-  Object.values(RESULTAT_TEAMS).flat().map(team=>[team.id, team.label])
-);
- 
+function findResultatTeam(teamId){
+  const wanted = String(teamId || '').toLowerCase();
+  return RESULTAT_TEAMS.find(team => team.id.toLowerCase() === wanted) || null;
+}
+
 /* ---------- 2. Navigation principale (onglets + sous-onglets) ---------- */
-function routeFromPage(pageId, subId, compId, catId){
-  if(compId && catId) return `resultats/${compId}/${catId}`;
+function routeFromPage(pageId, subId){
   if(pageId === 'club'){
     const subPage = subId ? subId.replace(/^club-/, '') : 'histoire';
     if(subPage === 'organigramme') return 'club/direction';
@@ -81,8 +75,7 @@ function routeFromPage(pageId, subId, compId, catId){
     return `equipes/${category}`;
   }
   if(pageId === 'resultats'){
-    const competition = COMPETITIONS[0];
-    return `resultats/${competition.id}/${RESULTAT_TEAMS[competition.id][0].id}`;
+    return `resultats/${RESULTAT_TEAMS[0].id}`;
   }
   return pageId;
 }
@@ -151,17 +144,21 @@ function renderCurrentRoute(){
   }
 
   if(pageId === 'resultats'){
-    const competitionId = sectionId || COMPETITIONS[0].id;
-    const teamId = detailId || RESULTAT_TEAMS[competitionId]?.[0]?.id;
-    const competitionPanel = document.getElementById(`comp-${competitionId}`);
-    const categoryPanel = document.getElementById(`res-${competitionId}-${teamId}`);
-    if(!competitionPanel || !categoryPanel){
-      showPage('accueil');
-      return;
+    // Anciennes adresses (/resultats/championnat/u14, /resultats/coupe/u14) redirigées
+    let teamId = sectionId;
+    let viewId = detailId;
+    if(sectionId === 'championnat' || sectionId === 'coupe'){
+      teamId = detailId;
+      viewId = sectionId === 'coupe' ? 'saison' : 'calendrier';
+    }
+    const team = findResultatTeam(teamId) || RESULTAT_TEAMS[0];
+    const view = RESULTAT_VIEWS.find(item => item.id === viewId) || RESULTAT_VIEWS[0];
+    const canonical = `/resultats/${team.id}/${view.id}`;
+    if(window.location.pathname !== canonical){
+      window.history.replaceState(null, '', `${canonical}${window.location.search}${window.location.hash}`);
     }
     showPage('resultats');
-    showCompPanel(competitionId);
-    showCatPanel(competitionPanel, `res-${competitionId}-${teamId}`);
+    showResultatTeam(team.id, view.id);
     return;
   }
 
@@ -369,12 +366,10 @@ function buildEquipes(teamCategories){
     panel.className = 'subpanel';
     panel.id = 'eq-'+cat.id;
     const resultTeamId = cat.id === 'seniors' ? 'seniors1' : cat.id;
-    const resultCompetition = ['championnat', 'coupe'].find(compId =>
-      RESULTAT_TEAMS[compId].some(team => team.id === resultTeamId)
-    );
+    const hasResults = RESULTAT_TEAMS.some(team => team.id === resultTeamId);
     const championshipTeams = cat.id === 'seniors'
-      ? RESULTAT_TEAMS.championnat.filter(team => team.id === 'seniors1' || team.id === 'seniors2')
-      : RESULTAT_TEAMS.championnat.filter(team => team.id === cat.id);
+      ? RESULTAT_TEAMS.filter(team => team.id === 'seniors1' || team.id === 'seniors2')
+      : RESULTAT_TEAMS.filter(team => team.id === cat.id);
     const team = teamsByCategory.get(cat.id);
     const teamPhotos = team?.teamPhotos.length ? team.teamPhotos : (team?.teamPhoto ? [team.teamPhoto] : []);
     const coaches = team ? team.coaches.filter(coach => coach.name.trim()) : [];
@@ -431,13 +426,12 @@ function buildEquipes(teamCategories){
     panel.appendChild(teamCard);
     const teamActions = document.createElement('div');
     teamActions.className = 'team-actions';
-    if(resultCompetition){
+    if(hasResults){
       const resultsLink = document.createElement('a');
       resultsLink.className = 'btn btn-primary team-results-link';
       resultsLink.href = '#';
       resultsLink.dataset.page = 'resultats';
-      resultsLink.dataset.comp = resultCompetition;
-      resultsLink.dataset.cat = resultTeamId;
+      resultsLink.dataset.team = resultTeamId;
       resultsLink.textContent = 'Voir les résultats';
       teamActions.appendChild(resultsLink);
     }
@@ -1032,211 +1026,332 @@ function escapeHTML(value){
   })[character]);
 }
 
-function validateResultats(data){
-  if(!data || !Array.isArray(data.matches)){
-    throw new Error('Le fichier des résultats ne contient pas de liste de matchs valide.');
+/* ---------- 4. Résultats : données de la FFF (data/fff/resultats.json) ----------
+   Le fichier est produit par scripts/fff-sync.mjs (tâche planifiée sur un PC du club).
+   Pour chaque équipe : Résultats & calendrier, Classement, Saison. */
+const FFF_RESULT_LABELS = { V: 'Victoire', N: 'Nul', D: 'Défaite' };
+const FFF_DATE_FORMAT = new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+const FFF_FULL_DATE_FORMAT = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+function fffSafeUrl(value){
+  try{
+    const url = new URL(value);
+    return url.protocol === 'https:' ? url.href : '';
+  } catch{
+    return '';
   }
-  const allowedCompetitions = new Set(COMPETITIONS.map(competition => competition.id));
-  const allowedTeams = new Set(Object.keys(RESULTAT_TEAM_OPTIONS));
-  const links = data.links === undefined ? {} : data.links;
-  if(!links || typeof links !== 'object' || Array.isArray(links)){
-    throw new Error('Les liens des résultats sont invalides.');
+}
+
+function fffDate(value, format = FFF_DATE_FORMAT){
+  if(typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return '';
+  const date = new Date(`${value}T00:00:00Z`);
+  return Number.isNaN(date.getTime()) ? '' : format.format(date).replace(/\.(?=\s|$)/g, '');
+}
+
+function fffToday(){
+  const now = new Date();
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+}
+
+function fffInitials(name){
+  return String(name || '?').replace(/\b(FC|F\.C\.|AS|US|ES)\b/g, '').trim().split(/[\s-]+/)
+    .filter(Boolean).slice(0, 2).map(word => word[0]).join('').toUpperCase() || '?';
+}
+
+function fffLogo(side, size = ''){
+  const logo = fffSafeUrl(side?.logo);
+  const initials = escapeHTML(fffInitials(side?.name));
+  return `<span class="fff-logo${size ? ` fff-logo-${size}` : ''}" data-initials="${initials}">${logo
+    ? `<img src="${escapeHTML(logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">`
+    : initials}</span>`;
+}
+
+function fffMapsUrl(terrain){
+  const query = [terrain.name, terrain.address, `${terrain.zip || ''} ${terrain.city || ''}`.trim()].filter(Boolean).join(', ');
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+}
+
+/* Le score affiché au centre de la carte d'un match */
+function fffScore(match){
+  if(match.homeForfeit || match.awayForfeit){
+    const who = match.homeForfeit && match.awayForfeit ? 'Double forfait'
+      : `Forfait ${(match.homeForfeit ? match.home : match.away)?.us ? 'BQFC' : 'adverse'}`;
+    return `<span class="fff-score fff-score-text">${escapeHTML(who)}</span>`;
   }
-  for(const [competition, teams] of Object.entries(links)){
-    if(!allowedCompetitions.has(competition) || !teams || typeof teams !== 'object' || Array.isArray(teams)){
-      throw new Error('Les liens des résultats contiennent une compétition invalide.');
-    }
-    for(const [team, teamLinks] of Object.entries(teams)){
-      if(!allowedTeams.has(team) || !teamLinks || typeof teamLinks !== 'object' || Array.isArray(teamLinks)){
-        throw new Error('Les liens des résultats contiennent une équipe invalide.');
-      }
-      for(const field of ['ranking', 'calendar']){
-        const url = teamLinks[field] === undefined ? '' : teamLinks[field];
-        if(typeof url !== 'string'){
-          throw new Error(`Le lien ${field} de ${team} doit être une adresse web.`);
-        }
-        if(url){
-          let parsedUrl;
-          try{
-            parsedUrl = new URL(url);
-          } catch{
-            throw new Error(`Le lien ${field} de ${team} n'est pas une adresse web valide.`);
-          }
-          if(!['http:', 'https:'].includes(parsedUrl.protocol)){
-            throw new Error(`Le lien ${field} de ${team} doit commencer par http:// ou https://.`);
-          }
-        }
-      }
-    }
+  if(Number.isInteger(match.homeScore) && Number.isInteger(match.awayScore)){
+    const pens = Number.isInteger(match.homePens) && Number.isInteger(match.awayPens) && (match.homePens || match.awayPens)
+      ? `<small>tab ${match.homePens} - ${match.awayPens}</small>` : '';
+    return `<span class="fff-score">${match.homeScore}<i>-</i>${match.awayScore}${pens}</span>`;
   }
-  const matches = data.matches.map((match, index)=>{
-    const parsedDate = typeof match?.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(match.date)
-      ? new Date(`${match.date}T00:00:00Z`)
-      : null;
-    const validDate = !match?.date || (parsedDate && !Number.isNaN(parsedDate.getTime())
-      && parsedDate.toISOString().slice(0, 10) === match.date);
-    if(
-      !match || !allowedCompetitions.has(match.competition) || !allowedTeams.has(match.team) ||
-      typeof match.round !== 'string' || !match.round.trim() ||
-      !validDate || typeof match.opponent !== 'string' || !match.opponent.trim() ||
-      typeof match.home !== 'boolean' ||
-      !Number.isInteger(match.goalsFor) || match.goalsFor < 0 ||
-      !Number.isInteger(match.goalsAgainst) || match.goalsAgainst < 0
-    ){
-      throw new Error(`Le match numéro ${index + 1} contient des informations invalides.`);
+  if(match.postponed) return '<span class="fff-score fff-score-text">Reporté</span>';
+  if(match.date && match.date < fffToday()) return '<span class="fff-score fff-score-text">Score à venir</span>';
+  return `<span class="fff-score fff-score-time">${escapeHTML(match.time || 'vs')}</span>`;
+}
+
+function fffSide(side, position){
+  if(!side) return `<div class="fff-side fff-side-${position}"><span class="fff-side-name">Exempt</span></div>`;
+  return `<div class="fff-side fff-side-${position}${side.us ? ' is-us' : ''}">${fffLogo(side)}<span class="fff-side-name">${escapeHTML(side.name)}</span></div>`;
+}
+
+function fffMatchCard(match, {showPlace = false} = {}){
+  if(match.exempt){
+    return `<article class="fff-match fff-match-exempt" data-cp="${escapeHTML(match.competitionId)}">
+      <div class="fff-match-meta"><span>${escapeHTML(fffDate(match.date) || 'Date à définir')}</span><span>${escapeHTML(match.competition)} · ${escapeHTML(match.round)}</span></div>
+      <p class="fff-match-note">Exempt : pas de match cette journée.</p>
+    </article>`;
+  }
+  const date = match.date
+    ? `${fffDate(match.date)}${match.time ? ` · ${match.time}` : ''}`
+    : (match.initialDate ? `Reporté (prévu le ${fffDate(match.initialDate)})` : 'Date à définir');
+  const badge = match.result
+    ? `<span class="fff-badge fff-badge-${match.result}">${FFF_RESULT_LABELS[match.result]}</span>` : '';
+  const terrain = showPlace && match.terrain
+    ? `<a class="fff-place" href="${escapeHTML(fffMapsUrl(match.terrain))}" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        <span>${escapeHTML(match.terrain.name)}${match.terrain.city ? `, ${escapeHTML(match.terrain.city)}` : ''}${match.terrain.surface ? ` <em>(${escapeHTML(match.terrain.surface.toLowerCase())})</em>` : ''}</span>
+        <strong>Itinéraire ↗</strong>
+      </a>` : '';
+  return `<article class="fff-match${match.result ? ` fff-match-${match.result}` : ''}" data-cp="${escapeHTML(match.competitionId)}">
+    <div class="fff-match-meta"><span>${escapeHTML(date)}</span><span>${escapeHTML(match.competition)} · ${escapeHTML(match.round)}</span></div>
+    <div class="fff-match-teams">${fffSide(match.home, 'home')}${fffScore(match)}${fffSide(match.away, 'away')}</div>
+    ${badge || terrain ? `<div class="fff-match-foot">${badge}${terrain}</div>` : ''}
+  </article>`;
+}
+
+function fffTeamStats(matches){
+  const played = matches.filter(match => match.result);
+  const stats = {played: played.length, V: 0, N: 0, D: 0, goalsFor: 0, goalsAgainst: 0};
+  played.forEach(match=>{
+    stats[match.result]++;
+    if(Number.isInteger(match.homeScore) && Number.isInteger(match.awayScore)){
+      stats.goalsFor += match.home?.us ? match.homeScore : match.awayScore;
+      stats.goalsAgainst += match.home?.us ? match.awayScore : match.homeScore;
     }
-    return match;
   });
-  return {matches, links};
+  return stats;
+}
+
+function fffCalendarView(team){
+  const today = fffToday();
+  const matches = team.matches || [];
+  if(!matches.length){
+    return '<p class="fff-empty">Aucun match n’est encore programmé pour cette équipe.</p>';
+  }
+  const isUpcoming = match => !match.result && (!match.date || match.date >= today);
+  const upcoming = matches.filter(isUpcoming);
+  const past = matches.filter(match => !isUpcoming(match)).reverse();
+  const competitions = (team.competitions || []).filter(competition =>
+    matches.some(match => match.competitionId === competition.id)
+  );
+  const filters = competitions.length > 1
+    ? `<div class="fff-filters" role="group" aria-label="Filtrer par compétition">
+        <button type="button" class="active" data-cp="">Toutes</button>
+        ${competitions.map(competition => `<button type="button" data-cp="${escapeHTML(competition.id)}">${escapeHTML(competition.name)}</button>`).join('')}
+      </div>` : '';
+  return `${filters}
+    <div class="fff-columns">
+      <div class="fff-column">
+        <h4 class="fff-heading">Prochains matchs</h4>
+        ${upcoming.length ? upcoming.map(match => fffMatchCard(match, {showPlace: true})).join('') : '<p class="fff-empty">Pas de match à venir pour le moment.</p>'}
+      </div>
+      <div class="fff-column">
+        <h4 class="fff-heading">Derniers résultats</h4>
+        ${past.length ? past.map(match => fffMatchCard(match)).join('') : '<p class="fff-empty">Aucun match joué pour le moment.</p>'}
+      </div>
+    </div>`;
+}
+
+function fffStandingsView(team){
+  const standings = team.standings;
+  if(!standings?.rows?.length){
+    return `<p class="fff-empty">Pas de classement disponible pour cette équipe${(team.competitions || []).some(c => c.type === 'championnat') ? ' pour le moment' : ' (aucun championnat en cours)'}.</p>`;
+  }
+  const showForfeits = standings.rows.some(row => row.forfeits);
+  const showPenalties = standings.rows.some(row => row.penaltyPoints);
+  const caption = [standings.competition, standings.poule].filter(Boolean).join(' · ');
+  return `<div class="fff-table-wrap">
+    <table class="results fff-standings">
+      <caption>${escapeHTML(caption)}${standings.date ? ` <span>Classement au ${escapeHTML(fffDate(standings.date, FFF_FULL_DATE_FORMAT))}</span>` : ''}</caption>
+      <thead><tr>
+        <th scope="col" class="num">#</th><th scope="col">Équipe</th><th scope="col" class="num">Pts</th>
+        <th scope="col" class="num">J</th><th scope="col" class="num">G</th><th scope="col" class="num">N</th><th scope="col" class="num">P</th>
+        ${showForfeits ? '<th scope="col" class="num" title="Forfaits">F</th>' : ''}
+        <th scope="col" class="num fff-hide-sm">BP</th><th scope="col" class="num fff-hide-sm">BC</th><th scope="col" class="num">Diff</th>
+        ${showPenalties ? '<th scope="col" class="num" title="Points de pénalité">Pén.</th>' : ''}
+      </tr></thead>
+      <tbody>${standings.rows.map(row => `<tr class="${row.us ? 'is-us' : ''}">
+        <td class="num fff-rank">${escapeHTML(row.rank ?? '-')}</td>
+        <td><span class="fff-standings-team">${fffLogo(row, 'sm')}<span>${escapeHTML(row.name)}</span></span></td>
+        <td class="num fff-points">${row.points}</td>
+        <td class="num">${row.played}</td><td class="num">${row.won}</td><td class="num">${row.drawn}</td><td class="num">${row.lost}</td>
+        ${showForfeits ? `<td class="num">${row.forfeits}</td>` : ''}
+        <td class="num fff-hide-sm">${row.goalsFor}</td><td class="num fff-hide-sm">${row.goalsAgainst}</td>
+        <td class="num">${row.goalDiff > 0 ? '+' : ''}${row.goalDiff}</td>
+        ${showPenalties ? `<td class="num">${row.penaltyPoints ? `-${row.penaltyPoints}` : '0'}</td>` : ''}
+      </tr>`).join('')}</tbody>
+    </table>
+  </div>`;
+}
+
+function fffSeasonView(team){
+  const matches = team.matches || [];
+  const stats = fffTeamStats(matches);
+  const ourRow = team.standings?.rows?.find(row => row.us);
+  const today = fffToday();
+  const next = matches.find(match => !match.result && !match.exempt && match.date && match.date >= today);
+  const form = matches.filter(match => match.result).slice(-5);
+  const statTile = (value, label) => `<div class="stat"><div class="n">${escapeHTML(value)}</div><div class="l">${escapeHTML(label)}</div></div>`;
+  const tiles = [
+    ourRow ? statTile(`${ourRow.rank}${ourRow.rank === 1 ? 'er' : 'e'}`, `sur ${team.standings.rows.length} au classement`) : '',
+    ourRow ? statTile(ourRow.points, 'Points') : '',
+    statTile(stats.played, 'Matchs joués'),
+    statTile(stats.V, 'Victoires'),
+    statTile(stats.N, 'Nuls'),
+    statTile(stats.D, 'Défaites'),
+    statTile(stats.goalsFor, 'Buts marqués'),
+    statTile(stats.goalsAgainst, 'Buts encaissés'),
+  ].join('');
+
+  const cups = (team.competitions || []).filter(competition => competition.type === 'coupe');
+  const cupBlocks = cups.map(competition=>{
+    const cupMatches = matches.filter(match => match.competitionId === competition.id && !match.exempt);
+    const last = cupMatches.filter(match => match.result).at(-1);
+    const eliminated = competition.eliminated || last?.result === 'D';
+    const status = eliminated ? 'Éliminé' : (cupMatches.length ? 'Toujours en course' : 'En attente du tirage');
+    const rows = cupMatches.map(match=>{
+      const opponent = match.home?.us ? match.away : match.home;
+      const score = Number.isInteger(match.homeScore) && Number.isInteger(match.awayScore)
+        ? `${match.homeScore} - ${match.awayScore}${(match.homePens || match.awayPens) ? ` (tab ${match.homePens}-${match.awayPens})` : ''}`
+        : (match.homeForfeit || match.awayForfeit ? 'Forfait' : (match.date ? fffDate(match.date) : 'À venir'));
+      return `<li>
+        <span class="fff-cup-round">${escapeHTML(match.round)}</span>
+        <span class="fff-cup-opponent">${fffLogo(opponent, 'sm')}${escapeHTML(match.home?.us ? 'vs' : 'à')} ${escapeHTML(opponent?.name || '')}</span>
+        <span class="fff-cup-score">${escapeHTML(score)}</span>
+        ${match.result ? `<span class="fff-badge fff-badge-${match.result}">${match.result}</span>` : '<span></span>'}
+      </li>`;
+    }).join('');
+    return `<div class="fff-cup">
+      <div class="fff-cup-head"><h5>${escapeHTML(competition.name)}</h5><span class="fff-cup-status${eliminated ? ' is-out' : ''}">${status}</span></div>
+      ${rows ? `<ul>${rows}</ul>` : ''}
+    </div>`;
+  }).join('');
+
+  return `<div class="results-summary fff-summary">${tiles}</div>
+    <div class="fff-season-grid">
+      <div class="fff-column">
+        <h4 class="fff-heading">Forme du moment</h4>
+        ${form.length ? `<div class="fff-form">${form.map(match=>{
+          const opponent = match.home?.us ? match.away : match.home;
+          return `<span class="fff-badge fff-badge-${match.result}" title="${escapeHTML(`${fffDate(match.date)} – ${opponent?.name || ''}`)}">${match.result}</span>`;
+        }).join('')}</div><p class="fff-hint">Les 5 derniers matchs, du plus ancien au plus récent.</p>` : '<p class="fff-empty">Aucun match joué pour le moment.</p>'}
+        <h4 class="fff-heading">Prochain match</h4>
+        ${next ? fffMatchCard(next, {showPlace: true}) : '<p class="fff-empty">Pas de match programmé pour le moment.</p>'}
+      </div>
+      <div class="fff-column">
+        <h4 class="fff-heading">Parcours en coupe</h4>
+        ${cupBlocks || '<p class="fff-empty">Pas de coupe cette saison.</p>'}
+      </div>
+    </div>`;
+}
+
+function fffTeamPanel(teamConfig, team, data){
+  const competitions = (team?.competitions || []).map(competition =>
+    `<span class="results-division${competition.eliminated ? ' is-out' : ''}">${escapeHTML(competition.name)}${competition.type === 'championnat' && team.standings?.poule ? ` · ${escapeHTML(team.standings.poule)}` : ''}</span>`
+  ).join('');
+  const districtUrl = fffSafeUrl(team?.districtUrl);
+  const updated = data?.updatedAt ? new Date(data.updatedAt) : null;
+  const updatedText = updated && !Number.isNaN(updated.getTime())
+    ? `Données FFF mises à jour le ${updated.toLocaleDateString('fr-FR', {day: 'numeric', month: 'long'})} à ${updated.toLocaleTimeString('fr-FR', {hour: '2-digit', minute: '2-digit'})}.`
+    : '';
+  const tabs = RESULTAT_VIEWS.map(view =>
+    `<button type="button" data-view="${view.id}">${view.label}</button>`
+  ).join('');
+  const body = team
+    ? RESULTAT_VIEWS.map(view => `<div class="fff-view" data-view="${view.id}" hidden>${
+        view.id === 'calendrier' ? fffCalendarView(team) : view.id === 'classement' ? fffStandingsView(team) : fffSeasonView(team)
+      }</div>`).join('')
+    : '<p class="fff-empty">Les résultats de cette équipe ne sont pas encore disponibles.</p>';
+  return `<h3 class="results-title">${escapeHTML(teamConfig.label)}${competitions}</h3>
+    ${team ? `<div class="subtabs subtabs-nested fff-view-tabs">${tabs}</div>` : ''}
+    ${body}
+    <p class="form-note fff-source">${escapeHTML(updatedText)}${districtUrl ? ` <a href="${escapeHTML(districtUrl)}" target="_blank" rel="noopener noreferrer">Voir l’équipe sur le site de la FFF ↗</a>` : ''}</p>`;
+}
+
+function buildResultats(data){
+  const teamTabs = document.getElementById('resultats-comp-subtabs');
+  const panels = document.getElementById('resultats-comp-panels');
+  teamTabs.innerHTML = '';
+  panels.innerHTML = '';
+  RESULTAT_TEAMS.forEach(teamConfig=>{
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = teamConfig.label;
+    button.dataset.team = teamConfig.id;
+    button.addEventListener('click', ()=>navigateToRoute(`resultats/${teamConfig.id}`));
+    teamTabs.appendChild(button);
+
+    const panel = document.createElement('div');
+    panel.className = 'subpanel fff-team-panel';
+    panel.id = `res-${teamConfig.id}`;
+    panel.innerHTML = fffTeamPanel(teamConfig, data?.teams?.[teamConfig.id], data);
+    panel.querySelectorAll('.fff-view-tabs button').forEach(viewButton=>{
+      viewButton.addEventListener('click', ()=>navigateToRoute(`resultats/${teamConfig.id}/${viewButton.dataset.view}`));
+    });
+    // Filtre par compétition dans « Résultats & calendrier »
+    panel.querySelectorAll('.fff-filters button').forEach(filterButton=>{
+      filterButton.addEventListener('click', ()=>{
+        const view = filterButton.closest('.fff-view');
+        view.querySelectorAll('.fff-filters button').forEach(b => b.classList.toggle('active', b === filterButton));
+        view.querySelectorAll('.fff-match').forEach(card=>{
+          card.hidden = Boolean(filterButton.dataset.cp) && card.dataset.cp !== filterButton.dataset.cp;
+        });
+      });
+    });
+    panels.appendChild(panel);
+  });
+  // Logo introuvable : on affiche les initiales du club à la place
+  panels.addEventListener('error', event=>{
+    const image = event.target;
+    if(image.tagName !== 'IMG' || !image.closest('.fff-logo')) return;
+    const holder = image.parentElement;
+    holder.textContent = holder.dataset.initials || '?';
+  }, true);
+}
+
+/* Affiche une équipe et l'un de ses onglets */
+function showResultatTeam(teamId, viewId){
+  document.querySelectorAll('#resultats-comp-subtabs button').forEach(button=>{
+    button.classList.toggle('active', button.dataset.team === teamId);
+  });
+  document.querySelectorAll('#resultats-comp-panels > .fff-team-panel').forEach(panel=>{
+    const active = panel.id === `res-${teamId}`;
+    panel.classList.toggle('active', active);
+    if(!active) return;
+    panel.querySelectorAll('.fff-view-tabs button').forEach(button=>{
+      button.classList.toggle('active', button.dataset.view === viewId);
+    });
+    panel.querySelectorAll('.fff-view').forEach(view=>{
+      view.hidden = view.dataset.view !== viewId;
+    });
+  });
 }
 
 async function loadResultats(){
   const status = document.getElementById('resultats-load-status');
   try{
-    const response = await fetch('/data/resultats.json');
+    const response = await fetch('/data/fff/resultats.json', {cache: 'no-cache'});
     if(!response.ok) throw new Error(`Chargement des résultats impossible (${response.status}).`);
-    const data = validateResultats(await response.json());
-    buildResultats(data.matches, data.links);
+    const data = await response.json();
+    if(!data || typeof data.teams !== 'object') throw new Error('Fichier des résultats invalide.');
+    buildResultats(data);
     status.hidden = true;
-    if(getCurrentRoute()[0] === 'resultats') renderCurrentRoute();
   } catch(error){
     console.error('Unable to load results:', error);
-    status.textContent = 'Les résultats ne sont pas accessibles actuellement. Veuillez réessayer plus tard.';
+    buildResultats(null);
+    status.innerHTML = 'Les résultats ne sont pas accessibles actuellement. Retrouvez-les sur <a href="https://epreuves.fff.fr/competition/club/581835-boussy-quincy-football-club" target="_blank" rel="noopener noreferrer">le site de la FFF ↗</a>.';
     status.setAttribute('role', 'alert');
   }
-}
-
-/* ---------- 4. Génération dynamique : Résultats (Championnat / Coupe > catégories) ---------- */
-function buildResultats(allMatches, allLinks){
-  const compSubtabs = document.getElementById('resultats-comp-subtabs');
-  const compPanels  = document.getElementById('resultats-comp-panels');
- 
-  COMPETITIONS.forEach((comp, ci)=>{
-    // --- bouton de 1er niveau : Championnat / Coupe ---
-    const compBtn = document.createElement('button');
-    compBtn.textContent = comp.label;
-    compBtn.dataset.target = 'comp-'+comp.id;
-    if(ci===0) compBtn.classList.add('active');
-    compBtn.addEventListener('click', ()=>{
-      navigateToRoute(`resultats/${comp.id}/${RESULTAT_TEAMS[comp.id][0].id}`);
-    });
-    compSubtabs.appendChild(compBtn);
- 
-    // --- panneau de 1er niveau, qui contiendra son propre sous-menu de catégories ---
-    const compPanel = document.createElement('div');
-    compPanel.className = 'subpanel comp-panel' + (ci===0 ? ' active' : '');
-    compPanel.id = 'comp-'+comp.id;
- 
-    const catSubtabs = document.createElement('div');
-    catSubtabs.className = 'subtabs subtabs-nested';
- 
-    const catPanelsWrap = document.createElement('div');
- 
-    const configuredTeams = RESULTAT_TEAMS[comp.id];
-    const additionalTeamIds = [...new Set(
-      allMatches.filter(match => match.competition === comp.id).map(match => match.team)
-    )].filter(teamId => !configuredTeams.some(team => team.id === teamId));
-    const resultTeams = [
-      ...configuredTeams,
-      ...additionalTeamIds.map(teamId =>
-        Object.values(RESULTAT_TEAMS).flat().find(team => team.id === teamId)
-      ).filter(Boolean),
-    ];
-    resultTeams.forEach((cat, i)=>{
-      const targetId = `res-${comp.id}-${cat.id}`;
- 
-      // --- bouton de 2e niveau : la catégorie (Baby Foot, U6-U7, ...) ---
-      const catBtn = document.createElement('button');
-      catBtn.textContent = cat.label;
-      catBtn.dataset.target = targetId;
-      if(i===0) catBtn.classList.add('active');
-      catBtn.addEventListener('click', ()=>navigateToRoute(`resultats/${comp.id}/${cat.id}`));
-      catSubtabs.appendChild(catBtn);
- 
-      // --- contenu des résultats pour cette catégorie, dans cette compétition ---
-      const matches = allMatches.filter(match => match.competition === comp.id && match.team === cat.id);
-      let v=0,n=0,d=0;
-      const rows = matches.map(m=>{
-        let cls='res-n', label='-';
-        if(m.goalsFor>m.goalsAgainst){ cls='res-v'; label='V'; v++; }
-        else if(m.goalsFor<m.goalsAgainst){ cls='res-l'; label='D'; d++; }
-        else if(comp.id === 'championnat') { cls='res-d'; label='N'; n++; }
-        else { label='-'; }
-        return `<tr>
-          <td>${escapeHTML(m.round)}</td><td>${m.date ? escapeHTML(m.date.split('-').reverse().join('/')) : '-'}</td>
-          <td>${m.home ? 'Boussy-Quincy FC' : escapeHTML(m.opponent)}</td>
-          <td class="score">${m.home ? m.goalsFor : m.goalsAgainst} - ${m.home ? m.goalsAgainst : m.goalsFor}</td>
-          <td>${m.home ? escapeHTML(m.opponent) : 'Boussy-Quincy FC'}</td>
-          <td class="${cls}">${label}</td>
-        </tr>`;
-      }).join('');
- 
-      const catPanel = document.createElement('div');
-      catPanel.className = 'subpanel cat-panel' + (i===0 ? ' active' : '');
-      catPanel.id = targetId;
-      const mention = comp.id === 'championnat' ? cat.division : cat.competition;
-      const competitionMention = mention
-        ? `<span class="results-division">${mention}</span>`
-        : '';
-      const teamLinks = allLinks[comp.id]?.[cat.id] || {};
-      const externalLinks = [
-        {label: 'classement', url: teamLinks.ranking},
-        {label: 'calendrier', url: teamLinks.calendar},
-      ].filter(link => link.url);
-      const districtLink = externalLinks.length
-        ? `<p class="district-results-link">Plus de détails sur le ${externalLinks.map(link => `<a href="${escapeHTML(link.url)}" target="_blank" rel="noopener noreferrer">${link.label}</a>`).join(' et ')} de l'équipe sur le site du District de l’Essonne ↗</p>`
-        : '';
-      const summaryClass = comp.id === 'coupe' ? 'results-summary results-summary-cup' : 'results-summary';
-      catPanel.innerHTML = `
-        <h3 class="results-title">${cat.label} - ${comp.label}${competitionMention}</h3>
-        <div class="${summaryClass}">
-          <div class="stat"><div class="n">${v}</div><div class="l">Victoires</div></div>
-          ${comp.id === 'championnat' ? `<div class="stat"><div class="n">${n}</div><div class="l">Nuls</div></div>` : ''}
-          <div class="stat"><div class="n">${d}</div><div class="l">Défaites</div></div>
-          <div class="stat"><div class="n">${matches.length}</div><div class="l">Matchs joués</div></div>
-        </div>
-        <div style="overflow-x:auto;">
-          <table class="results">
-            <thead><tr><th>${comp.id==='coupe' ? 'Tour' : 'Journée'}</th><th>Date</th><th>Domicile</th><th>Score</th><th>Extérieur</th><th>Résultat</th></tr></thead>
-            <tbody>${rows}</tbody>
-          </table>
-        </div>
-        <p class="form-note">Les résultats sont mis à jour par le club au fil de la saison.</p>
-        ${districtLink}`;
-      catPanelsWrap.appendChild(catPanel);
-    });
- 
-    compPanel.appendChild(catSubtabs);
-    compPanel.appendChild(catPanelsWrap);
-    compPanels.appendChild(compPanel);
-  });
-}
- 
-/* Bascule le niveau 1 (Championnat / Coupe) */
-function showCompPanel(compId){
-  const wrap = document.getElementById('resultats-comp-panels');
-  wrap.querySelectorAll(':scope > .comp-panel').forEach(p=>p.classList.remove('active'));
-  const target = document.getElementById('comp-'+compId);
-  if(target) target.classList.add('active');
-  document.getElementById('resultats-comp-subtabs').querySelectorAll('button').forEach(b=>{
-    b.classList.toggle('active', b.dataset.target === 'comp-'+compId);
-  });
-}
- 
-/* Bascule le niveau 2 (la catégorie), à l'intérieur d'un panneau de compétition donné */
-function showCatPanel(compPanelEl, targetId){
-  compPanelEl.querySelectorAll(':scope > div > .cat-panel').forEach(p=>p.classList.remove('active'));
-  const target = compPanelEl.querySelector('#'+targetId);
-  if(target) target.classList.add('active');
-  compPanelEl.querySelectorAll(':scope > .subtabs-nested button').forEach(b=>{
-    b.classList.toggle('active', b.dataset.target === targetId);
-  });
-}
- 
-/* Permet à n'importe quel lien du site (bouton "Voir les résultats", menu...)
-   d'ouvrir directement une catégorie précise, dans une compétition précise. */
-function goToResultat(compId, catId){
-  navigateToRoute(`resultats/${compId}/${catId}`);
+  if(getCurrentRoute()[0] === 'resultats') renderCurrentRoute();
 }
 
 /* ---------- 5quater. Adhésion : sous-sous-onglets + envoi du formulaire de préinscription ---------- */
@@ -1469,16 +1584,15 @@ function buildDropdowns(){
     eqDrop.insertAdjacentHTML('afterbegin', '<li><a href="#" data-page="equipes" data-sub="eq-convocations">Convocations</a></li>');
   }
  
-  // Le menu "Résultats" ouvre la première équipe disponible de chaque compétition.
+  // Le menu "Résultats" liste les équipes suivies.
   if(resDrop){
-    COMPETITIONS.forEach(comp=>{
-      const firstTeam = RESULTAT_TEAMS[comp.id][0];
-      resDrop.insertAdjacentHTML('beforeend', `<li><a href="#" data-page="resultats" data-comp="${comp.id}" data-cat="${firstTeam.id}">${comp.label}</a></li>`);
+    RESULTAT_TEAMS.forEach(team=>{
+      resDrop.insertAdjacentHTML('beforeend', `<li><a href="#" data-page="resultats" data-team="${team.id}">${team.label}</a></li>`);
     });
   }
 }
  
-/* ---------- 5. Écouteurs génériques (data-page / data-sub / data-comp+data-cat) ---------- */
+/* ---------- 5. Écouteurs génériques (data-page / data-sub / data-team) ---------- */
 function bindNavLinks(){
   document.querySelectorAll('a[data-page], button[data-page]').forEach(el=>{
     if(el.dataset.navigationBound) return;
@@ -1492,8 +1606,8 @@ function bindNavLinks(){
       ) return;
 
       e.preventDefault();
-      if(el.dataset.comp && el.dataset.cat){
-        navigateToRoute(`resultats/${el.dataset.comp}/${el.dataset.cat}`);
+      if(el.dataset.page === 'resultats' && el.dataset.team){
+        navigateToRoute(`resultats/${el.dataset.team}`);
         document.getElementById('mainNav').classList.remove('open');
         document.querySelectorAll('.main-nav li.open').forEach(li=>li.classList.remove('open'));
       } else {

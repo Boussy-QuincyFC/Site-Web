@@ -367,10 +367,10 @@ collections:
   # ===================== RÉSULTATS =====================
   - name: "resultats"
     label: "Résultats"
-    description: "Les résultats des matchs, et les liens vers les classements et calendriers officiels."
+    description: "Les matchs, classements et calendriers sont importés automatiquement depuis la FFF (toutes les 3 heures). Ici, seul l'en-tête de la page se modifie."
     files:
       - name: "resultats"
-        label: "Résultats des matchs"
+        label: "En-tête de la page Résultats"
         file: "data/resultats.json"
         format: "json"
         fields:
@@ -378,18 +378,9 @@ collections:
             name: "page"
             widget: "object"
             required: false
-            collapsed: true
             fields:
               - { label: "Sur-titre", name: "kicker", widget: "string", required: false, hint: "Laisser vide pour garder : « Résultats »." }
               - { label: "Titre", name: "title", widget: "string", required: false, hint: "Laisser vide pour garder le titre actuel. Entourez d'astérisques le texte à mettre en couleur." }
-          - label: "Matchs"
-            name: "matches"
-            widget: "resultsByCategory"
-            hint: "Sélectionnez d'abord la compétition et l'équipe. Un résultat de coupe est soit gagné, soit perdu."
-          - label: "Liens du classement et du calendrier"
-            name: "links"
-            widget: "resultsLinksByCategory"
-            hint: "En bas de la saisie des matchs, choisissez une compétition et une équipe pour modifier ou effacer ses liens externes."
 
   # ===================== BOUTIQUE =====================
   - name: "boutique"

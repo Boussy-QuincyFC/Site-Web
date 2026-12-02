@@ -1,5 +1,7 @@
 netlify/
 google-apps-script/
+scripts/
+worker.js
 wrangler.jsonc
 .git*
 node_modules/

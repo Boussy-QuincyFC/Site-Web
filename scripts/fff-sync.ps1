@@ -25,7 +25,7 @@ node scripts/fff-sync.mjs 2>&1 | ForEach-Object { Write-Log "fff: $_" }
 if($LASTEXITCODE -ne 0){ Write-Log 'Échec de la récupération FFF : rien n''est envoyé.'; exit 1 }
 
 # 3. Envoyer sur GitHub seulement si les données ont changé
-git add data/fff 2>&1 | Out-Null
+git add data/fff/resultats.json 2>&1 | Out-Null
 git diff --cached --quiet
 if($LASTEXITCODE -eq 0){
   Write-Log 'Aucun changement dans les données de la FFF.'
