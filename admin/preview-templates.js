@@ -12,31 +12,14 @@
 
   // Écran du CMS (nom du fichier dans config.yml) → fichier de données et page à afficher
   const PREVIEWS = {
-    // Accueil, Actualités
-    'accueil':              {data: 'pages/accueil',              page: '/'},
-    'actualites':           {data: 'pages/actualites',           page: '/actualites'},
-    // Le Club
-    'club-entete':          {data: 'pages/club',                 page: '/club/histoire'},
-    'histoire':             {data: 'pages/histoire',             page: '/club/histoire'},
-    'direction':            {data: 'organigramme',               page: '/club/direction'},
-    'planning':             {data: 'pages/planning',             page: '/club/planning'},
-    'agenda':               {data: 'pages/agenda',               page: '/club/agenda'},
-    'adhesion':             {data: 'adhesion',                   page: '/club/adhesion'},
-    'merci-preinscription': {data: 'pages/merci-preinscription', page: '/merci-preinscription.html'},
-    'terrains':             {data: 'pages/terrains',             page: '/club/terrains'},
-    'buvette':              {data: 'buvette',                    page: '/club/buvette'},
-    'partenaires':          {data: 'pages/partenaires',          page: '/club/partenaires'},
-    'documents':            {data: 'documents',                  page: '/club/documents'},
-    // Les Équipes, Résultats, Boutique
-    'convocations':         {data: 'convocations',               page: '/equipes/convocations'},
-    'equipes':              {data: 'equipes',                    page: '/equipes/u6u7'},
-    'resultats':            {data: 'resultats',                  page: '/resultats/championnat/seniors1'},
-    'boutique':             {data: 'pages/boutique',             page: '/boutique'},
-    // Contact
-    'contacts':             {data: 'contacts',                   page: '/contact'},
-    'merci-contact':        {data: 'pages/merci-contact',        page: '/merci-contact.html'},
-    // En-tête et pied de page
-    'site':                 {data: 'pages/site',                 page: '/'},
+    buvette:      {data: 'buvette',      page: '/club/buvette'},
+    convocations: {data: 'convocations', page: '/equipes/convocations'},
+    resultats:    {data: 'resultats',    page: '/resultats/championnat/seniors1'},
+    statut:       {data: 'adhesion',     page: '/club/adhesion'},
+    membres:      {data: 'organigramme', page: '/club/direction'},
+    equipes:      {data: 'equipes',      page: '/equipes/u6u7'},
+    contacts:     {data: 'contacts',     page: '/contact'},
+    documents:    {data: 'documents',    page: '/club/documents'},
   };
 
   const RELOAD_DELAY = 600; // ms d'attente après la dernière frappe avant de rafraîchir l'aperçu
