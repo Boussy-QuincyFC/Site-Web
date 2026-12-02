@@ -92,7 +92,24 @@
   expandCmsLists();
 
   function createEmptyTeam(){
-    return {opponent: '', date: '', location: '', meetingTime: '', matchTime: '', players: []};
+    return {opponent: '', opponentLogo: '', date: '', location: '', meetingTime: '', matchTime: '', players: []};
+  }
+
+  /* Annuaire des clubs (nom + logo), mis à jour automatiquement avec les données de la FFF */
+  let CLUBS = [];
+  const clubsReady = fetch('/data/fff/clubs.json', {cache: 'no-cache'})
+    .then(response => response.ok ? response.json() : {clubs: []})
+    .then(data => {
+      CLUBS = Array.isArray(data?.clubs) ? data.clubs.filter(club => club && club.name) : [];
+    })
+    .catch(() => { CLUBS = []; });
+
+  const normalizeClubName = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+  function findClub(name){
+    const wanted = normalizeClubName(name);
+    return wanted ? CLUBS.find(club => normalizeClubName(club.name) === wanted) || null : null;
   }
 
   function updateCategory(value, categoryId, teams, onChange){
@@ -118,9 +135,28 @@
       updateCategory(this.props.value, this.state.categoryId, teams, this.props.onChange);
     },
 
+    componentDidMount(){
+      clubsReady.then(() => { if(!this.unmounted) this.forceUpdate(); });
+    },
+
+    componentWillUnmount(){
+      this.unmounted = true;
+    },
+
     changeTeamField(teamIndex, field, value){
       const teams = this.getTeams().map(team => ({...team}));
       teams[teamIndex] = {...(teams[teamIndex] || createEmptyTeam()), [field]: value};
+      this.updateTeams(teams);
+    },
+
+    changeOpponent(teamIndex, value){
+      const club = findClub(value);
+      const teams = this.getTeams().map(team => ({...team}));
+      teams[teamIndex] = {
+        ...(teams[teamIndex] || createEmptyTeam()),
+        opponent: club ? club.name : value,
+        opponentLogo: club?.logo || '',
+      };
       this.updateTeams(teams);
     },
 
@@ -174,7 +210,37 @@
         }),
       ]);
 
+      const opponentField = teamIndex => {
+        const name = teams[teamIndex]?.opponent || '';
+        const logo = teams[teamIndex]?.opponentLogo || '';
+        const status = !name ? 'Tapez les premières lettres puis choisissez le club dans la liste.'
+          : (logo ? 'Club reconnu : son logo sera affiché sur le site.'
+            : 'Club absent de la liste : le nom sera affiché sans logo.');
+        return h('div', {key: 'opponent', className: 'convocation-cms-field convocation-cms-opponent'}, [
+          h('label', {key: 'label', htmlFor: `opponent-${teamIndex}`}, 'Adversaire'),
+          h('div', {key: 'row', className: 'convocation-cms-opponent-row'}, [
+            h('span', {key: 'logo', className: 'convocation-cms-logo'}, logo
+              ? h('img', {src: logo, alt: '', referrerPolicy: 'no-referrer'})
+              : '?'),
+            h('input', {
+              key: 'input',
+              id: `opponent-${teamIndex}`,
+              type: 'text',
+              list: 'bqfc-clubs-list',
+              autoComplete: 'off',
+              placeholder: CLUBS.length ? `Rechercher parmi ${CLUBS.length} clubs…` : 'Nom du club',
+              value: name,
+              onChange: event => this.changeOpponent(teamIndex, event.target.value),
+            }),
+          ]),
+          h('small', {key: 'status'}, status),
+        ]);
+      };
+
       return h('div', {className: 'convocation-cms-editor'}, [
+        h('datalist', {key: 'clubs', id: 'bqfc-clubs-list'}, CLUBS.map(club =>
+          h('option', {key: club.id || club.name, value: club.name})
+        )),
         h('label', {key: 'category-label', className: 'convocation-cms-selector'}, [
           h('span', {key: 'label'}, '1. Choisissez une catégorie'),
           h('select', {
@@ -196,7 +262,7 @@
           className: 'convocation-cms-team',
         }, [
           h('legend', {key: 'legend'}, `Équipe ${teamIndex + 1}`),
-          field(teamIndex, 'opponent', 'Adversaire'),
+          opponentField(teamIndex),
           field(teamIndex, 'date', 'Date du match'),
           field(teamIndex, 'location', 'Lieu'),
           field(teamIndex, 'meetingTime', 'Heure du rendez-vous'),

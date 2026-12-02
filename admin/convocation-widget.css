@@ -349,3 +349,39 @@ body:has(#nc-root) button:focus-visible {
   outline: 3px solid #bca063;
   outline-offset: 2px;
 }
+
+/* Choix de l'adversaire dans l'annuaire des clubs */
+.convocation-cms-opponent-row {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.convocation-cms-logo {
+  flex: 0 0 2.6rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #d8cfbc;
+  border-radius: 50%;
+  background: #fff;
+  color: #bca063;
+  font-weight: 700;
+}
+
+.convocation-cms-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 3px;
+  box-sizing: border-box;
+}
+
+.convocation-cms-opponent small {
+  color: #6a604d;
+  font-size: .8rem;
+  font-weight: 400;
+}

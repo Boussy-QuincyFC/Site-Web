@@ -244,6 +244,19 @@ if(!equipes){
 
 const output = { season, clubId, teams: {} };
 
+// Annuaire des clubs rencontrés (nom + logo), proposé dans le CMS pour les convocations
+const clubDirectory = new Map();
+function noteClubs(list){
+  for(const raw of list || []){
+    for(const side of [raw.home, raw.away]){
+      const id = side?.club?.cl_no;
+      if(!id || id === clubId || clubDirectory.has(id)) continue;
+      const name = titleCase(side.short_name || side.short_name_federation || '');
+      if(name) clubDirectory.set(id, { id, name, logo: side.club.logo || '' });
+    }
+  }
+}
+
 for(const team of config.teams){
   hideTeamNumbers = team.hideTeamNumbers === true;
   const fffTeam = equipes.find(t => t.category_code === team.category && t.number === team.number);
@@ -253,6 +266,7 @@ for(const team of config.teams){
 
   const matches = new Map();
   const addMatches = list => {
+    noteClubs(list);
     for(const raw of list || []){
       const match = normalizeMatch(raw, clubId, team.number);
       if(match) matches.set(match.id, match);
@@ -364,6 +378,30 @@ if(JSON.stringify(previousData) !== JSON.stringify(output)){
   console.log(`Données mises à jour dans ${OUT_FILE}.`);
 } else {
   console.log('Aucun changement depuis la dernière synchronisation.');
+}
+
+// Les équipes non affichées sur la page Résultats (ex. U13) servent à compléter l'annuaire :
+// ce sont souvent les adversaires des convocations de l'école de foot.
+for(const fffTeam of equipes){
+  if(config.teams.some(team => team.category === fffTeam.category_code && team.number === fffTeam.number)) continue;
+  for(const e of fffTeam.engagements || []){
+    const cp = e.competition?.cp_no, phase = e.phase?.number, poule = e.poule?.stage_number;
+    if(!cp || !phase || !poule) continue;
+    noteClubs(await attempt(`Annuaire (${e.competition.name})`, `compets/${cp}/phases/${phase}/poules/${poule}/matchs`));
+  }
+}
+
+// Annuaire des clubs : on complète l'ancien (un club déjà connu n'est jamais retiré)
+const CLUBS_FILE = 'data/fff/clubs.json';
+let previousClubs = [];
+try { previousClubs = JSON.parse(await readFile(CLUBS_FILE, 'utf8')).clubs || []; } catch {}
+for(const club of previousClubs){
+  if(club?.id && !clubDirectory.has(club.id)) clubDirectory.set(club.id, club);
+}
+const clubs = [...clubDirectory.values()].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+if(JSON.stringify(clubs) !== JSON.stringify(previousClubs)){
+  await writeFile(CLUBS_FILE, JSON.stringify({ clubs }, null, 2) + '\n', 'utf8');
+  console.log(`Annuaire des clubs mis à jour : ${clubs.length} clubs.`);
 }
 
 console.log(`${calls} appels à l'API de la FFF.`);

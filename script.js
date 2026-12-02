@@ -516,47 +516,46 @@ function renderConvocations(data){
 
     for(let teamIndex = 0; teamIndex < Math.max(category.teams, teams.length); teamIndex++){
       const team = teams[teamIndex] && typeof teams[teamIndex] === 'object' ? teams[teamIndex] : {};
+      const text = value => typeof value === 'string' ? value.trim() : '';
+      const opponent = text(team.opponent);
+      const location = text(team.location);
+      const players = Array.isArray(team.players) ? team.players.map(text).filter(Boolean) : [];
+      const us = {name: 'Boussy-Quincy FC', logo: '/images/logo.png', us: true};
+      const them = {name: opponent || 'Adversaire à venir', logo: text(team.opponentLogo)};
+
       const card = document.createElement('article');
-      card.className = 'convocation-card';
-
-      const heading = document.createElement('h4');
-      heading.textContent = `Équipe ${teamIndex + 1}`;
-      card.appendChild(heading);
-
-      const matchDetails = document.createElement('dl');
-      matchDetails.className = 'convocation-match';
-      [
-        ['Adversaire', team.opponent],
-        ['Date', team.date],
-        ['Lieu', team.location],
-        ['Heure du rendez-vous', team.meetingTime],
-        ['Heure du match', team.matchTime],
-      ].forEach(([label, value])=>{
-        const detail = document.createElement('div');
-        const term = document.createElement('dt');
-        term.textContent = label;
-        const description = document.createElement('dd');
-        description.textContent = value || 'À renseigner';
-        detail.append(term, description);
-        matchDetails.appendChild(detail);
+      card.className = 'fff-match convocation-match-card';
+      card.innerHTML = `
+        <div class="fff-match-meta">
+          <span>${escapeHTML(text(team.date) || 'Date à venir')}</span>
+          <span>${escapeHTML(category.label)} · Équipe ${teamIndex + 1}</span>
+        </div>
+        <div class="fff-match-teams">
+          ${fffSide(us, 'home')}
+          <span class="fff-score fff-score-time">${escapeHTML(text(team.matchTime) || '–')}</span>
+          ${fffSide(them, 'away')}
+        </div>
+        <div class="fff-match-foot">
+          <span class="convocation-meeting"><strong>Rendez-vous</strong> ${escapeHTML(text(team.meetingTime) || 'à venir')}</span>
+          ${location
+            ? `<a class="fff-place" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                <span>${escapeHTML(location)}</span><strong>Itinéraire ↗</strong>
+              </a>`
+            : '<span class="fff-place"><span>Lieu à venir</span></span>'}
+        </div>
+        <div class="convocation-squad">
+          <h5>Joueurs convoqués${players.length ? ` <span>(${players.length})</span>` : ''}</h5>
+          ${players.length
+            ? `<ul>${players.map(player => `<li>${escapeHTML(player)}</li>`).join('')}</ul>`
+            : '<p class="fff-empty">La liste sera publiée prochainement.</p>'}
+        </div>`;
+      card.querySelectorAll('.fff-logo img').forEach(image=>{
+        image.addEventListener('error', ()=>{
+          const holder = image.parentElement;
+          holder.textContent = holder.dataset.initials || '?';
+        }, {once: true});
       });
-      card.appendChild(matchDetails);
-
-      const playersSection = document.createElement('div');
-      playersSection.className = 'convocation-players';
-      const playersHeading = document.createElement('h5');
-      playersHeading.textContent = 'Convocation';
-      const playersList = document.createElement('ul');
-      const players = Array.isArray(team.players)
-        ? team.players.filter(player => typeof player === 'string' && player.trim())
-        : [];
-      (players.length ? players : ['Noms à renseigner']).forEach(player=>{
-        const item = document.createElement('li');
-        item.textContent = player;
-        playersList.appendChild(item);
-      });
-      playersSection.append(playersHeading, playersList);
-      card.appendChild(playersSection);
       categoryPanel.appendChild(card);
     }
   });
@@ -1034,6 +1033,7 @@ const FFF_DATE_FORMAT = new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day
 const FFF_FULL_DATE_FORMAT = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 function fffSafeUrl(value){
+  if(typeof value === 'string' && /^\/[^/\\]/.test(value)) return value; // image du site (ex. /images/logo.png)
   try{
     const url = new URL(value);
     return url.protocol === 'https:' ? url.href : '';
