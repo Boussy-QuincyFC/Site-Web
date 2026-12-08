@@ -382,7 +382,8 @@ function buildEquipes(teamCategories){
       : RESULTAT_TEAMS.filter(team => team.id === cat.id);
     const team = teamsByCategory.get(cat.id);
     const teamPhotos = team?.teamPhotos.length ? team.teamPhotos : (team?.teamPhoto ? [team.teamPhoto] : []);
-    const coaches = team ? team.coaches.filter(coach => coach.name.trim()) : [];
+    // Un coach sans nom est gardé s'il a un texte sous sa photo (ex. « Coach U11 » en attendant le nom)
+    const coaches = team ? team.coaches.filter(coach => coach.name.trim() || coach.caption) : [];
     const teamCard = document.createElement('div');
     teamCard.className = `team-card${['u6u7', 'u8', 'u9'].includes(cat.id) ? ' team-card-foundation' : ''}`;
 

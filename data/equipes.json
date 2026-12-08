@@ -134,7 +134,16 @@
     },
     {
       "id": "u10",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe U10"
+        },
+        {
+          "photo": "",
+          "caption": "Équipe U10"
+        }
+      ],
       "years": "2017",
       "teamCount": 2,
       "schedule": "Lundi 17h30-19h, Mercredi 16h-17h30 et Jeudi 17h30-19h",
@@ -142,18 +151,29 @@
         {
           "name": "Ismaël",
           "photo": "/images/uploads/coach_u10.jpeg",
+          "caption": "Coach U10",
           "phone": ""
         },
         {
           "name": "Ethan",
           "photo": "",
+          "caption": "Coach U10",
           "phone": ""
         }
       ]
     },
     {
       "id": "u11",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe U11"
+        },
+        {
+          "photo": "",
+          "caption": "Équipe U11"
+        }
+      ],
       "years": "2016",
       "teamCount": 2,
       "schedule": "Lundi 17h30-19h, Mercredi 16h-17h30 et Jeudi 17h30-19h",
@@ -161,13 +181,29 @@
         {
           "name": "Ali",
           "photo": "/images/uploads/coach_u11.jpeg",
+          "caption": "Coach U11",
+          "phone": ""
+        },
+        {
+          "name": "",
+          "photo": "",
+          "caption": "Coach U11",
           "phone": ""
         }
       ]
     },
     {
       "id": "u12",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe U12"
+        },
+        {
+          "photo": "",
+          "caption": "Équipe U12"
+        }
+      ],
       "years": "2015",
       "teamCount": 2,
       "schedule": "Mardi 18h-19h15, Mercredi 17h30-19h et Vendredi 18h-19h15",
@@ -175,18 +211,25 @@
         {
           "name": "Willy",
           "photo": "",
+          "caption": "Coach U12",
           "phone": ""
         },
         {
           "name": "Lahcen",
           "photo": "",
+          "caption": "Coach U12",
           "phone": ""
         }
       ]
     },
     {
       "id": "u13F",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe U13 F"
+        }
+      ],
       "years": "2014",
       "teamCount": 1,
       "schedule": "Mercredi 17h30-19h et Jeudi 17h30-19h",
@@ -194,13 +237,23 @@
         {
           "name": "Nina",
           "photo": "/images/uploads/coach_u13f.jpeg",
+          "caption": "Coach U13 F",
           "phone": ""
         }
       ]
     },
     {
       "id": "u13",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe U13"
+        },
+        {
+          "photo": "",
+          "caption": "Équipe U13"
+        }
+      ],
       "years": "2014",
       "teamCount": 2,
       "schedule": "Mardi 18h-19h15, Mercredi 17h30-19h et Vendredi 18h-19h15",
@@ -208,18 +261,25 @@
         {
           "name": "Jason",
           "photo": "",
+          "caption": "Coach U13",
           "phone": ""
         },
         {
           "name": "Rayan",
           "photo": "",
+          "caption": "Coach U13",
           "phone": ""
         }
       ]
     },
     {
       "id": "u14",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe U14"
+        }
+      ],
       "years": "2013",
       "teamCount": 1,
       "schedule": "Lundi 19h-20h30 et Jeudi 19h-20h30",
@@ -227,6 +287,7 @@
         {
           "name": "Ismaël",
           "photo": "/images/uploads/coach_u14.jpeg",
+          "caption": "Coach U14",
           "phone": ""
         }
       ]
@@ -235,7 +296,8 @@
       "id": "u15F",
       "teamPhotos": [
         {
-          "photo": "/images/uploads/equipe_u15f.jpeg"
+          "photo": "/images/uploads/equipe_u15f.jpeg",
+          "caption": "Équipe U15 F"
         }
       ],
       "years": "2012 à 2014",
@@ -245,13 +307,19 @@
         {
           "name": "Tristan",
           "photo": "/images/uploads/coach_u15f.png",
+          "caption": "Coach U15 F",
           "phone": ""
         }
       ]
     },
     {
       "id": "u16",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe U16"
+        }
+      ],
       "years": "2011 à 2012",
       "teamCount": 1,
       "schedule": "Mercredi 19h-20h30 et Vendredi 19h-20h30",
@@ -259,13 +327,19 @@
         {
           "name": "Tyron",
           "photo": "",
+          "caption": "Coach U16",
           "phone": ""
         }
       ]
     },
     {
       "id": "u18",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe U18"
+        }
+      ],
       "years": "2009 à 2010",
       "teamCount": 1,
       "schedule": "Mardi 19h-20h30 et Vendredi 19h-20h30",
@@ -273,13 +347,19 @@
         {
           "name": "Esaie",
           "photo": "",
+          "caption": "Coach U18",
           "phone": ""
         }
       ]
     },
     {
       "id": "seniorsF",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe Séniors F"
+        }
+      ],
       "years": "Avant 2011",
       "teamCount": 1,
       "schedule": "Lundi 20h30-22h et Mercredi 20h30-22h",
@@ -287,6 +367,7 @@
         {
           "name": "Bosco",
           "photo": "",
+          "caption": "Coach Séniors F",
           "phone": ""
         }
       ]
@@ -295,7 +376,12 @@
       "id": "seniors",
       "teamPhotos": [
         {
-          "photo": "/images/uploads/equipe_senior1.jpeg"
+          "photo": "/images/uploads/equipe_senior1.jpeg",
+          "caption": "Équipe Séniors"
+        },
+        {
+          "photo": "",
+          "caption": "Équipe Séniors"
         }
       ],
       "years": "Avant 2009",
@@ -305,18 +391,25 @@
         {
           "name": "Aymard",
           "photo": "",
+          "caption": "Coach Séniors",
           "phone": ""
         },
         {
           "name": "Harouna",
           "photo": "",
+          "caption": "Coach Séniors",
           "phone": ""
         }
       ]
     },
     {
       "id": "veterans35",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe Vétérans +35"
+        }
+      ],
       "years": "Avant 1992",
       "teamCount": 1,
       "schedule": "Jeudi 20h30-22h",
@@ -324,13 +417,19 @@
         {
           "name": "Bacary",
           "photo": "",
+          "caption": "Coach Vétérans +35",
           "phone": ""
         }
       ]
     },
     {
       "id": "veterans55",
-      "teamPhotos": [],
+      "teamPhotos": [
+        {
+          "photo": "",
+          "caption": "Équipe Vétérans +55"
+        }
+      ],
       "years": "Avant 1982",
       "teamCount": 1,
       "schedule": "Mercredi 20h30-22h",
@@ -338,6 +437,7 @@
         {
           "name": "Pascal",
           "photo": "",
+          "caption": "Coach Vétérans +55",
           "phone": ""
         }
       ]

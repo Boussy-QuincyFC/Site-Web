@@ -362,7 +362,7 @@ collections:
                 label_singular: "coach"
                 summary: "{{fields.name}}"
                 fields:
-                  - { label: "Nom et prénom", name: "name", widget: "string" }
+                  - { label: "Nom et prénom", name: "name", widget: "string", required: false, hint: "Peut rester vide en attendant de connaître le coach." }
                   - { label: "Photo d'identité", name: "photo", widget: "image", required: false }
                   - { label: "Texte sous la photo (facultatif)", name: "caption", widget: "string", required: false, hint: "Par exemple : Coach U14 ou Coach Équipe 2. Laissez vide pour n'afficher que le nom." }
                   - { label: "Numéro de téléphone", name: "phone", widget: "string", required: false }
