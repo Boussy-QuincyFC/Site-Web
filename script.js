@@ -257,7 +257,7 @@ function setTeamPhotoPlaceholder(photo, category, teamNumber){
   photo.innerHTML = '<svg viewBox="0 0 24 16" aria-hidden="true"><rect x="1" y="1" width="22" height="14" rx="1.5"></rect><circle cx="7" cy="5.5" r="1.4"></circle><path d="m22 12-5-5-10 8"></path></svg>';
 }
 
-function createCoachCard(coach, teamNumber, categoryLabel){
+function createCoachCard(coach, teamNumber, withCaption){
   const card = document.createElement('article');
   card.className = 'team-coach-card';
   const coachName = coach?.name || `Coach de l'équipe ${teamNumber}`;
@@ -283,7 +283,9 @@ function createCoachCard(coach, teamNumber, categoryLabel){
   } else {
     card.appendChild(createEmptyCoachPortrait(coachName));
   }
-  if(categoryLabel){
+  // Texte écrit dans le CMS sous la photo (« Coach U14 »…) : rien n'est affiché s'il est vide
+  const roleText = coach?.caption || '';
+  if(withCaption){
     const caption = document.createElement('div');
     caption.className = 'team-coach-caption';
     if(coach?.name){
@@ -292,16 +294,24 @@ function createCoachCard(coach, teamNumber, categoryLabel){
       firstName.textContent = coach.name;
       caption.appendChild(firstName);
     }
-    const name = document.createElement('p');
-    name.className = 'team-coach-name team-coach-role';
-    name.textContent = `Coach ${categoryLabel}`;
-    caption.appendChild(name);
-    card.appendChild(caption);
+    if(roleText){
+      const role = document.createElement('p');
+      role.className = 'team-coach-name team-coach-role';
+      role.textContent = roleText;
+      caption.appendChild(role);
+    }
+    if(caption.childElementCount) card.appendChild(caption);
   } else if(coach?.name){
     const name = document.createElement('p');
     name.className = 'team-coach-name';
     name.textContent = coach.name;
     card.appendChild(name);
+    if(roleText){
+      const role = document.createElement('p');
+      role.className = 'team-coach-name team-coach-role';
+      role.textContent = roleText;
+      card.appendChild(role);
+    }
     if(coach.phone){
       const phone = document.createElement('a');
       phone.className = 'team-coach-phone';
@@ -383,7 +393,19 @@ function buildEquipes(teamCategories){
       const teamPhotosGallery = document.createElement('div');
       teamPhotosGallery.className = 'team-gallery team-gallery-teams';
       for(let index = 0; index < photoCount; index++){
-        teamPhotosGallery.appendChild(createTeamPhoto(teamPhotos[index], cat.full, index + 1));
+        const photoCaption = team?.teamPhotoCaptions?.[index] || '';
+        if(photoCaption){
+          const figure = document.createElement('figure');
+          figure.className = 'team-photo-figure';
+          figure.appendChild(createTeamPhoto(teamPhotos[index], cat.full, index + 1));
+          const label = document.createElement('figcaption');
+          label.className = 'team-photo-card-label';
+          label.textContent = photoCaption;
+          figure.appendChild(label);
+          teamPhotosGallery.appendChild(figure);
+        } else {
+          teamPhotosGallery.appendChild(createTeamPhoto(teamPhotos[index], cat.full, index + 1));
+        }
       }
       teamPhotosSection.appendChild(teamPhotosGallery);
 
@@ -410,11 +432,14 @@ function buildEquipes(teamCategories){
         const teamPhotoCard = document.createElement('article');
         teamPhotoCard.className = 'team-photo-card';
         teamPhotoCard.appendChild(createTeamPhoto(teamPhotos[index], cat.full, index + 1));
-        const teamLabel = document.createElement('p');
-        teamLabel.className = 'team-photo-card-label';
-        teamLabel.textContent = `Équipe ${cat.full}`;
-        teamPhotoCard.appendChild(teamLabel);
-        row.append(teamPhotoCard, createCoachCard(coaches[index], index + 1, cat.full));
+        const photoCaption = team?.teamPhotoCaptions?.[index] || '';
+        if(photoCaption){
+          const teamLabel = document.createElement('p');
+          teamLabel.className = 'team-photo-card-label';
+          teamLabel.textContent = photoCaption;
+          teamPhotoCard.appendChild(teamLabel);
+        }
+        row.append(teamPhotoCard, createCoachCard(coaches[index], index + 1, true));
         roster.appendChild(row);
       }
       const info = document.createElement('div');
@@ -727,7 +752,8 @@ function validateTeamDetails(data){
         category.teamPhotos.some(photo =>
           typeof photo !== 'string' &&
           (!photo || typeof photo !== 'object' || Array.isArray(photo) ||
-            (photo.photo !== undefined && photo.photo !== null && typeof photo.photo !== 'string'))
+            (photo.photo !== undefined && photo.photo !== null && typeof photo.photo !== 'string') ||
+            (photo.caption !== undefined && photo.caption !== null && typeof photo.caption !== 'string'))
         ))) ||
       typeof category.years !== 'string' || typeof category.schedule !== 'string' ||
       !Number.isInteger(category.teamCount) || category.teamCount < 0 ||
@@ -735,7 +761,8 @@ function validateTeamDetails(data){
       category.coaches.some(coach =>
         !coach || typeof coach.name !== 'string' ||
         (coach.photo !== undefined && coach.photo !== null && typeof coach.photo !== 'string') ||
-        (coach.phone !== undefined && typeof coach.phone !== 'string')
+        (coach.phone !== undefined && typeof coach.phone !== 'string') ||
+        (coach.caption !== undefined && coach.caption !== null && typeof coach.caption !== 'string')
       )){
       throw new Error('Une catégorie contient des informations invalides dans le fichier des équipes.');
     }
@@ -752,10 +779,18 @@ function validateTeamDetails(data){
         typeof photo === 'string' ? photo : (typeof photo.photo === 'string' ? photo.photo : '')
       )
       : (typeof category.teamPhoto === 'string' && category.teamPhoto ? [category.teamPhoto] : []),
+    // Texte facultatif sous chaque photo d'équipe (ex. « Équipe U14 A »)
+    teamPhotoCaptions: Array.isArray(category.teamPhotos)
+      ? category.teamPhotos.map(photo =>
+        photo && typeof photo === 'object' && typeof photo.caption === 'string' ? photo.caption.trim() : ''
+      )
+      : [],
     coaches: category.coaches.map(coach=>({
       ...coach,
       photo: typeof coach.photo === 'string' ? coach.photo : '',
       phone: typeof coach.phone === 'string' ? coach.phone : '',
+      // Texte facultatif sous la photo du coach (ex. « Coach U14 »)
+      caption: typeof coach.caption === 'string' ? coach.caption.trim() : '',
     })),
   }));
 }

@@ -346,8 +346,10 @@ collections:
                 name: "teamPhotos"
                 widget: "list"
                 label_singular: "photo d'équipe"
+                summary: "{{fields.caption}}"
                 fields:
                   - { label: "Photo de l'équipe", name: "photo", widget: "image", required: false }
+                  - { label: "Texte sous la photo (facultatif)", name: "caption", widget: "string", required: false, hint: "Par exemple : Équipe U14 A. Laissez vide pour n'afficher aucun texte sous la photo." }
                 hint: "Ajoutez une photo par équipe, dans le même ordre que le nombre d'équipes indiqué."
               - { label: "Génération / années de naissance", name: "years", widget: "string" }
               - { label: "Nombre d'équipes", name: "teamCount", widget: "number", value_type: "int", min: 0 }
@@ -362,6 +364,7 @@ collections:
                 fields:
                   - { label: "Nom et prénom", name: "name", widget: "string" }
                   - { label: "Photo d'identité", name: "photo", widget: "image", required: false }
+                  - { label: "Texte sous la photo (facultatif)", name: "caption", widget: "string", required: false, hint: "Par exemple : Coach U14 ou Coach Équipe 2. Laissez vide pour n'afficher que le nom." }
                   - { label: "Numéro de téléphone", name: "phone", widget: "string", required: false }
 
   # ===================== RÉSULTATS =====================

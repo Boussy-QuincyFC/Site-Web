@@ -529,6 +529,8 @@ table.plan tbody tr:nth-child(even){ background:#f4efe2; }
   overflow:visible; padding-bottom:0;
 }
 .team-gallery-teams > .team-photo-slot{ width:100%; max-width:455px; justify-self:center; }
+/* Photo d'équipe avec un texte en dessous (texte facultatif saisi dans le CMS) */
+.team-gallery-teams > .team-photo-figure{ display:grid; gap:5px; width:100%; max-width:455px; justify-self:center; margin:0; text-align:center; }
 .team-gallery-coaches{ align-items:start; }
 .team-gallery-coaches > .team-coach-card{ flex:1 0 100px; }
 .team-gallery-coaches .team-coach-phone-missing{ display:none; }
