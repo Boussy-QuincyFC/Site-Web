@@ -329,8 +329,12 @@ function createCoachCard(coach, teamNumber, withCaption){
 }
 
 function createEmptyCoachPortrait(label){
+  return createEmptyPersonPortrait(label, 'team-coach-portrait', 'team-coach-portrait-empty');
+}
+
+function createEmptyPersonPortrait(label, className, emptyClassName){
   const placeholder = document.createElement('div');
-  placeholder.className = 'team-coach-portrait team-coach-portrait-empty';
+  placeholder.className = `${className} ${emptyClassName}`;
   placeholder.setAttribute('role', 'img');
   placeholder.setAttribute('aria-label', `Aucune photo pour ${label}`);
   placeholder.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>';
@@ -873,7 +877,12 @@ async function loadOrganigramme(){
         image.src = item.photo;
         image.alt = item.name ? `Photo de ${item.name}` : `Photo - ${item.role}`;
         image.loading = 'lazy';
+        image.addEventListener('error', ()=>{
+          avatar.replaceChildren(createEmptyPersonPortrait(item.name, 'org-avatar', 'org-avatar-empty'));
+        }, {once:true});
         avatar.appendChild(image);
+      } else {
+        avatar.appendChild(createEmptyPersonPortrait(item.name, 'org-avatar', 'org-avatar-empty'));
       }
       card.appendChild(avatar);
 
