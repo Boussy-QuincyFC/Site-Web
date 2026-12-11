@@ -160,7 +160,7 @@ collections:
             fields:
               - { label: "Rôle", name: "role", widget: "string" }
               - { label: "Nom", name: "name", widget: "string" }
-              - { label: "Photo du membre (format 9:16)", name: "photo", widget: "image", required: false }
+              - { label: "Photo du membre (format 2:3)", name: "photo", widget: "image", required: false }
 
       - name: "planning"
         label: "Planning Entraînement"

@@ -367,7 +367,7 @@ main section:nth-of-type(even){ background:var(--white); }
   background:var(--white); border:1px solid #e6ddc9; padding:22px 16px; text-align:center;
 }
 .org-avatar{
-  width:100%; aspect-ratio:9/16; margin:0 auto 12px;
+  width:100%; aspect-ratio:2/3; margin:0 auto 12px;
   background:linear-gradient(145deg,var(--gold),var(--bronze));
   overflow:hidden;
 }
@@ -504,7 +504,7 @@ table.plan tbody tr:nth-child(even){ background:#f4efe2; }
   display:grid; justify-items:center; align-content:start; gap:5px; min-width:0; text-align:center;
 }
 .team-coach-portrait{
-  display:block; width:100%; aspect-ratio:9/16; object-fit:cover; border:1px solid #e6ddc9;
+  display:block; width:100%; aspect-ratio:2/3; object-fit:cover; border:1px solid #e6ddc9;
   background:linear-gradient(145deg,var(--gold),var(--bronze));
 }
 .team-coach-portrait-empty{
@@ -514,7 +514,7 @@ table.plan tbody tr:nth-child(even){ background:#f4efe2; }
   width:58%; max-width:76px; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:1.5;
 }
 .team-coach-photo-zoom{
-  display:block; width:100%; aspect-ratio:9/16; padding:0; border:0; background:transparent; cursor:zoom-in;
+  display:block; width:100%; aspect-ratio:2/3; padding:0; border:0; background:transparent; cursor:zoom-in;
 }
 .team-coach-photo-zoom .team-coach-portrait{ width:100%; height:100%; }
 .team-coach-name{ margin:0; font-size:.88rem; font-weight:600; overflow-wrap:anywhere; }
