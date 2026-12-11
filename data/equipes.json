@@ -24,12 +24,12 @@
         },
         {
           "name": "Nina",
-          "photo": "/images/uploads/coach_pole_foot_5.jpeg",
+          "photo": "/images/uploads/coach_nina_pole_foot_5.jpeg",
           "phone": ""
         },
         {
           "name": "Nell",
-          "photo": "/images/uploads/whatsapp-image-2026-12-11-at-19.16.19-1-.jpeg",
+          "photo": "/images/uploads/coach_nell_pole_foot_5.jpeg",
           "phone": ""
         },
         {
@@ -68,12 +68,12 @@
         },
         {
           "name": "Nina",
-          "photo": "/images/uploads/coach_pole_foot_5.jpeg",
+          "photo": "/images/uploads/coach_nina_pole_foot_5.jpeg",
           "phone": ""
         },
         {
           "name": "Nell",
-          "photo": "/images/uploads/whatsapp-image-2026-12-11-at-19.16.19-1-.jpeg",
+          "photo": "/images/uploads/coach_nell_pole_foot_5.jpeg",
           "phone": ""
         },
         {
@@ -112,12 +112,12 @@
         },
         {
           "name": "Nina",
-          "photo": "/images/uploads/coach_pole_foot_5.jpeg",
+          "photo": "/images/uploads/coach_nina_pole_foot_5.jpeg",
           "phone": ""
         },
         {
           "name": "Nell",
-          "photo": "/images/uploads/whatsapp-image-2026-12-11-at-19.16.19-1-.jpeg",
+          "photo": "/images/uploads/coach_nell_pole_foot_5.jpeg",
           "phone": ""
         },
         {
@@ -150,7 +150,7 @@
       "coaches": [
         {
           "name": "Ismaël",
-          "photo": "/images/uploads/coach_u10.jpeg",
+          "photo": "/images/uploads/coach_ismael_u10.jpeg",
           "caption": "Coach U10",
           "phone": ""
         },
@@ -180,7 +180,7 @@
       "coaches": [
         {
           "name": "Ali",
-          "photo": "/images/uploads/coach_u11.jpeg",
+          "photo": "/images/uploads/coach_ali_u11.jpeg",
           "caption": "Coach U11",
           "phone": ""
         },
@@ -210,7 +210,7 @@
       "coaches": [
         {
           "name": "Willy",
-          "photo": "/images/uploads/whatsapp-image-2026-12-11-at-19.16.18.jpeg",
+          "photo": "/images/uploads/coach_willy_u12.jpeg",
           "caption": "Coach U12",
           "phone": ""
         },
@@ -236,7 +236,7 @@
       "coaches": [
         {
           "name": "Nina",
-          "photo": "/images/uploads/coach_u13f.jpeg",
+          "photo": "/images/uploads/coach_nina_u13f.jpeg",
           "caption": "Coach U13 F",
           "phone": ""
         }
@@ -286,7 +286,7 @@
       "coaches": [
         {
           "name": "Ismaël",
-          "photo": "/images/uploads/coach_u14.jpeg",
+          "photo": "/images/uploads/coach_ismael_u14.jpeg",
           "caption": "Coach U14",
           "phone": ""
         }
@@ -306,7 +306,7 @@
       "coaches": [
         {
           "name": "Tristan",
-          "photo": "/images/uploads/coach_u15f.jpeg",
+          "photo": "/images/uploads/coach_tristan_u15f.jpeg",
           "caption": "Coach U15 F",
           "phone": ""
         }
@@ -326,7 +326,7 @@
       "coaches": [
         {
           "name": "Tyron",
-          "photo": "/images/uploads/coach_u16.jpeg",
+          "photo": "/images/uploads/coach_tyron_u16.jpeg",
           "caption": "Coach U16",
           "phone": ""
         }
@@ -366,7 +366,7 @@
       "coaches": [
         {
           "name": "Bosco",
-          "photo": "/images/uploads/coach_seniorsf.jpeg",
+          "photo": "/images/uploads/coach_bosco_seniorsf.jpeg",
           "caption": "Coach Séniors F",
           "phone": ""
         }
