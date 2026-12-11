@@ -12,6 +12,8 @@
    Réglages : data/fff/config.json
    ========================================================= */
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { homedir } from 'node:os';
+import { join } from 'node:path';
 
 const API = 'https://api-dofa.fff.fr/api/';
 const OUT_FILE = 'data/fff/resultats.json';
@@ -246,6 +248,8 @@ const output = { season, clubId, teams: {} };
 
 // Annuaire des clubs rencontrés (nom + logo), proposé dans le CMS pour les convocations
 const clubDirectory = new Map();
+const engagedCompetitions = new Map(); // compétitions de nos équipes : cp_no -> nom
+const fetchedPoules = new Set();       // poules dont on a déjà lu tous les matchs
 function noteClubs(list){
   for(const raw of list || []){
     for(const side of [raw.home, raw.away]){
@@ -303,6 +307,8 @@ for(const team of config.teams){
     }
   }
 
+  for(const e of engagements) engagedCompetitions.set(e.cp, e.name || String(e.cp));
+
   const competitions = [];
   let standings = null;
 
@@ -312,6 +318,7 @@ for(const team of config.teams){
     if(engagement.type === 'CH'){
       // Championnat : tous les matchs de la poule (pour les logos des adversaires) + classement
       const pouleMatches = await attempt(`${label} (matchs)`, `${base}/matchs`);
+      if(pouleMatches) fetchedPoules.add(`${engagement.cp}-${engagement.phase}-${engagement.poule}`);
       addMatches(pouleMatches);
       const logos = new Map();
       for(const m of pouleMatches || []){
@@ -380,15 +387,36 @@ if(JSON.stringify(previousData) !== JSON.stringify(output)){
   console.log('Aucun changement depuis la dernière synchronisation.');
 }
 
-// Les équipes non affichées sur la page Résultats (ex. U13) servent à compléter l'annuaire :
-// ce sont souvent les adversaires des convocations de l'école de foot.
-for(const fffTeam of equipes){
-  if(config.teams.some(team => team.category === fffTeam.category_code && team.number === fffTeam.number)) continue;
-  for(const e of fffTeam.engagements || []){
-    const cp = e.competition?.cp_no, phase = e.phase?.number, poule = e.poule?.stage_number;
-    if(!cp || !phase || !poule) continue;
-    noteClubs(await attempt(`Annuaire (${e.competition.name})`, `compets/${cp}/phases/${phase}/poules/${poule}/matchs`));
+// ---------- Annuaire des clubs (liste déroulante du CMS des convocations) ----------
+// Une fois par jour, on lit TOUTES les poules des compétitions où le club est engagé
+// (et celles des équipes non affichées, ex. U13) : on récupère ainsi la plupart des
+// clubs de l'Essonne avec leur logo. Le reste du temps, on ne fait rien de plus.
+const STAMP_FILE = join(homedir(), '.bqfc-annuaire-clubs.txt');
+const today = now.toISOString().slice(0, 10);
+let lastScan = '';
+try { lastScan = (await readFile(STAMP_FILE, 'utf8')).trim(); } catch {}
+if(lastScan !== today || process.argv.includes('--annuaire')){
+  for(const fffTeam of equipes){
+    for(const e of fffTeam.engagements || []){
+      if(e.competition?.cp_no) engagedCompetitions.set(e.competition.cp_no, e.competition.name || String(e.competition.cp_no));
+    }
   }
+  let scanned = 0;
+  for(const [cp, name] of engagedCompetitions){
+    let detail = null;
+    try { detail = await getJson(`compets/${cp}`); } catch(error) { failures.push(`Annuaire (${name}) : ${error.message}`); continue; }
+    for(const phase of detail?.phases || []){
+      for(const group of phase.groups || []){
+        const key = `${cp}-${phase.number}-${group.stage_number}`;
+        if(fetchedPoules.has(key)) continue;
+        fetchedPoules.add(key);
+        noteClubs(await attempt(`Annuaire (${name}, poule ${group.stage_number})`, `compets/${cp}/phases/${phase.number}/poules/${group.stage_number}/matchs`));
+        scanned++;
+      }
+    }
+  }
+  await writeFile(STAMP_FILE, today, 'utf8');
+  console.log(`Annuaire : ${scanned} poules lues dans ${engagedCompetitions.size} compétitions.`);
 }
 
 // Annuaire des clubs : on complète l'ancien (un club déjà connu n'est jamais retiré)
