@@ -210,7 +210,7 @@
       "coaches": [
         {
           "name": "Willy",
-          "photo": "",
+          "photo": "/images/uploads/whatsapp-image-2026-12-11-at-19.16.18.jpeg",
           "caption": "Coach U12",
           "phone": ""
         },
@@ -306,7 +306,7 @@
       "coaches": [
         {
           "name": "Tristan",
-          "photo": "/images/uploads/coach_u15f.png",
+          "photo": "/images/uploads/coach_u15f.jpeg",
           "caption": "Coach U15 F",
           "phone": ""
         }
@@ -326,7 +326,7 @@
       "coaches": [
         {
           "name": "Tyron",
-          "photo": "",
+          "photo": "/images/uploads/coach_u16.jpeg",
           "caption": "Coach U16",
           "phone": ""
         }
@@ -366,7 +366,7 @@
       "coaches": [
         {
           "name": "Bosco",
-          "photo": "",
+          "photo": "/images/uploads/coach_seniorsf.jpeg",
           "caption": "Coach Séniors F",
           "phone": ""
         }
