@@ -31,6 +31,9 @@ function doPost(event) {
       return jsonResponse({ saved: false, error: 'unauthorized' });
     }
 
+    if (request.action === 'contact') {
+      return handleContactMessage(request.fields);
+    }
     if (request.action === 'contact-confirmation') {
       return sendContactConfirmation(request.fields);
     }
@@ -59,6 +62,26 @@ function doPost(event) {
       lock.releaseLock();
     }
 
+    // Alerte au club : une nouvelle préinscription vient d'arriver
+    try {
+      const lines = FIELD_COLUMNS.map(([key, label]) => `${label} : ${fields[key].trim()}`);
+      const sheetId = properties.getProperty('SHEET_ID');
+      const sheetUrl = sheetId ? `https://docs.google.com/spreadsheets/d/${sheetId}/edit` : '';
+      MailApp.sendEmail({
+        to: CLUB_EMAIL,
+        subject: `Nouvelle préinscription : ${fields.prenom.trim()} ${fields.nom.trim()}`,
+        body: `Une nouvelle demande de préinscription a été envoyée depuis le site.\n\n${lines.join('\n')}` +
+          (sheetUrl ? `\n\nTableau des préinscriptions : ${sheetUrl}` : ''),
+        htmlBody: `<p>Une nouvelle demande de préinscription a été envoyée depuis le site.</p><ul>${
+          FIELD_COLUMNS.map(([key, label]) => `<li><strong>${escapeHtml(label)} :</strong> ${escapeHtml(fields[key].trim())}</li>`).join('')
+        }</ul>${sheetUrl ? `<p><a href="${sheetUrl}">Ouvrir le tableau des préinscriptions</a></p>` : ''}`,
+        name: 'Site Boussy-Quincy FC',
+        replyTo: fields.email.trim(),
+      });
+    } catch (error) {
+      console.error(`Club alert email failed: ${error}`);
+    }
+
     const firstName = fields.prenom.trim();
     const escapedFirstName = escapeHtml(firstName);
     const subject = 'Votre demande de préinscription a bien été reçue';
@@ -84,6 +107,82 @@ function doPost(event) {
   }
 }
 
+// Formulaire de contact du site (Cloudflare) : transmet le message au club, puis confirme à l'expéditeur
+function handleContactMessage(fields) {
+  if (!isValidContact(fields)) {
+    return jsonResponse({ saved: false, emailSent: false, error: 'invalid_submission' });
+  }
+
+  const sender = fields.email.trim();
+  const rateLimitKey = `contact-message-${Utilities.base64EncodeWebSafe(
+    Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, sender.toLowerCase())
+  )}`;
+  const cache = CacheService.getScriptCache();
+  if (cache.get(rateLimitKey)) {
+    return jsonResponse({ saved: false, emailSent: false, error: 'rate_limited' });
+  }
+
+  const prenom = fields.prenom.trim();
+  const nom = fields.nom.trim();
+  const sujet = fields.sujet.trim();
+  const message = fields.message.trim();
+
+  // 1. Le message au club : « Répondre » dans la boîte mail répond directement à l'expéditeur
+  try {
+    MailApp.sendEmail({
+      to: CLUB_EMAIL,
+      replyTo: sender,
+      name: 'Site du Boussy-Quincy FC',
+      subject: `[Site BQFC] ${sujet} – ${prenom} ${nom}`,
+      body: `Nouveau message reçu depuis le formulaire de contact du site.\n\n` +
+        `Nom : ${nom}\nPrénom : ${prenom}\nE-mail : ${sender}\nObjet : ${sujet}\n\nMessage :\n${message}`,
+      htmlBody: `<p>Nouveau message reçu depuis le formulaire de contact du site.</p>` +
+        `<p><strong>Nom :</strong> ${escapeHtml(nom)}<br><strong>Prénom :</strong> ${escapeHtml(prenom)}<br>` +
+        `<strong>E-mail :</strong> ${escapeHtml(sender)}<br><strong>Objet :</strong> ${escapeHtml(sujet)}</p>` +
+        `<p><strong>Message :</strong><br>${escapeHtml(message).replace(/\n/g, '<br>')}</p>`,
+    });
+  } catch (error) {
+    console.error(`Contact message to the club failed: ${error}`);
+    return jsonResponse({ saved: false, emailSent: false, error: 'email_failed' });
+  }
+  cache.put(rateLimitKey, 'sent', 60);
+
+  // 2. La confirmation à l'expéditeur (le message est déjà transmis même si elle échoue)
+  try {
+    sendContactConfirmationEmail(fields);
+    return jsonResponse({ saved: true, emailSent: true });
+  } catch (error) {
+    console.error(`Contact confirmation email failed: ${error}`);
+    return jsonResponse({ saved: true, emailSent: false, error: 'confirmation_failed' });
+  }
+}
+
+function isValidContact(fields) {
+  return Boolean(
+    fields &&
+    typeof fields.email === 'string' && fields.email.length <= 254 &&
+    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim()) &&
+    typeof fields.prenom === 'string' && fields.prenom.trim() && fields.prenom.length <= 100 &&
+    typeof fields.nom === 'string' && fields.nom.trim() && fields.nom.length <= 100 &&
+    typeof fields.sujet === 'string' && fields.sujet.trim() && fields.sujet.length <= 150 &&
+    typeof fields.message === 'string' && fields.message.trim() && fields.message.length <= 5000
+  );
+}
+
+function sendContactConfirmationEmail(fields) {
+  const firstName = fields.prenom.trim();
+  const subjectLine = fields.sujet.trim();
+  MailApp.sendEmail({
+    to: fields.email.trim(),
+    subject: 'Nous avons bien reçu votre message - Boussy-Quincy FC',
+    body: `Bonjour ${firstName},\n\nNous vous confirmons la bonne réception de votre message au sujet de « ${subjectLine} ».\n\nLe club en prendra connaissance et vous répondra dès que possible.\n\nSportivement,\nL'équipe du Boussy-Quincy FC`,
+    htmlBody: `<p>Bonjour ${escapeHtml(firstName)},</p><p>Nous vous confirmons la bonne réception de votre message au sujet de « ${escapeHtml(subjectLine)} ».</p><p>Le club en prendra connaissance et vous répondra dès que possible.</p><p>Sportivement,<br>L'équipe du Boussy-Quincy FC</p>`,
+    name: 'Boussy-Quincy FC',
+    replyTo: CLUB_EMAIL,
+  });
+}
+
+// Ancienne action utilisée par le site Netlify (conservée tant que Netlify est en ligne)
 function sendContactConfirmation(fields) {
   if (
     !fields ||

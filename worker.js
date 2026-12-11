@@ -2,6 +2,7 @@
    BQFC – Worker Cloudflare
    - /api/instagram-feed : flux Instagram (remplace la fonction Netlify)
    - /api/contact        : formulaire de contact (remplace Netlify Forms)
+   - /api/preinscription : formulaire de préinscription (remplace Netlify Forms)
    - /api/fff/…          : relais vers les données de la FFF (classements, calendriers, résultats)
    - tout le reste : fichiers statiques du site (index.html, images, data…)
    ========================================================= */
@@ -207,6 +208,69 @@ async function handleContact(request, env){
   }
 }
 
+/* ---------- Formulaire de préinscription (nouveaux licenciés) ---------- */
+const REGISTRATION_FIELDS = ['genre', 'nom', 'prenom', 'naissance', 'paysNaissance', 'paysNationalite', 'clubEtranger', 'habiteEtranger', 'email'];
+
+async function handlePreinscription(request, env){
+  if(request.method !== 'POST'){
+    return jsonResponse(405, {error: 'Méthode non autorisée.'});
+  }
+  const origin = request.headers.get('origin');
+  if(!origin || origin !== new URL(request.url).origin){
+    return jsonResponse(403, {error: 'Origine de la requête non autorisée.'});
+  }
+
+  let submission;
+  try {
+    submission = await request.json();
+  } catch {
+    return jsonResponse(400, {error: 'Requête invalide.'});
+  }
+
+  // Champ piège anti-robots : rempli = robot. On répond « OK » sans rien enregistrer.
+  if(submission?.botField){
+    return jsonResponse(200, {sheetSaved: true, confirmationSent: false});
+  }
+  const fields = submission?.fields;
+  const clean = key => (typeof fields?.[key] === 'string' ? fields[key].trim() : '');
+  const email = clean('email');
+  if(!email || email.length > 254 || !EMAIL_PATTERN.test(email) || !clean('prenom') || !clean('nom') ||
+    REGISTRATION_FIELDS.some(key => typeof fields?.[key] !== 'string' || fields[key].length > 200)){
+    return jsonResponse(400, {error: 'Les informations de préinscription sont invalides.'});
+  }
+
+  if(!env.GOOGLE_APPS_SCRIPT_URL || !env.GOOGLE_APPS_SCRIPT_TOKEN){
+    console.error('Pre-registration is not configured: GOOGLE_APPS_SCRIPT_URL or GOOGLE_APPS_SCRIPT_TOKEN is missing.');
+    return jsonResponse(503, {error: 'La préinscription est temporairement indisponible.'});
+  }
+
+  try {
+    const scriptUrl = new URL(env.GOOGLE_APPS_SCRIPT_URL);
+    if(scriptUrl.protocol !== 'https:' || scriptUrl.hostname !== 'script.google.com' ||
+      !scriptUrl.pathname.startsWith('/macros/s/') || !scriptUrl.pathname.endsWith('/exec')){
+      throw new Error('GOOGLE_APPS_SCRIPT_URL must be a Google Apps Script web app /exec URL.');
+    }
+    // Sans « action », le script Google traite une préinscription (tableau + e-mails)
+    const response = await callAppsScript(scriptUrl.toString(), {
+      token: env.GOOGLE_APPS_SCRIPT_TOKEN,
+      fields: Object.fromEntries(REGISTRATION_FIELDS.map(key => [key, clean(key)])),
+    });
+    if(!response.ok){
+      throw new Error(`Google Apps Script returned status ${response.status}: ${(await response.text()).slice(0, 500)}`);
+    }
+    const result = await response.json();
+    if(result.saved !== true){
+      throw new Error(`Google Apps Script did not save the pre-registration: ${result.error || 'unknown error'}`);
+    }
+    return jsonResponse(200, {sheetSaved: true, confirmationSent: result.emailSent === true});
+  } catch(error) {
+    console.error(`Unable to process pre-registration: ${error?.message || error}`);
+    return jsonResponse(502, {error: env.DEBUG_CONTACT
+      ? `Détail technique : ${error?.message || error}`
+      : 'Votre préinscription n’a pas pu être transmise. Réessayez dans quelques instants.'});
+  }
+}
+
 /* ---------- Données de la FFF (API « DOFA », non officielle) ---------- */
 const FFF_API = 'https://api-dofa.fff.fr/api/';
 const FFF_CACHE_SECONDS = 3600; // la FFF n'est interrogée qu'une fois par heure et par adresse
@@ -292,6 +356,10 @@ export default {
 
     if(pathname === '/api/contact'){
       return handleContact(request, env);
+    }
+
+    if(pathname === '/api/preinscription'){
+      return handlePreinscription(request, env);
     }
 
     // Tout le reste : les fichiers du site

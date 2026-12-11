@@ -1451,78 +1451,52 @@ function bindPreinscriptionForm(){
   if(!form) return;
   const errorBox = document.getElementById('preinscription-error');
   const submitButton = form.querySelector('button[type="submit"]');
-  let savedSubmission = null;
   let submitting = false;
-
-  async function sendConfirmation(submission){
-    const response = await fetch('/.netlify/functions/send-preinscription-confirmation', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(submission),
-    });
-    let result;
-    try{
-      result = await response.json();
-    } catch {
-      throw new Error('Le traitement de la préinscription n’a pas pu être confirmé.');
-    }
-    if(typeof result.sheetSaved !== 'boolean' || typeof result.confirmationSent !== 'boolean'){
-      throw new Error('La réponse du traitement de la préinscription est invalide.');
-    }
-    return result;
-  }
 
   form.addEventListener('submit', async (e)=>{
     e.preventDefault();
     if(submitting) return;
     errorBox.style.display = 'none';
 
-    if(!savedSubmission){
-      const email = form.elements.namedItem('email').value.trim();
-      const emailConfirm = form.elements.namedItem('emailConfirm').value.trim();
-      if(email.toLowerCase() !== emailConfirm.toLowerCase()){
-        errorBox.textContent = "Les deux adresses email ne correspondent pas. Merci de vérifier avant d'envoyer.";
-        errorBox.style.display = 'block';
-        return;
-      }
+    const email = form.elements.namedItem('email').value.trim();
+    const emailConfirm = form.elements.namedItem('emailConfirm').value.trim();
+    if(email.toLowerCase() !== emailConfirm.toLowerCase()){
+      errorBox.textContent = "Les deux adresses email ne correspondent pas. Merci de vérifier avant d'envoyer.";
+      errorBox.style.display = 'block';
+      return;
     }
 
     submitting = true;
     submitButton.disabled = true;
-    submitButton.textContent = savedSubmission ? 'Finalisation de la préinscription…' : 'Envoi en cours…';
+    submitButton.textContent = 'Envoi en cours…';
 
     try {
-      if(!savedSubmission){
-        const formData = new FormData(form);
-        const submissionResponse = await fetch(form.action, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(formData),
-          credentials: 'same-origin',
-        });
-        if(!submissionResponse.ok) throw new Error("La préinscription n’a pas pu être transmise au club.");
-
-        savedSubmission = {
-          botField: formData.get('bot-field'),
+      // Envoi au worker Cloudflare, qui transmet au script Google :
+      // ligne dans le tableau Google Sheets + e-mail d'alerte au club + confirmation au demandeur
+      const formData = new FormData(form);
+      const response = await fetch('/api/preinscription', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          botField: String(formData.get('bot-field') || ''),
           fields: Object.fromEntries([...formData.entries()]
             .filter(([name]) => !['form-name', 'bot-field', 'emailConfirm'].includes(name))
             .map(([name, value]) => [name, String(value)])),
-        };
+        }),
+      });
+      const result = await response.json().catch(() => ({}));
+      if(!response.ok || result.sheetSaved !== true){
+        throw new Error(result.error || 'La préinscription n’a pas pu être transmise au club.');
       }
 
-      const processingResult = await sendConfirmation(savedSubmission);
-      const thankYouUrl = new URL(form.action, window.location.href);
-      thankYouUrl.searchParams.set('confirmation', processingResult.confirmationSent ? 'envoyee' : 'indisponible');
+      const thankYouUrl = new URL(form.getAttribute('action') || '/merci-preinscription.html', window.location.href);
+      thankYouUrl.searchParams.set('confirmation', result.confirmationSent ? 'envoyee' : 'indisponible');
       window.location.assign(thankYouUrl);
     } catch(error) {
-      if(savedSubmission){
-        const thankYouUrl = new URL(form.action, window.location.href);
-        thankYouUrl.searchParams.set('confirmation', 'indisponible');
-        window.location.assign(thankYouUrl);
-        return;
-      }
-
-      errorBox.textContent = "La préinscription n’a pas pu être envoyée. Vérifiez votre connexion puis réessayez.";
+      console.error('Unable to submit pre-registration form:', error);
+      errorBox.textContent = error.message && !/fetch|network/i.test(error.message)
+        ? error.message
+        : "La préinscription n’a pas pu être envoyée. Vérifiez votre connexion puis réessayez.";
       errorBox.style.display = 'block';
       submitButton.textContent = 'Envoyer ma préinscription';
       submitting = false;
