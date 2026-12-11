@@ -1489,7 +1489,7 @@ function bindPreinscriptionForm(){
         throw new Error(result.error || 'La préinscription n’a pas pu être transmise au club.');
       }
 
-      const thankYouUrl = new URL(form.getAttribute('action') || '/merci-preinscription.html', window.location.href);
+      const thankYouUrl = new URL('/merci-preinscription.html', window.location.origin);
       thankYouUrl.searchParams.set('confirmation', result.confirmationSent ? 'envoyee' : 'indisponible');
       window.location.assign(thankYouUrl);
     } catch(error) {
