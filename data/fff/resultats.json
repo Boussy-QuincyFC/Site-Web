@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:26:09.577Z",
+  "updatedAt": "2026-12-12T00:02:14.725Z",
   "season": 2026,
   "clubId": 186863,
   "teams": {
@@ -499,7 +499,7 @@
           "roundNumber": 2,
           "date": "2026-12-12",
           "initialDate": null,
-          "time": "15h30",
+          "time": "13h00",
           "postponed": false,
           "exempt": false,
           "home": {
@@ -1498,7 +1498,7 @@
         "competitionId": 456268,
         "competition": "U16 D4",
         "journee": 9,
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "poule": "Poule B",
         "rows": [
           {
@@ -1633,16 +1633,16 @@
             "clubId": 590,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500530.jpg",
             "us": false,
-            "points": 3,
-            "played": 7,
-            "won": 1,
+            "points": 6,
+            "played": 8,
+            "won": 2,
             "drawn": 0,
             "lost": 6,
             "forfeits": 0,
             "penaltyPoints": 0,
-            "goalsFor": 20,
+            "goalsFor": 25,
             "goalsAgainst": 26,
-            "goalDiff": -6,
+            "goalDiff": -1,
             "excluded": false
           },
           {
@@ -1669,16 +1669,16 @@
             "clubId": 690,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500743.jpg",
             "us": false,
-            "points": 3,
-            "played": 4,
+            "points": 2,
+            "played": 5,
             "won": 1,
             "drawn": 0,
             "lost": 3,
-            "forfeits": 0,
+            "forfeits": 1,
             "penaltyPoints": 0,
             "goalsFor": 8,
-            "goalsAgainst": 32,
-            "goalDiff": -24,
+            "goalsAgainst": 37,
+            "goalDiff": -29,
             "excluded": false
           },
           {
@@ -4162,7 +4162,7 @@
           "roundNumber": 1,
           "date": "2026-12-12",
           "initialDate": null,
-          "time": "16h00",
+          "time": "17h30",
           "postponed": false,
           "exempt": false,
           "home": {
@@ -4845,7 +4845,7 @@
         "competitionId": 455671,
         "competition": "Seniors D2",
         "journee": 10,
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "poule": "Poule B",
         "rows": [
           {
@@ -4945,15 +4945,15 @@
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg",
             "us": true,
             "points": 10,
-            "played": 7,
+            "played": 8,
             "won": 3,
             "drawn": 1,
-            "lost": 3,
+            "lost": 4,
             "forfeits": 0,
             "penaltyPoints": 0,
-            "goalsFor": 16,
-            "goalsAgainst": 16,
-            "goalDiff": 0,
+            "goalsFor": 17,
+            "goalsAgainst": 21,
+            "goalDiff": -4,
             "excluded": false
           },
           {
@@ -4976,6 +4976,24 @@
           },
           {
             "rank": 8,
+            "name": "Bondoufle Am.C.",
+            "clubId": 11964,
+            "logo": "https://cdn-transverse.azureedge.net/phlogos/BC528130.jpg",
+            "us": false,
+            "points": 8,
+            "played": 8,
+            "won": 2,
+            "drawn": 2,
+            "lost": 4,
+            "forfeits": 0,
+            "penaltyPoints": 0,
+            "goalsFor": 13,
+            "goalsAgainst": 11,
+            "goalDiff": 2,
+            "excluded": false
+          },
+          {
+            "rank": 9,
             "name": "Viry Chatillon ES",
             "clubId": 4287,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC513751.jpg",
@@ -4993,7 +5011,7 @@
             "excluded": false
           },
           {
-            "rank": 9,
+            "rank": 10,
             "name": "Mennecy C.S.",
             "clubId": 623,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500582.jpg",
@@ -5008,24 +5026,6 @@
             "goalsFor": 8,
             "goalsAgainst": 21,
             "goalDiff": -13,
-            "excluded": false
-          },
-          {
-            "rank": 10,
-            "name": "Bondoufle Am.C.",
-            "clubId": 11964,
-            "logo": "https://cdn-transverse.azureedge.net/phlogos/BC528130.jpg",
-            "us": false,
-            "points": 5,
-            "played": 7,
-            "won": 1,
-            "drawn": 2,
-            "lost": 4,
-            "forfeits": 0,
-            "penaltyPoints": 0,
-            "goalsFor": 8,
-            "goalsAgainst": 10,
-            "goalDiff": -2,
             "excluded": false
           },
           {
@@ -5411,14 +5411,14 @@
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC528130.jpg",
             "us": false
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 1,
+          "awayScore": 5,
           "homePens": null,
           "awayPens": null,
           "homeForfeit": false,
           "awayForfeit": false,
-          "played": false,
-          "result": null,
+          "played": true,
+          "result": "D",
           "terrain": {
             "name": "Stade de la Ferme",
             "address": "1 Rue de Rochopt",
@@ -5460,11 +5460,11 @@
           "played": false,
           "result": null,
           "terrain": {
-            "name": "Stade Robert Desnos N° 1",
+            "name": "Stade Robert Desnos N° 2",
             "address": "1 Rue Marius Hue",
             "zip": "91370",
             "city": "Verrieres le Buisson",
-            "surface": "Pelouse Naturelle"
+            "surface": "Synthétique"
           }
         },
         {
@@ -5970,7 +5970,7 @@
         "competitionId": 455681,
         "competition": "Seniors D5",
         "journee": 10,
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "poule": "Poule A",
         "rows": [
           {
@@ -6016,15 +6016,15 @@
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg",
             "us": true,
             "points": 13,
-            "played": 6,
+            "played": 7,
             "won": 4,
             "drawn": 1,
-            "lost": 1,
+            "lost": 2,
             "forfeits": 0,
             "penaltyPoints": 0,
-            "goalsFor": 15,
-            "goalsAgainst": 10,
-            "goalDiff": 5,
+            "goalsFor": 16,
+            "goalsAgainst": 13,
+            "goalDiff": 3,
             "excluded": false
           },
           {
@@ -6065,6 +6065,24 @@
           },
           {
             "rank": 6,
+            "name": "Ollainville AS",
+            "clubId": 18542,
+            "logo": "https://cdn-transverse.azureedge.net/phlogos/BC537760.jpg",
+            "us": false,
+            "points": 11,
+            "played": 8,
+            "won": 4,
+            "drawn": 0,
+            "lost": 4,
+            "forfeits": 0,
+            "penaltyPoints": 1,
+            "goalsFor": 26,
+            "goalsAgainst": 31,
+            "goalDiff": -5,
+            "excluded": false
+          },
+          {
+            "rank": 7,
             "name": "Milly Gatinais FC",
             "clubId": 9623,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524630.jpg",
@@ -6082,7 +6100,7 @@
             "excluded": false
           },
           {
-            "rank": 7,
+            "rank": 8,
             "name": "Ballancourt Itt FC 2",
             "clubId": 653,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC500646.jpg",
@@ -6097,24 +6115,6 @@
             "goalsFor": 16,
             "goalsAgainst": 17,
             "goalDiff": -1,
-            "excluded": false
-          },
-          {
-            "rank": 8,
-            "name": "Ollainville AS",
-            "clubId": 18542,
-            "logo": "https://cdn-transverse.azureedge.net/phlogos/BC537760.jpg",
-            "us": false,
-            "points": 8,
-            "played": 7,
-            "won": 3,
-            "drawn": 0,
-            "lost": 4,
-            "forfeits": 0,
-            "penaltyPoints": 1,
-            "goalsFor": 23,
-            "goalsAgainst": 30,
-            "goalDiff": -7,
             "excluded": false
           },
           {
@@ -6513,14 +6513,14 @@
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC581835.jpg",
             "us": true
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 3,
+          "awayScore": 1,
           "homePens": null,
           "awayPens": null,
           "homeForfeit": false,
           "awayForfeit": false,
-          "played": false,
-          "result": null,
+          "played": true,
+          "result": "D",
           "terrain": {
             "name": "Stade de L' Orangerie 2",
             "address": "Annexe Rue de la Source",
@@ -7061,7 +7061,7 @@
         "competitionId": 455897,
         "competition": "Vétérans D3",
         "journee": 7,
-        "date": "2026-11-30",
+        "date": "2026-12-12",
         "poule": "Poule C",
         "rows": [
           {
@@ -7990,7 +7990,7 @@
         "competitionId": 456217,
         "competition": "Critérium 55 Ans",
         "journee": 10,
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "poule": "Poule A",
         "rows": [
           {
@@ -8107,16 +8107,16 @@
             "clubId": 168226,
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC551438.jpg",
             "us": false,
-            "points": 6,
-            "played": 7,
-            "won": 2,
+            "points": 9,
+            "played": 8,
+            "won": 3,
             "drawn": 0,
             "lost": 5,
             "forfeits": 0,
             "penaltyPoints": 0,
-            "goalsFor": 18,
-            "goalsAgainst": 31,
-            "goalDiff": -13,
+            "goalsFor": 23,
+            "goalsAgainst": 33,
+            "goalDiff": -10,
             "excluded": false
           },
           {
@@ -8180,15 +8180,15 @@
             "logo": "https://cdn-transverse.azureedge.net/phlogos/BC524630.jpg",
             "us": false,
             "points": -1,
-            "played": 7,
+            "played": 8,
             "won": 0,
             "drawn": 0,
-            "lost": 7,
+            "lost": 8,
             "forfeits": 0,
             "penaltyPoints": 1,
-            "goalsFor": 15,
-            "goalsAgainst": 50,
-            "goalDiff": -35,
+            "goalsFor": 17,
+            "goalsAgainst": 55,
+            "goalDiff": -38,
             "excluded": false
           }
         ]
